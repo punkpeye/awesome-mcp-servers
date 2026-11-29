@@ -1254,6 +1254,7 @@ Tools for building and operating AI conversation agents that hold structured dia
 
 ### 🔑 <a name="cryptography"></a>Cryptography
 
+- [apumiaaifund/apumia-notary](https://github.com/apumiaaifund/apumia-notary-mcp) 📇 ☁️ - Self-sovereign W3C Ed25519 & RFC 3161 Merkle audit hash verification and sealing server (`Zero-PII`).
 Tools for encrypting and decrypting data.
 
 - [degenlegion-com/waxseal-sdk](https://github.com/degenlegion-com/waxseal-sdk) [![degenlegion-com/waxseal-sdk MCP server](https://glama.ai/mcp/servers/degenlegion-com/waxseal-sdk/badges/score.svg)](https://glama.ai/mcp/servers/degenlegion-com/waxseal-sdk) 📇 ☁️ 🏠 - On-chain Ed25519 identity for AI agents: verify seals by fingerprint, validate document signatures and gate irreversible actions behind human-signed approvals.
