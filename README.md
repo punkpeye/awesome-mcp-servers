@@ -136,7 +136,6 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🔄 - [Version Control](#version-control)
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
-- [LarynaB/arcanumfleet-mcp-server](https://github.com/LarynaB/arcanumfleet-mcp-server) 📇 ☁️ 🏠 - 16-tool x402 v2 Streamable HTTP & stdio MCP server for Solana & Base wallet profiling, SPL rug-checks, whale signals, Jupiter quotes, multi-chain token prices, domain enrichment, web extraction, and 0-API-key code audits (pay-per-call USDC).
 
 ### 🔗 <a name="aggregators"></a>Aggregators
 
@@ -2517,6 +2516,7 @@ Provides direct access to local file systems with configurable permissions. Enab
 - [araa47/jupiter-mcp](https://github.com/araa47/jupiter-mcp) 🐍 ☁️ - Jupiter API access: trade Solana tokens, check balances, search tokens and create limit orders.
 - [jorkal-crypto/jorkal-nft-mcp](https://github.com/jorkal-crypto/jorkal-nft-mcp) [![jorkal-crypto/jorkal-nft-mcp MCP server](https://glama.ai/mcp/servers/jorkal-crypto/jorkal-nft-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jorkal-crypto/jorkal-nft-mcp) 📇 ☁️ - Solana NFT market data from Magic Eden: floor prices, cheapest listings, collection stats and wallet holdings, paid per call via x402.
 - [arcadia-finance/mcp-server](https://github.com/arcadia-finance/mcp-server) [![arcadia-finance/mcp-server MCP server](https://glama.ai/mcp/servers/arcadia-finance/arcadia-finance-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/arcadia-finance/arcadia-finance-mcp-server) 🎖️ 📇 ☁️ 🏠 - Manage Uniswap and Aerodrome liquidity positions with leverage, automated rebalancing, and yield optimization on Base, Unichain, and Optimism.
+- [LarynaB/arcanumfleet-mcp-server](https://github.com/LarynaB/arcanumfleet-mcp-server) [![LarynaB/arcanumfleet-mcp-server](https://glama.ai/mcp/connectors/io.github.LarynaB/arcanumfleet-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LarynaB/arcanumfleet-mcp-server) 📇 ☁️ 🏠 - 20-tool x402 v2 Streamable HTTP & stdio MCP server for Solana, Base and XRPL intelligence (USDC on Base, Solana, Avalanche, Polygon and Arbitrum; RLUSD/XRP on XRPL).
 - [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) 🐍 🏠 🪟 - Execute trades on the MetaTrader 5 platform.
 - [aranjan/kite-mcp](https://github.com/aranjan/kite-mcp) [![aranjan/kite-mcp MCP server](https://glama.ai/mcp/servers/aranjan/kite-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aranjan/kite-mcp) 🐍 🏠 - Trade Indian stocks on Zerodha Kite: holdings, orders, quotes and GTT triggers, with automated TOTP login.
 - [armorwallet/armor-crypto-mcp](https://github.com/armorwallet/armor-crypto-mcp) 🐍 ☁️ - Interface with multiple blockchains: staking, DeFi, swaps, bridging, wallet management, DCA, limit orders, coin lookup and tracking.
