@@ -1014,6 +1014,7 @@ Full coding agents that enable LLMs to read, edit, and execute code and solve ge
 - [a5768549/model-worker-mcp](https://github.com/a5768549/model-worker-mcp) [![a5768549/model-worker-mcp MCP server](https://glama.ai/mcp/servers/a5768549/model-worker-mcp/badges/score.svg)](https://glama.ai/mcp/servers/a5768549/model-worker-mcp) 📇 🏠 🪟 - Delegate bounded coding tasks to an OpenAI-compatible model: explicit read/write paths, the returned unified diff is checked against them before `git apply`, optional validation command, and risk-based routing that refuses auth, payment, migration and deploy tasks.
 
 - [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) [![z99wE/soloknuckle MCP server](https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg)](https://glama.ai/mcp/servers/z99wE/soloknuckle) 🐍 🏠 - Local-first AI agent quality gate that scans staged changes for secrets and dangerous commands, runs mutation and flaky-test checks, and blocks a merge when the gate fails. Install: `npx soloknuckle check`.
+
 ### 🖥️ <a name="command-line"></a>Command Line
 Run commands, capture output and otherwise interact with shells and command line tools.
 
