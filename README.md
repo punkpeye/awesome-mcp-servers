@@ -38,6 +38,7 @@ Checkout [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/)
 ## Remote Servers
 
 This list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers).
+- [MAGI-2 AI Studio MCP Server](https://github.com/magi-2-ai/magi-2-ai) - Remote Streamable HTTP MCP server for generating 4-30s native 1080p AI videos with synchronized dialogue, sound and music.
 
 ## Tutorials
 
