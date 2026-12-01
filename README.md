@@ -5281,6 +5281,8 @@ Interact with Git repositories and version control platforms. Enables repository
 - [adityatiwari101104/contribos](https://github.com/adityatiwari101104/contribos) [![adityatiwari101104/contribos MCP server](https://glama.ai/mcp/servers/adityatiwari101104/contribos/badges/score.svg)](https://glama.ai/mcp/servers/adityatiwari101104/contribos) 🐍 🏠 🍎 🪟 🐧 - Zero-dependency open-source contribution companion: repo rules and AI policy radar, evidence-backed issue briefs, pre-submit checks, and review coaching.
 ### 🛠️ <a name="other-tools-and-integrations"></a>Other Tools and Integrations
 
+- [TSINGHU New-Energy Compliance](https://github.com/tsinghu-tech/new-energy-compliance-standards) 🌐 - Remote Streamable HTTP MCP server (https://tsinghu.com/mcp) for global EV charger, PV inverter, and energy storage testing standards & certification routes.
+
 - [wangkuangkuang/jev-mcp-server](https://github.com/wangkuangkuang/jev-mcp-server) [![wangkuangkuang/jev-mcp-server MCP server](https://glama.ai/mcp/servers/wangkuangkuang/jev-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/wangkuangkuang/jev-mcp-server) 🐍 🏠 🍎 🪟 🐧 - Typed judgments from TypeSafe Jev: calibrated choice and score questions, A/B comparison, claim-vs-evidence verification and batch classification.
 - [siweina/dsh-novel-writer](https://github.com/siweina/dsh-novel-writer) [![siweina/dsh-novel-writer MCP server](https://glama.ai/mcp/servers/siweina/dsh-novel-writer/badges/score.svg)](https://glama.ai/mcp/servers/siweina/dsh-novel-writer) 📇 🏠 🍎 🪟 🐧 - Offline novel-writing toolkit for Chinese web-novel authors: chapter stats, style checks, plot-thread tracking, continuity audits and semantic search.
 
