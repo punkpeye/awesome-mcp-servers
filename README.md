@@ -3657,6 +3657,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [growthfetch/growthfetch-mcp](https://github.com/growthfetch/growthfetch-mcp) [![growthfetch/growthfetch-mcp MCP server](https://glama.ai/mcp/servers/growthfetch/growthfetch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/growthfetch/growthfetch-mcp) 🎖️ 📇 ☁️ - Official GrowthFetch Labs MCP server (`npx -y growthfetch-mcp`): 10 spend-capped pay-per-event SEO, 5-engine AI Search/GEO visibility, B2B ATS hiring intent, tech stack & ad pixels, YouTube transcript, Google Ads Transparency spy & Local Maps Geo-Grid tools powered by Apify.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
