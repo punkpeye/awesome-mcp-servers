@@ -2169,7 +2169,8 @@ Tools and integrations that enhance the development workflow and environment man
 - [LS-SIEM-LLP/qa-probe](https://github.com/LS-SIEM-LLP/qa-probe) [![LS-SIEM-LLP/qa-probe MCP server](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe/badges/score.svg)](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe) 📇 🏠 🍎 🪟 🐧 - Probe live APIs and classify why each endpoint failed, with root cause, evidence and confidence. Supports FastAPI, Express, Next.js, tRPC and GraphQL.
 - [zyqzyq/Unfour](https://github.com/zyqzyq/Unfour) [![Unfour MCP server](https://glama.ai/mcp/servers/zyqzyq/Unfour/badges/score.svg)](https://glama.ai/mcp/servers/zyqzyq/Unfour) 🦀 🏠 🪟 🍎 - Local-first backend dev workspace: API debugging, SSH, database and diagnostics tools, with scoped safety policies and confirmation for risky actions.
 - [getproxykit/proxykit-mcp](https://github.com/getproxykit/proxykit-mcp) [![getproxykit/proxykit-mcp MCP server](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp) 🏎️ 🏠 🍎 🪟 🐧 - Drive the local ProxyKit MITM debugging proxy: inspect HTTP(S), gRPC and WebSocket traffic, create mocks and rewrites, replay requests and run chaos scenarios.
-  
+- [waterdolphinkiller/pawtest](https://github.com/waterdolphinkiller/pawtest) 📇 🏠 🍎 🪟 🐧 - Zero-dependency CLI and 3-tool MCP server running 16 pure-code optical QA agents to score Human UX (0-100) and AI Agent Readiness (0-100) locally in CI at $0 LLM API cost.
+- [waterdolphinkiller/data-workbench](https://github.com/waterdolphinkiller/data-workbench) 📇 🏠 🍎 🪟 🐧 - Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files completely offline with PII redaction, primary-key diffing, and schema generation.
 ### 🧮 <a name="data-science-tools"></a>Data Science Tools
 
 Integrations and tools designed to simplify data exploration, analysis and enhance data science workflows.
@@ -4796,6 +4797,7 @@ MCP servers for job search and career platforms.
 
 - [ak10082247-max/canaryguard-402](https://github.com/ak10082247-max/canaryguard-402) [![ak10082247-max/canaryguard-402 MCP server](https://glama.ai/mcp/servers/ak10082247-max/canaryguard-402/badges/score.svg)](https://glama.ai/mcp/servers/ak10082247-max/canaryguard-402) 📇 ☁️ 🏠 🍎 🪟 🐧 - Deterministic prompt-injection detector, concealed Unicode scrubber, and honeypot wallet defense MCP server for AI agents.
 - [AIME-TECH-UK-LIMITED/signafaide-sdk](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) [![AIME-TECH-UK-LIMITED/signafaide-sdk MCP server](https://glama.ai/mcp/servers/AIME-TECH-UK-LIMITED/signafaide-sdk/badges/score.svg)](https://glama.ai/mcp/servers/AIME-TECH-UK-LIMITED/signafaide-sdk) 🎖️ 📇 🏠 - Audit evidence for AI agent tool calls: each one signed, co-signed by an independent witness and publicly timestamped, so an auditor can verify it offline. For EU AI Act record-keeping, ISO/IEC 42001 and SOC 2. Local by default; nothing is sent until a person opts in. `npx -y signafaide-mcp`
+- [waterdolphinkiller/canarycat](https://github.com/waterdolphinkiller/canarycat) 📇 🏠 🍎 🪟 🐧 - Zero-dependency local 127.0.0.1 MCP firewall and prompt-injection crash-test lab for Claude Code and Cursor with sub-5ms semantic intent guards and $0 LLM API cost.
 ### 🌐 <a name="social-media"></a>Social Media
 
 Integration with social media platforms to allow posting, analytics, and interaction management. Enables AI-driven automation for social presence.
