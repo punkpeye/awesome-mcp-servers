@@ -1475,6 +1475,9 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [croc100/Litescope](https://github.com/croc100/Litescope) [![Litescope MCP server](https://glama.ai/mcp/servers/croc100/Litescope/badges/score.svg)](https://glama.ai/mcp/servers/croc100/Litescope) 🏎️ 🏠 ☁️ - Operations toolchain for SQLite, Cloudflare D1 and Turso: inspect, diff, migrate, monitor, back up and repair databases. Read-only by default.
 
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine) [![gulmezeren2-byte/erp-report-engine MCP server](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine/badges/score.svg)](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine) 🐍 🏠 - Read-only access to ERP SQL databases (Logo Tiger, Netsis, Mikro) through canonical entities like orders, with a guard that blocks side-effecting statements.
+
+- [rowwise](https://rowwise.dev/#mcp) 📇 🏠 🍎 🪟 🐧 -Desktop database client for macOS, Windows, and Linux supporting 19 database engines plus CSV, Parquet, JSON/JSONL, and Excel. Browse tables, ask plain-language questions with inspectable SQL and result rows, and connect Claude Code, Cursor, or Codex via a read-only local MCP server.
+
 ### 📊 <a name="data-platforms"></a>Data Platforms
 
 Data Platforms for data integration, transformation and pipeline orchestration.
