@@ -2049,6 +2049,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [utensils/mcp-nixos](https://github.com/utensils/mcp-nixos) 🐍 🏠 - Information on NixOS packages, system options, Home Manager configurations and nix-darwin macOS settings.
 - [V0v1kkk/DotNetMetadataMcpServer](https://github.com/V0v1kkk/DotNetMetadataMcpServer) #️⃣ 🏠 🍎 🪟 🐧 - Type information from .NET projects: assembly exploration, namespace discovery, type reflection and NuGet integration.
 - [valado/pantheon-mcp](https://github.com/valado/pantheon-mcp) - Serves task-specific instructions to agents instead of static Markdown files.
+- [vanshaj1999/gguf-template-check](https://github.com/vanshaj1999/gguf-template-check) [![vanshaj1999/gguf-template-check MCP server](https://glama.ai/mcp/servers/vanshaj1999/gguf-template-check/badges/score.svg)](https://glama.ai/mcp/servers/vanshaj1999/gguf-template-check) 🐍 🏠 ☁️ 🍎 🪟 🐧 - Checks whether a local GGUF model's chat template still matches the official one from its base model. Works on Hugging Face repos, local files and a running llama-server, and catches old templates that break tool calling.
 - [var-gg/mcp](https://github.com/var-gg/mcp) 📇 ☁️ - Enforces team naming conventions in AI-generated code.
 - [vasayxtx/mcp-prompt-engine](https://github.com/vasayxtx/mcp-prompt-engine) 🏎️ 🏠 🪟️ 🐧 🍎 - Manage and serve dynamic prompt templates using a text template engine.
 - [veelenga/claude-mermaid](https://github.com/veelenga/claude-mermaid/) 📇 🏠 🍎 🪟 🐧 - Render Mermaid diagrams with live reload, themes and SVG, PNG or PDF export.
