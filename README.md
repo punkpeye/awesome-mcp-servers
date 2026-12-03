@@ -4054,6 +4054,7 @@ Servers for podcast analytics, search, hosting, and discovery.
 - [conorbronsdon/op3-mcp](https://github.com/conorbronsdon/op3-mcp) [![conorbronsdon/op3-mcp MCP server](https://glama.ai/mcp/servers/conorbronsdon/op3-mcp/badges/score.svg)](https://glama.ai/mcp/servers/conorbronsdon/op3-mcp) 📇 ☁️ - Read-only podcast analytics from OP3 (Open Podcast Prefix Project): downloads over time, listener geography, app share and per-episode breakdowns.
 - [conorbronsdon/podcastindex-mcp](https://github.com/conorbronsdon/podcastindex-mcp) [![conorbronsdon/podcastindex-mcp MCP server](https://glama.ai/mcp/servers/conorbronsdon/podcastindex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/conorbronsdon/podcastindex-mcp) 📇 ☁️ - Search the Podcast Index: podcasts, episodes, guest appearances by person, trending shows and feed health.
 - [ni-c/audiobookshelf-mcp](https://github.com/ni-c/audiobookshelf-mcp) [![ni-c/audiobookshelf-mcp MCP server](https://glama.ai/mcp/servers/ni-c/audiobookshelf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ni-c/audiobookshelf-mcp) 📇 🏠 - Browse an Audiobookshelf library, query listening history and stats, and sync progress, bookmarks, collections and playlists, with optional read-only mode.
+- [orcoorco/dailyfacts-mcp](https://github.com/orcoorco/dailyfacts-mcp) 📇 ☁️ - Public remote MCP server for 510+ free CEFR A1-A2 language-learning podcast episodes in German, Spanish, French, English, Portuguese and Italian at dailyfacts.uk/mcp.
 
 ### 📋 <a name="product-management"></a>Product Management
 
