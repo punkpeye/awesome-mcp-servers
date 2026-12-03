@@ -3661,6 +3661,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [MikeKovetsky/preflight](https://github.com/MikeKovetsky/preflight) 🎖️ 📇 ☁️ - Pre-launch conversion evals (`decide`), copy evolution (`evolve`), and outcome grading with 100% credit rebates (`report`) for still image ads, emails, landing pages, paywalls, and CTAs. Hosted Streamable HTTP MCP with OAuth 2.1 at `https://preflight.tech/api/mcp`. [![MikeKovetsky/preflight MCP server](https://glama.ai/mcp/servers/MikeKovetsky/preflight/badges/score.svg)](https://glama.ai/mcp/servers/MikeKovetsky/preflight)
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
