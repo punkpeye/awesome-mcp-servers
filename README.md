@@ -161,6 +161,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Secure database access with schema inspection capabilities. Enables querying and analyzing data while maintaining read-only safety by default.
 
 - <img src="https://cdn.simpleicons.org/postgresql/5865F2" height="14"/> [PostgreSQL](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) - PostgreSQL database integration with schema inspection and query capabilities
+- <img src="https://cdn.simpleicons.org/postgresql/5865F2" height="14"/> [PostgresAI](https://github.com/postgres-ai/postgresai)<sup><sup>⭐</sup></sup> - Official PostgresAI MCP server for PostgreSQL observability, automated health checks (bloat, indexes, locks, autovacuum, slow queries), and monitoring deployment.
 - <img src="https://cdn.simpleicons.org/sqlite/0F80CC" height="14"/> [SQLite](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) - SQLite database operations with built-in analysis features
 - <img src="https://cdn.simpleicons.org/duckdb/FDC000" height="14"/> [DuckDB](https://github.com/ktanaka101/mcp-server-duckdb) - DuckDB database integration with schema inspection and query capabilities
 - <img src="https://cdn.simpleicons.org/libreoffice/18A303" height="14"/> [Excel](https://github.com/haris-musa/excel-mcp-server) - Excel workbook manipulation including data reading/writing, worksheet management, formatting, charts, and pivot tables
