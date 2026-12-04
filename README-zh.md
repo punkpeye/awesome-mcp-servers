@@ -452,6 +452,7 @@ Web 内容访问和自动化功能。支持以 AI 友好格式搜索、抓取和
 - [redleaves/context-keeper](https://github.com/redleaves/context-keeper) 🏎️ 🏠 ☁️ 🍎 🪟 🐧 - LLM驱动的智能上下文与记忆管理系统，采用宽召回+精排序RAG架构。支持多维度检索（向量/时间线/知识图谱）、短期/长期记忆智能转换，完整实现MCP协议（HTTP/WebSocket/SSE）。
 - [@upstash/context7](https://github.com/upstash/context7) 📇 ☁️ - 最新的LLM和AI代码编辑器的代码文档。
 - [JamesANZ/memory-mcp](https://github.com/JamesANZ/memory-mcp) 📇 🏠 - 一个MCP服务器，使用MongoDB存储和检索来自多个LLM的记忆。提供保存、检索、添加和清除带有时间戳和LLM识别的对话记忆的工具。
+- [opok-ops/MindForge](https://github.com/opok-ops/MindForge) 🐍 🏠 🍎 🪟 🐧 - 单个本地 SQLite 文件承载 AI Agent 的终身记忆：四层记忆生命周期（艾宾浩斯衰减）、六路混合检索、AES-256-GCM 落盘加密、四级隐私（PUBLIC/INTERNAL/PRIVATE/STRICT）、知识图谱与时序事实——90 个 MCP 工具，附 CLI 与 REST。
 - [JamesANZ/cross-llm-mcp](https://github.com/JamesANZ/cross-llm-mcp) 📇 🏠 - 一个MCP服务器，实现跨LLM通信和记忆共享，使不同的AI模型能够在对话间协作和共享上下文。
 
 ### ⚖️ <a name="legal"></a>法律
