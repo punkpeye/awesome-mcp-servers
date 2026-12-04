@@ -1476,6 +1476,7 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [croc100/Litescope](https://github.com/croc100/Litescope) [![Litescope MCP server](https://glama.ai/mcp/servers/croc100/Litescope/badges/score.svg)](https://glama.ai/mcp/servers/croc100/Litescope) 🏎️ 🏠 ☁️ - Operations toolchain for SQLite, Cloudflare D1 and Turso: inspect, diff, migrate, monitor, back up and repair databases. Read-only by default.
 
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine) [![gulmezeren2-byte/erp-report-engine MCP server](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine/badges/score.svg)](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine) 🐍 🏠 - Read-only access to ERP SQL databases (Logo Tiger, Netsis, Mikro) through canonical entities like orders, with a guard that blocks side-effecting statements.
+- [KemalG-u/turkiye-secim-mcp](https://github.com/KemalG-u/turkiye-secim-mcp) [![KemalG-u/turkiye-secim-mcp MCP server](https://glama.ai/mcp/servers/KemalG-u/turkiye-secim-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KemalG-u/turkiye-secim-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Turkish election results from the YSK (Supreme Election Council) Open Data API: parliamentary, presidential, referendum and local elections 2010-2024. Search places, get results and turnout, compare elections and rank districts. `uvx turkiye-secim-mcp`.
 ### 📊 <a name="data-platforms"></a>Data Platforms
 
 Data Platforms for data integration, transformation and pipeline orchestration.
