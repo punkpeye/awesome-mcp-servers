@@ -3658,6 +3658,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 - [webcoderz/MCP-Geo](https://github.com/webcoderz/MCP-Geo) 🐍 🏠 - Geocoding via Nominatim, ArcGIS and Bing.
 - [930m310n/geomelon-mcp](https://github.com/930m310n/geomelon-mcp) [![930m310n/geomelon-mcp MCP server](https://glama.ai/mcp/servers/930m310n/geomelon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/930m310n/geomelon-mcp) 🎖️ 📇 ☁️ - Cities, countries, regions and languages with multilingual names, plus place autocomplete.
 - [ArtBreguez/greeks-mcp](https://github.com/ArtBreguez/greeks-mcp) [![ArtBreguez/greeks-mcp MCP server](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Live options analytics: Greeks, GEX/DEX and gamma flip, max pain, unusual flow, IV surface, expected move, term structure, a screener and GEX heatmap.
+- [Joaquincuevas/ridgehop](https://github.com/Joaquincuevas/ridgehop) [![Joaquincuevas/ridgehop MCP server](https://glama.ai/mcp/servers/Joaquincuevas/ridgehop/badges/score.svg)](https://glama.ai/mcp/servers/Joaquincuevas/ridgehop) 🐍 🏠 🍎 🪟 🐧 - Will your LoRa/Meshtastic link reach? Link checks, repeater site search and coverage maps over real terrain (Copernicus GLO-30) with the ITM/Longley-Rice model; presets for every Meshtastic region and modem preset.
 
 ### 🎯 <a name="marketing"></a>Marketing
 
