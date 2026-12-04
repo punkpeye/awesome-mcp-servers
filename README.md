@@ -1,1 +1,2 @@
 - [AI Services API](https://89451449c69fcc8d-88-188-177-78.serveousercontent.com/mcp) - Professional AI services: translation, code generation, NLP, content writing. x402 auto-payment (USDC on Base). [OpenAPI](https://89451449c69fcc8d-88-188-177-78.serveousercontent.com/v1/health)
+- [AI Services API](https://e6885c289215eb50-88-188-177-78.serveousercontent.com/mcp) - Professional AI services: translation, code generation, NLP, content writing. x402 auto-payment (USDC on Base). [OpenAPI](https://e6885c289215eb50-88-188-177-78.serveousercontent.com/v1/health)
