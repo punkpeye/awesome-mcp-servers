@@ -5536,3 +5536,4 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+- [chmy1985012/toolforge-compliance-tools](https://github.com/chmy1985012/toolforge-compliance-tools) 🐍 ☁️ - Zero-dependency deterministic MCP server (12 tools) for Bank Statement PDF to Excel/QBO, CRE Rent Roll Underwriting, Healthcare EDI 835, 1099-B to Form 8949, Freight BOL, Permanent PDF PII Redaction & EU E-Invoices.
