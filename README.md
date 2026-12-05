@@ -3661,6 +3661,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [Wavegen](https://wavegen.ai/docs/mcp) 🎖️ ☁️ - Remote MCP server (`https://wavegen.ai/mcp`, Streamable HTTP + OAuth 2.1) with 13 tools for Brand Kits, AI social carousel and video generation, visual slide editing with previews, animation, scheduling, and analytics.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
