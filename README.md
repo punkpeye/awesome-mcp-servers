@@ -137,6 +137,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
 
+- [respondsetausi-del/socketrade-mcp](https://github.com/respondsetausi-del/socketrade-mcp) [![respondsetausi-del/socketrade-mcp MCP server](https://glama.ai/mcp/servers/respondsetausi-del/socketrade-mcp/badges/score.svg)](https://glama.ai/mcp/servers/respondsetausi-del/socketrade-mcp) - MetaTrader 5 accounts over one API: positions, history, prices, and place or close market orders. The API runs the MT5 session without a terminal per account, so a laptop or a container is enough, and a free demo seat proves it before anyone pays. `npx -y socketrade-mcp`
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
