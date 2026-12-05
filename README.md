@@ -2249,6 +2249,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents) [![oscarleoo/chartlink-agents MCP server](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents/badges/score.svg)](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows.
 
+- [premmannava/sayshape](https://github.com/premmannava/sayshape) [![premmannava/sayshape MCP server](https://glama.ai/mcp/servers/premmannava/sayshape/badges/score.svg)](https://glama.ai/mcp/servers/premmannava/sayshape) 📇 🏠 🍎 🪟 🐧 - Generative UI as an MCP App: the model writes a short line-based spec and SayShape draws it inline in the chat as it streams, as calculators, comparisons, checklists, forms, charts and dashboards. Specs can't run code; `npx -y sayshape-mcp install` sets it up in Claude Desktop, Cursor, VS Code, Claude Code and Codex.
+
 - [pushtodisplay/cli](https://github.com/pushtodisplay/cli) [![Push To Display MCP server](https://glama.ai/mcp/servers/pushtodisplay/cli/badges/score.svg)](https://glama.ai/mcp/servers/pushtodisplay/cli) 📇 🏠 🍎 🪟 🐧 - Send structured content to boards in the Push To Display app on iOS and Android, route updates to specific panels and render them in real time.
 
 - [Ratnaditya-J/csvglow](https://github.com/Ratnaditya-J/csvglow) [![csvglow MCP server](https://glama.ai/mcp/servers/Ratnaditya-J/csvglow/badges/score.svg)](https://glama.ai/mcp/servers/Ratnaditya-J/csvglow) 🐍 🏠 🍎 🪟 🐧 - Generate self-contained HTML dashboards from CSV/Excel files with interactive ECharts visualizations and sortable data tables.
