@@ -1,4 +1,4 @@
-# Awesome MCP Servers
+﻿# Awesome MCP Servers
 
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
 [![English](https://img.shields.io/badge/English-Click-yellow)](README.md)
@@ -4105,7 +4105,7 @@ MCP servers for real estate CRM, property management, and agent workflows.
 
 Tools for conducting research, surveys, interviews, and data collection.
 
-- [SgtClickClack/b2b-ai-data-apis-starter](https://github.com/SgtClickClack/b2b-ai-data-apis-starter/tree/main/mcp-server) 📇 ☁️ - B2B, Australian Government (ABN/GST lookup, AusTender & GrantConnect), website contact & tech stack enrichment, domain RDAP/DNS deliverability, AI-readiness (llms.txt) audits, and RAG Markdown chunking via RapidAPI.
+- [SgtClickClack/b2b-ai-data-apis-starter](https://github.com/SgtClickClack/b2b-ai-data-apis-starter/tree/main/mcp-server) [![SgtClickClack/b2b-ai-data-apis-starter MCP server](https://glama.ai/mcp/servers/SgtClickClack/b2b-ai-data-apis-starter/badges/score.svg)](https://glama.ai/mcp/servers/SgtClickClack/b2b-ai-data-apis-starter) 📇 ☁️ - Irrigating Intelligence B2B, Australian Government (ABN/GST, AusTender & GrantConnect), SEC Form D funding signals, website contact & tech stack enrichment, domain RDAP/DNS deliverability, AI-readiness (llms.txt) audits, and RAG Markdown chunking via https://irrigatingintelligence.com/apis and RapidAPI.
 
 - [bartosz-kuc/honest-stat-gov-mcp](https://github.com/bartosz-kuc/honest-stat-gov-mcp) [![bartosz-kuc/honest-stat-gov-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-stat-gov-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-stat-gov-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Polish Central Statistical Office (GUS) Local Data Bank (BDL): browse subjects, search variables and territorial units (voivodeship, powiat, gmina), get unit details, and fetch a variable's time series over a year range. No API key; queries bdl.stat.gov.pl directly with no third-party middleman.
 - [HasData/google-trends-mcp](https://github.com/HasData/google-trends-mcp) [![HasData/google-trends-mcp MCP server](https://glama.ai/mcp/servers/HasData/google-trends-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/google-trends-mcp) 📇 ☁️ - Google Trends data as JSON: interest over time and by region, plus rising and top related queries and topics for any keyword.
