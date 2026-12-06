@@ -2380,6 +2380,7 @@ MCP servers for e-commerce platforms and online store management.
 
 ### 🌳 <a name="environment-and-nature"></a>Environment & Nature
 
+- [clestigon/apify-esg-compliance-mcp-hub](https://github.com/clestigon/apify-esg-compliance-mcp-hub) 📇 ☁️ - 22 Apify actors behind one interface: BREEAM, UL SPOT, GECA, SGBC, GOTS, PEFC and EPEAT certification registries for green-building and supply-chain leads.
 Provides access to environmental data and nature-related tools, services and information.
 
 - [datakoot/weather-intel-mcp](https://github.com/datakoot/weather-intel-mcp) [![datakoot/weather-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp) 📇 ☁️ - Keyless US weather and geo: NWS forecasts, current conditions and alerts, USGS earthquakes and elevation, plus Census geocoding. Remote at `weather.datakoot.com/mcp`, no API key.
