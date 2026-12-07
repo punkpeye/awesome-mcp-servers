@@ -2073,6 +2073,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [Wolfe-Jam/faf-mcp](https://github.com/Wolfe-Jam/faf-mcp) 📇 🏠 - Persistent project context in the IANA-registered .faf format, with AI-readiness scoring.
 - [Wooonster/hocr_mcp_server](https://github.com/Wooonster/hocr_mcp_server) 🐍 🏠 - Extract handwritten math formulas from uploaded images as LaTeX using a vision-language model, with a Vue frontend.
 - [wyattjoh/jsr-mcp](https://github.com/wyattjoh/jsr-mcp) 📇 ☁️ - Access JSR, the JavaScript Registry.
+- [xamresor/postgres-knowledge-index](https://github.com/xamresor/postgres-knowledge-index) [![xamresor/postgres-knowledge-index MCP server](https://glama.ai/mcp/servers/xamresor/postgres-knowledge-index/badges/score.svg)](https://glama.ai/mcp/servers/xamresor/postgres-knowledge-index) 🐍 🏠 - Code search for AI agents across repositories: call graph, frontend-to-API routes and docs search. Answers questions about code even for agents without access to it. Self-hosted on Postgres + pgvector.
 - [xcodebuild](https://github.com/ShenghaiWang/xcodebuild) 🍎 - Build iOS Xcode workspaces or projects and feed errors back to the LLM.
 - [XixianLiang/HarmonyOS-mcp-server](https://github.com/XixianLiang/HarmonyOS-mcp-server) 🐍 🏠 - Device control and UI automation for HarmonyOS Next devices.
 - [xzq.xu/jvm-mcp-server](https://github.com/xzq-xu/jvm-mcp-server) 📇 🏠 - JVM-based MCP server implementation.
