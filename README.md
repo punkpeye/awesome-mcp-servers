@@ -2256,6 +2256,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [rohanbeingsocial/showboard](https://github.com/rohanbeingsocial/showboard) [![rohanbeingsocial/showboard MCP server](https://glama.ai/mcp/servers/rohanbeingsocial/showboard/badges/score.svg)](https://glama.ai/mcp/servers/rohanbeingsocial/showboard) 📇 🏠 🍎 🪟 🐧 - Your coding agent answers with dashboards: charts, tables and headline numbers from read-only SQL (Postgres, SQLite) or Excel and CSV files, in your browser, your app or a terminal pane.
 
+- [Small-Web-Co/tinypivot](https://github.com/Small-Web-Co/tinypivot) [![Small-Web-Co/tinypivot MCP server](https://glama.ai/mcp/servers/Small-Web-Co/tinypivot/badges/score.svg)](https://glama.ai/mcp/servers/Small-Web-Co/tinypivot) 🎖️ 📇 🏠 🍎 🪟 🐧 - Local data analysis Studio and MCP server for AI agents: DuckDB SQL over CSV, Parquet, JSON, and multi-sheet Excel (.xlsx), direct read-only BigQuery, Snowflake, Databricks, ClickHouse, MySQL, and Postgres connectors, SQL trap guardrails, interactive D3 charts, deterministic pivot tables, Unicode terminal cards, and a live TUI.
+
 - [nteract/semiotic](https://github.com/nteract/semiotic) [![nteract/semiotic MCP server](https://glama.ai/mcp/servers/nteract/semiotic/badges/score.svg)](https://glama.ai/mcp/servers/nteract/semiotic) 📇 🏠 🍎 🪟 🐧 - Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas.
 
 ### 📟 <a name="embedded-system"></a>Embedded System
