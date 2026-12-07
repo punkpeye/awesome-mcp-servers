@@ -539,6 +539,7 @@ Security-focused servers and scanning tools.
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
 - OSV — https://github.com/StacklokLabs/osv-mcp
+- Estreat NDPA 2023 & GAID 2025 MCP - https://github.com/NijTeck/estreat-ndpa-mcp - Zero-dependency read-only Python MCP server for Nigeria NDPA 2023 72-hour WAT breach deadlines and GAID 2025 Schedule 2 Compliance Audit Return checklists (PyPI: `estreat-ndpa-mcp`, remote Streamable HTTP: `https://mcp.estreat.ng/mcp`).
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
