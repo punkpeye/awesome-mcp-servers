@@ -96,7 +96,8 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🗣️ - [Conversational AI](#conversational-ai)
 * 🔑 - [Cryptography](#cryptography)
 * 👤 - [Customer Data Platforms](#customer-data-platforms)
-* 🗄️ - [Databases](#databases)
+* 🗄️ - [Databases](#databases) -
+
 * 📊 - [Data Platforms](#data-platforms)
 * 🚚 - [Delivery](#delivery)
 * 🛠️ - [Developer Tools](#developer-tools)
@@ -1315,7 +1316,9 @@ Provides access to customer profiles inside of customer data platforms
 - [lionkiii/google-searchconsole-mcp](https://github.com/lionkiii/google-searchconsole-mcp) [![google-searchconsole-mcp MCP server](https://glama.ai/mcp/servers/lionkiii/google-searchconsole-mcp/badges/score.svg)](https://glama.ai/mcp/servers/lionkiii/google-searchconsole-mcp) 📇 🏠 - Google Search Console SEO tools: search analytics, URL inspection, sitemap management, keyword opportunities, brand analysis and performance comparison.
 - [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) - Interact with Google Search Console and Bing Webmaster Tools.
 
-### 🗄️ <a name="databases"></a>Databases
+### 🗄️ <a name="databases"></a>Databases 
+- [syncbackup/ai-agent-memory-32byte](https://github.com) 📇 ☁️ - Ultra-fast 32-byte real-time memory and persistent state synchronization MCP server for AI agents (1ms latency, 99.9% less bandwidth).
+
 
 Secure database access with schema inspection capabilities. Enables querying and analyzing data with configurable security controls including read-only access.
 
