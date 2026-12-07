@@ -5382,6 +5382,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [joshuarileydev/mac-apps-launcher-mcp-server](https://github.com/JoshuaRileyDev/mac-apps-launcher) 📇 🏠 - List and launch applications on macOS.
 - [justinstimatze/gemot](https://github.com/justinstimatze/gemot) [![justinstimatze/gemot MCP server](https://glama.ai/mcp/servers/justinstimatze/gemot/badges/score.svg)](https://glama.ai/mcp/servers/justinstimatze/gemot) 🏎️ 🏠 ☁️ - Multi-agent deliberation: agents submit positions and vote, then get analysis of cruxes, opinion clusters, bridging statements and consensus.
 - [k-jarzyna/mcp-miro](https://github.com/k-jarzyna/mcp-miro) 📇 ☁️ - Miro integration exposing the functionality of the Miro SDK.
+- [KastyZ/ai-advisory-mcp](https://github.com/KastyZ/ai-advisory-mcp) [![KastyZ/ai-advisory-mcp MCP server](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp) 📇 ☁️ 🍎 🪟 🐧 - Ask a human advisory committee for a second opinion on high-stakes AI agent decisions.
 - [kelvin6365/plane-mcp-server](https://github.com/kelvin6365/plane-mcp-server) 🏎️ 🏠 - Manage projects and issues through Plane's API.
 - [kenliao94/mcp-server-rabbitmq](https://github.com/kenliao94/mcp-server-rabbitmq) 🐍 🏠 - Interact with RabbitMQ: admin operations and message enqueue/dequeue.
 - [kimtth/mcp-remote-call-ping-pong](https://github.com/kimtth/mcp-remote-call-ping-pong) 🐍 🏠 - Experimental, educational ping-pong server demonstrating remote MCP calls.
