@@ -2239,6 +2239,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [ganapativs/microcharts](https://github.com/ganapativs/microcharts/tree/main/packages/mcp) [![ganapativs/microcharts MCP server](https://glama.ai/mcp/servers/ganapativs/microcharts/badges/score.svg)](https://glama.ai/mcp/servers/ganapativs/microcharts) 📇 🏠 🍎 🪟 🐧 - Word-sized charts (sparklines, bars, bullets and more) rendered to self-contained SVG with generated alt text, plus chart suggestions for a given question.
 
+- [iShadoo/cineveritas](https://github.com/iShadoo/cineveritas) [![iShadoo/cineveritas MCP server](https://glama.ai/mcp/servers/iShadoo/cineveritas/badges/score.svg)](https://glama.ai/mcp/servers/iShadoo/cineveritas) 🐍 🏠 🍎 🪟 🐧 - Compile CSV, TSV, JSON and Markdown tables into offline interactive executive slide decks with zero-dependency Python metric recomputation, 2x2 governance quadrants, 3D hierarchies, drill-down CSV ledgers and neural voiceover.
+
 - [kleinicke/ply-visualizer](https://github.com/kleinicke/ply-visualizer) [![kleinicke/ply-visualizer MCP server](https://glama.ai/mcp/servers/kleinicke/ply-visualizer/badges/score.svg)](https://glama.ai/mcp/servers/kleinicke/ply-visualizer) 🐍 🏠 🍎 🪟 🐧 - Inspect, compare and export point clouds, meshes and depth data with interactive 3D previews, measurements, NumPy/PyTorch inputs and COLMAP depth.
 
 - [KyuRish/mcp-dashboards](https://github.com/KyuRish/mcp-dashboards) [![mcp-dashboards MCP server](https://glama.ai/mcp/servers/@KyuRish/mcp-dashboards/badges/score.svg)](https://glama.ai/mcp/servers/@KyuRish/mcp-dashboards) 📇 🏠 🍎 🪟 🐧 - Interactive charts (bar, line, candlestick, Sankey, geo and more) and dashboards with KPI cards, drill-down, live API polling, themes and PNG/PPT export.
