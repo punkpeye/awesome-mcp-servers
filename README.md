@@ -136,7 +136,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🔄 - [Version Control](#version-control)
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
-
+- [vn-propfin-mcp](https://github.com/lequangtoanthang/vn-propfin-llm-benchmark) - Deterministic real-estate cashflow (ACT/365), NPV payment schedule comparison, post-grace mortgage amortization stress-testing, statutory Vietnam tax/deposit verification, and community bank rate registry.
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
