@@ -2251,6 +2251,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents) [![oscarleoo/chartlink-agents MCP server](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents/badges/score.svg)](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows.
 
+- [ploten-team/ploten-powerbi](https://github.com/ploten-team/ploten-powerbi) [![ploten-team/ploten-powerbi MCP server](https://glama.ai/mcp/servers/ploten-team/ploten-powerbi/badges/score.svg)](https://glama.ai/mcp/servers/ploten-team/ploten-powerbi) 📇 🏠 🪟 - Create and edit report pages and visuals in the Power BI report you have open in Desktop, with Claude Code or Codex. The canvas updates live and your unsaved work stays.
+
 - [pushtodisplay/cli](https://github.com/pushtodisplay/cli) [![Push To Display MCP server](https://glama.ai/mcp/servers/pushtodisplay/cli/badges/score.svg)](https://glama.ai/mcp/servers/pushtodisplay/cli) 📇 🏠 🍎 🪟 🐧 - Send structured content to boards in the Push To Display app on iOS and Android, route updates to specific panels and render them in real time.
 
 - [Ratnaditya-J/csvglow](https://github.com/Ratnaditya-J/csvglow) [![csvglow MCP server](https://glama.ai/mcp/servers/Ratnaditya-J/csvglow/badges/score.svg)](https://glama.ai/mcp/servers/Ratnaditya-J/csvglow) 🐍 🏠 🍎 🪟 🐧 - Generate self-contained HTML dashboards from CSV/Excel files with interactive ECharts visualizations and sortable data tables.
