@@ -5528,6 +5528,7 @@ https://modelcontextprotocol.io/llms-full.txt
 
 Now Claude can answer questions about writing MCP servers and how they work
 
+- [lequangtoanthang/vn-propfin-llm-benchmark](https://github.com/lequangtoanthang/vn-propfin-llm-benchmark) [![lequangtoanthang/vn-propfin-llm-benchmark MCP server](https://glama.ai/mcp/servers/lequangtoanthang/vn-propfin-llm-benchmark/badges/score.svg)](https://glama.ai/mcp/servers/lequangtoanthang/vn-propfin-llm-benchmark) 📇 🏠 🍎 🪟 🐧 - Vietnamese and ASEAN real-estate financial verification engine: ACT/365 early-payment cashflow discounts, NPV payment schedule comparisons, post-grace mortgage amortization stress-testing, statutory closing tax caps, and community bank mortgage rate presets.
 - https://www.reddit.com/r/ClaudeAI/comments/1h3g01r/want_to_ask_claude_about_model_context_protocol/
 
 ## Star History
