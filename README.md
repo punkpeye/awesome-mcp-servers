@@ -2322,6 +2322,9 @@ MCP servers for learning management systems (LMS) and educational tools.
 
 MCP servers for e-commerce platforms and online store management.
 
+- [jistudiodev/vinted-mcp-server](https://github.com/jistudiodev/vinted-mcp-server) 🐍 ☁️ - Search Vinted marketplaces across 18+ EU, UK, US & AU countries with buyer-protection pricing, HD photos, seller wardrobes, and brand directories.
+- [jistudiodev/tokopedia-mcp-server](https://github.com/jistudiodev/tokopedia-mcp-server) 🐍 ☁️ - Query Tokopedia Indonesia product catalogs, 64-bit Official Store listings, SKU variants, parsed sold counts, and privacy-masked reviews.
+- [jistudiodev/shopee-mcp-server](https://github.com/jistudiodev/shopee-mcp-server) 📇 ☁️ - Access Shopee product search, exact sold counts, shop profiles, and live-commerce analytics across 8 SEA & LATAM markets.
 - [HasData/walmart-mcp](https://github.com/HasData/walmart-mcp) [![HasData/walmart-mcp MCP server](https://glama.ai/mcp/servers/HasData/walmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/walmart-mcp) 📇 ☁️ - Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada.
 - [forgemeshlabs/shopscout-mcp](https://github.com/forgemeshlabs/shopscout-mcp) [![forgemeshlabs/shopscout-mcp MCP server](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Let your agent shop and compare: Shopify catalog search, offer ranking and shipping-plan comparison, $0.01 USDC per call via x402 on Base.
 - [HasData/amazon-mcp](https://github.com/HasData/amazon-mcp) [![HasData/amazon-mcp MCP server](https://glama.ai/mcp/servers/HasData/amazon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/amazon-mcp) 📇 ☁️ - Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces.
