@@ -29,6 +29,8 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
 ## What is MCP?
 
+- [LaunchFilter MCP](https://github.com/launchfilter/launchfilter-mcp) - Stateless remote MCP server for querying 766 audited startup directories, 6-month traffic trends, and badge-trap rules.
+
 [MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
 
 ## Clients
