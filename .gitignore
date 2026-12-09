@@ -2,3 +2,7 @@
 !.github
 !.gitignore
 CLAUDE.local.md
+
+.secrets.baseline
+docs/codebase-notes.md
+docs/superpowers/
