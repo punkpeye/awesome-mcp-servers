@@ -1425,6 +1425,7 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [ofershap/mcp-server-sqlite](https://github.com/ofershap/mcp-server-sqlite) [![mcp-server-sqlite MCP server](https://glama.ai/mcp/servers/ofershap/mcp-server-sqlite/badges/score.svg)](https://glama.ai/mcp/servers/ofershap/mcp-server-sqlite) 📇 🏠 - SQLite operations: query databases, inspect schemas, explain queries and export data.
 - [pab1it0/adx-mcp-server](https://github.com/pab1it0/adx-mcp-server) 🐍 ☁️ - Query and analyze Azure Data Explorer databases.
 - [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) 🐍 ☁️ - Query and analyze Prometheus, the open-source monitoring system.
+- [pantoniades/sakila-mcp](https://github.com/pantoniades/sakila-mcp) [![pantoniades/sakila-mcp MCP server](https://glama.ai/mcp/servers/pantoniades/sakila-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pantoniades/sakila-mcp) 🐍 🏠 - Security-first MySQL access: read-only by default, a fail-closed SQL classifier, EXPLAIN plan summaries, typed results and opt-in stored procedure calls.
 - [pgtuner_mcp](https://github.com/isdaniel/pgtuner_mcp) 🐍 - PostgreSQL performance tuning.
 - [pilat/mcp-datalink](https://github.com/pilat/mcp-datalink) 📇 🏠 - Secure access to PostgreSQL, MySQL and SQLite databases with parameterized queries and schema inspection.
 - [planetscale/mcp](https://github.com/planetscale/cli?tab=readme-ov-file#mcp-server-integration) - Built into the PlanetScale CLI: direct access to your PlanetScale databases.
