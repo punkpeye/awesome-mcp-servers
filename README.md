@@ -44,6 +44,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * [Tool Definition Quality Score (TDQS)](https://github.com/glama-ai/tool-definition-quality-score)
 * [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 * [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
+* [MCP Server Token Cost Index](https://clauderules.net/learn/mcp-token-cost-index) - measured tool counts and schema token costs for 40 popular MCP servers from install tests (initialize and tools/list), with CSV and JSON downloads.
 
 ## Community
 
