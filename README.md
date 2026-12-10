@@ -3667,6 +3667,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [AgentWebPro/zomamcp](https://github.com/AgentWebPro/zomamcp) ☁️ - Hosted MCP server for Meta, Google and X ads: reporting plus guarded writes (preview, one-time confirm, new items paused, read-back) from Claude, ChatGPT, Codex and Cursor. Site: https://www.zomamcp.com
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
