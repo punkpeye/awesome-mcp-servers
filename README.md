@@ -49,6 +49,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
+* [ClaudeRules](https://clauderules.net) - A directory of MCP servers, Claude rules, agents and skills with install-tested listings and measured token costs.
 
 ## Legend
 
