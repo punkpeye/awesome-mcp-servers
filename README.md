@@ -1,3 +1,4 @@
+- [aibusinessbox/plugforms-mcp](https://github.com/aibusinessbox/plugforms-mcp) [![aibusinessbox/plugforms-mcp MCP server](https://glama.ai/mcp/servers/aibusinessbox/plugforms-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aibusinessbox/plugforms-mcp) 📇 ☁️ - PlugForms by AI Business Box: AI-agent-ready lead-form backend. Create sites, get embeddable contact-form snippets with spam filtering and instant email alerts, generate per-site /llms.txt and /ai-info files, and retrieve leads from the hosted Lead Inbox. (npm: @plugforms/mcp)
 # Awesome MCP Servers
 
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
