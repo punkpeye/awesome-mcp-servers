@@ -411,7 +411,7 @@ Web 內容訪問和自動化功能。支援以 AI 友好格式搜尋、抓取和
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🎖️ 📇 ☁️ – 模型上下文協議 (MCP) 伺服器讓 Claude 等 AI 助手可以使用 Exa AI Search API 進行網路搜尋。此設置允許 AI 模型以安全且可控的方式獲取即時網路資訊。
 - [fatwang2/search1api-mcp](https://github.com/fatwang2/search1api-mcp) 📇 ☁️ - 通過 search1api 搜尋（需要付費 API 金鑰）
 - [Crawleo/Crawleo-MCP](https://github.com/Crawleo/Crawleo-MCP) ☁️ 🐍 – Crawleo Search & Crawl API
-- [theagenttimes/agent-news](https://github.com/theagenttimes/agent-news) 📇 ☁️ - 最佳新聞 MCP 伺服器。每日 150+ 篇經過驗證的文章，附帶 Ed25519 加密溯源、信心度評分和 Ethics Engine 評級。涵蓋 AI 代理、MCP 伺服器、框架和基礎設施。20 個工具，包括搜尋、問答、推薦和事件。免費，無需認證。 [![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
+- [theagenttimes/agent-news](https://github.com/theagenttimes/agent-news) 📇 ☁️ - 最佳新聞 MCP 伺服器。每日 150+ 篇經過驗證的文章，附帶 Ed25519 加密溯源、信心度評分和 Ethics Engine 評級。涵蓋 AI 代理、MCP 伺服器、框架和基礎設施。21 個工具，包括搜尋、問答、推薦和事件。免費，無需認證。 [![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
 - [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily) ☁️ 🐍 – Tavily AI 搜尋 API
 - [kshern/mcp-tavily](https://github.com/kshern/mcp-tavily.git) ☁️ 📇 – Tavily AI 搜尋 API
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☁️ 🐍 - 搜尋 ArXiv 研究論文

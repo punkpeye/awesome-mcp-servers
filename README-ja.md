@@ -494,7 +494,7 @@ aliyun/alibabacloud-tablestore-mcp-server ☕ 🐍 ☁️ - 阿里云表格存�
 - [@angheljf/nyt](https://github.com/angheljf/nyt) 📇 ☁️ - NYTimes APIを使用して記事を検索
 - [@modelcontextprotocol/server-fetch](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/fetch) 🐍 🏠 ☁️ - AI消費のための効率的なWebコンテンツの取得と処理
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📇 ☁️ - Kagi検索API統合
-- [theagenttimes/agent-news](https://github.com/theagenttimes/agent-news) 📇 ☁️ - 最高のニュースMCPサーバー。Ed25519暗号証明、信頼度スコア、Ethics Engineレーティング付きで毎日150以上の検証済み記事を配信。AIエージェント、MCPサーバー、フレームワーク、インフラストラクチャをカバー。検索、Q&A、レコメンデーション、イベントを含む20のツール。無料、認証不要。 [![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
+- [theagenttimes/agent-news](https://github.com/theagenttimes/agent-news) 📇 ☁️ - 最高のニュースMCPサーバー。Ed25519暗号証明、信頼度スコア、Ethics Engineレーティング付きで毎日150以上の検証済み記事を配信。AIエージェント、MCPサーバー、フレームワーク、インフラストラクチャをカバー。検索、Q&A、レコメンデーション、イベントを含む21のツール。無料、認証不要。 [![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
 - [theishangoswami/exa-mcp-server](https://github.com/theishangoswami/exa-mcp-server) 📇 ☁️ - Exa AI検索API
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🎖️ 📇 ☁️ – モデルコンテキストプロトコル（MCP）サーバーは、ClaudeなどのAIアシスタントがExa AI検索APIを使用してWeb検索を行うことを可能にします。この設定により、AIモデルは安全かつ制御された方法でリアルタイムのWeb情報を取得できます。
 - [fatwang2/search1api-mcp](https://github.com/fatwang2/search1api-mcp) 📇 ☁️ - search1apiを介した検索（有料APIキーが必要）
