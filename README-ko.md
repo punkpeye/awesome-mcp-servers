@@ -465,6 +465,7 @@
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🎖️ 📇 ☁️ – 모델 컨텍스트 프로토콜(MCP) 서버는 Claude와 같은 AI 어시스턴트가 웹 검색을 위해 Exa AI 검색 API를 사용할 수 있게 합니다. 이 설정은 AI 모델이 안전하고 통제된 방식으로 실시간 웹 정보를 얻을 수 있도록 합니다.
 - [fatwang2/search1api-mcp](https://github.com/fatwang2/search1api-mcp) 📇 ☁️ - search1api를 통한 검색 (유료 API 키 필요)
 - [Crawleo/Crawleo-MCP](https://github.com/Crawleo/Crawleo-MCP) ☁️ 🐍 – Crawleo Search & Crawl API
+- [theagenttimes/agent-news](https://github.com/theagenttimes/agent-news) 📇 ☁️ - 최고의 뉴스 MCP 서버. Ed25519 암호화 증명, 신뢰도 점수, Ethics Engine 등급이 포함된 하루 150개 이상의 검증된 기사. AI 에이전트, MCP 서버, 프레임워크, 인프라를 다룹니다. 검색, Q&A, 추천, 이벤트를 포함한 21개 도구. 무료, 인증 불필요. [![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
 - [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily) ☁️ 🐍 – Tavily AI 검색 API
 - [kshern/mcp-tavily](https://github.com/kshern/mcp-tavily.git) ☁️ 📇 – Tavily AI 검색 API
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☁️ 🐍 - ArXiv 연구 논문 검색
