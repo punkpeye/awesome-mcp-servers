@@ -2180,6 +2180,7 @@ Tools and integrations that enhance the development workflow and environment man
   
 ### 🧮 <a name="data-science-tools"></a>Data Science Tools
 
+- [zhiyuanvision-lang/SheetForge](https://github.com/zhiyuanvision-lang/SheetForge) [![zhiyuanvision-lang/SheetForge MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/SheetForge/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/SheetForge) 📇 🏠 🍎 🪟 🐧 - Local wrangler for CSV, TSV, JSONL, Markdown, and Excel: statistical profiles, join and total checks, .xlsx formulas, and SVG charts.
 Integrations and tools designed to simplify data exploration, analysis and enhance data science workflows.
 
 - [dockndevai/mcp-laya](https://github.com/dockndevai/mcp-laya) [![dockndevai/mcp-laya MCP server](https://glama.ai/mcp/servers/dockndevai/mcp-laya/badges/score.svg)](https://glama.ai/mcp/servers/dockndevai/mcp-laya) 🐍 🏠 🍎 🪟 🐧 - Fast, local, non-autoregressive System-1 decision engine as MCP tools — typed decisions (classify / score / yes-no) over text, email, tickets or JSON in 100+ languages, with calibrated confidence and no text generation, so nothing to hallucinate. Offloads routing/triage/gating judgment calls from the main model; runs on-device, offline by default. `pipx install mcp-laya`
