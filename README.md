@@ -42,6 +42,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 ## Tutorials
 
 * [Tool Definition Quality Score (TDQS)](https://github.com/glama-ai/tool-definition-quality-score)
+* [Best Sales MCP Benchmark](https://github.com/yz-aisdr/best-sales-mcp) - Independent 32-capability protocol, latency, and safety benchmark of 27+ B2B sales and CRM MCP servers ([live leaderboard](https://bestsalesmcp.com)).
 * [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 * [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
 
