@@ -162,6 +162,7 @@
 เซิร์ฟเวอร์สำหรับการเรียกใช้โค้ด ช่วยให้ LLMs สามารถเรียกใช้โค้ดในสภาพแวดล้อมที่ปลอดภัย เช่น สำหรับตัวแทน coding
 
 - [ag88/cmdshellmcp](https://github.com/ag88/cmdshellmcp) [![ag88/cmdshellmcp](https://glama.ai/mcp/servers/ag88/cmdshellmcp/badges/score.svg)](https://glama.ai/mcp/servers/ag88/cmdshellmcp) 🎖️ 🐍 🏠 🐧 — เซิร์ฟเวอร์ MCP สำหรับเอเจนต์ AI ที่จำกัดคำสั่งและการดำเนินการกับไฟล์ จำกัดการเรียกใช้คำสั่งผ่านรายการอนุญาตที่กำหนดไว้อย่างชัดเจน สามารถปิดใช้งานเครื่องมือแต่ละรายการแยกกัน และรองรับโทเค็นการยืนยันตัวตนที่สร้างโดยอัตโนมัติ ให้บริการคำสั่ง Unix แบบจำกัด การดำเนินการกับไฟล์ การใช้แพตช์ และการดึง URL โดยไม่เปิดเผยเชลล์ที่ไม่มีข้อจำกัด
+- [NodeOps-app/createos-mcp](https://github.com/NodeOps-app/createos-mcp) [![NodeOps-app/createos-mcp MCP server](https://glama.ai/mcp/servers/NodeOps-app/createos-mcp/badges/score.svg)](https://glama.ai/mcp/servers/NodeOps-app/createos-mcp) 🎖️ 🏎️ ☁️ - สร้างและจัดการไมโคร VM ของ Firecracker บน CreateOS Sandbox เรียกใช้คำสั่ง ควบคุมโปรเซสที่ทำงานต่อเนื่อง เชื่อมต่อพื้นที่จัดเก็บข้อมูล และเชื่อมต่อแซนด์บ็อกซ์ผ่านเครือข่ายส่วนตัว
 
 ### 🖥️ คำสั่งในเทอร์มินัล
 
