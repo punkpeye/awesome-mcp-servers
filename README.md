@@ -1321,6 +1321,7 @@ Provides access to customer profiles inside of customer data platforms
 
 ### 🗄️ <a name="databases"></a>Databases
 
+- [zhiyuanvision-lang/SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) [![zhiyuanvision-lang/SchemaDock MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/SchemaDock/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/SchemaDock) 📇 🏠 🍎 🪟 🐧 - Local database GUI for SQL, Prisma, and Drizzle: schema and ER diagrams, a migration-risk score, and a SQLite savepoint sandbox that rolls the trial run back.
 Secure database access with schema inspection capabilities. Enables querying and analyzing data with configurable security controls including read-only access.
 
 - [AIops-tools/MySQL-AIops](https://github.com/AIops-tools/MySQL-AIops) [![AIops-tools/MySQL-AIops MCP server](https://glama.ai/mcp/servers/AIops-tools/MySQL-AIops/badges/score.svg)](https://glama.ai/mcp/servers/AIops-tools/MySQL-AIops) 🐍 🏠 - Governed MySQL + MariaDB DBA operations — slow-query, lock-wait/deadlock, replication, and fragmentation RCA, plus guardrailed writes (35 tools) with unbypassable audit logging (MCP + CLI), budget/runaway guards, dry-run, and undo/rollback.
