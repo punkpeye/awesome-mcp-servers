@@ -5543,3 +5543,5 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+- [blocknine0/geomacro-risk-gate-mcp](https://github.com/blocknine0/geomacro-risk-gate-mcp) - Ed25519-signed Geopolitics (OFAC/chokepoints), Macro-FX, and Critical Minerals Risk Gate API (x402 USDC & API key).
