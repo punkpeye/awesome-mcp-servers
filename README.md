@@ -5543,3 +5543,5 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+- [arnavmanjare348-blip/vibeshield](https://github.com) 🐍 🏠 - Cloak `.env` secrets into OS Keychain with deterministic shadow tokens and run static/live pre-launch security audits via CLI and stdio MCP.
