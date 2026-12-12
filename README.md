@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- LoginWA (WhatsApp API & OTP, `@loginwa/mcp`) - https://github.com/satuapps/loginwa-sdk/tree/main/mcp
 
 ---
 
