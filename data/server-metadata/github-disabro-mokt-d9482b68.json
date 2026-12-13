@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-disabro-mokt-d9482b68",
+  "source": {
+    "issue": 9360,
+    "projectUrl": "https://github.com/disabro/mokt"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Mokt License (source-available, not open source)"
+}
