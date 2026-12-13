@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lamp-agent-notion-agent-memory-70b71e7b",
+  "source": {
+    "issue": 9429,
+    "projectUrl": "https://github.com/lamp-agent/notion-agent-memory"
+  },
+  "install": {
+    "commands": [
+      "npm ci",
+      "npm run demo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Streamable HTTP requires a bearer token. Local stdio uses the host process. Syncing live pages requires a Notion integration token. The sample notebook runs offline without credentials."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Claude Desktop",
+    "OpenClaw"
+  ],
+  "license": "MIT"
+}
