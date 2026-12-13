@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-awehq-awe-mcp-68102265",
+  "source": {
+    "issue": 9395,
+    "projectUrl": "https://github.com/awehq/awe-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.awe.run/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth"
+    ]
+  }
+}
