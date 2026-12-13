@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-finaticorg-finatic-skills-ead26361",
+  "source": {
+    "issue": 9310,
+    "projectUrl": "https://github.com/FinaticORG/finatic-skills"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Cline"
+  ],
+  "license": "Apache-2.0"
+}
