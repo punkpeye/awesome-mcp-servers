@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cancelyoursaas-seo-mcp-3e0b556e",
+  "source": {
+    "issue": 9402,
+    "projectUrl": "https://github.com/CancelYourSaas/seo-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @cancelyoursaas/seo-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}
