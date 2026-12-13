@@ -3667,6 +3667,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [openpromoter/openpromoter](https://github.com/openpromoter/openpromoter) [![openpromoter/openpromoter MCP server](https://glama.ai/mcp/servers/openpromoter/openpromoter/badges/score.svg)](https://glama.ai/mcp/servers/openpromoter/openpromoter) 📇 ☁️ 🏠 🍎 🪟 🐧 - Run an open source affiliate program from any MCP client: partners, commissions, payouts and Autopilot suggestions. Read-only by default and no tool can send money.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
