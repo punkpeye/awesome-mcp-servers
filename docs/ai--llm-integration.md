@@ -1659,3 +1659,5 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [CancelYourSaas/publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp): Writes, scores and publishes SEO articles from Claude to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Free and MIT, runs on your own computer.
 
 - [CancelYourSaas/slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp): Makes TikTok / Instagram photo slideshows; your AI writes the slides and slidecut renders them. Free and MIT, runs on your own computer.
+
+- [CancelYourSaas/hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp): Turns long videos into branded, captioned vertical shorts; your AI picks the moments. Free and MIT, runs on your own computer.
