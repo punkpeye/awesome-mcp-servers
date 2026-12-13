@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "evlease-net-6e3f4c81",
+  "source": {
+    "issue": 9319,
+    "projectUrl": "https://evlease.net"
+  },
+  "links": {
+    "endpoint": "https://evlease.net/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
