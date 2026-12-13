@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kitetasks-kitetasks-mcp-ee731ee5",
+  "source": {
+    "issue": 9345,
+    "projectUrl": "https://github.com/Kitetasks/kitetasks-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.kitetasks.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
