@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-northlarkhq-plaxis-2d-mcp-server-758ae79a",
+  "source": {
+    "issue": 9445,
+    "projectUrl": "https://github.com/northlarkhq/plaxis-2d-mcp-server"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop (MCP Bundle)",
+    "Claude Code",
+    "and any MCP client that runs local stdio servers"
+  ],
+  "license": "MIT"
+}
