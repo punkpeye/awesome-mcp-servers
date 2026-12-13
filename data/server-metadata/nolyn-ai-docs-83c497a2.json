@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nolyn-ai-docs-83c497a2",
+  "source": {
+    "issue": 9340,
+    "projectUrl": "https://www.nolyn.ai/docs"
+  },
+  "links": {
+    "endpoint": "https://www.nolyn.ai/api/mcp"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
