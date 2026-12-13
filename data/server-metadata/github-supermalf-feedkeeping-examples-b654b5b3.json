@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-supermalf-feedkeeping-examples-b654b5b3",
+  "source": {
+    "issue": 9347,
+    "projectUrl": "https://github.com/supermalf/feedkeeping-examples"
+  },
+  "links": {
+    "endpoint": "https://feedkeeping.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "and other clients that support remote streamable-HTTP servers"
+  ],
+  "license": "Hosted service (free plan available); examples repo is MIT"
+}
