@@ -143,3 +143,5 @@ Servers using mapping APIs, providing geolocation services, address lookups, or 
 - [Study Near Me](https://github.com/siroccomask/studynearme-mcp): Find laptop-friendly independent U.S. coffee shops graded A+ to F from customer reviews for Wi-Fi, power outlets, seating, quietness, and evening hours. Install: `claude mcp add --transport http studynearme https://studynearme.com/mcp` or `npx -y github:siroccomask/studynearme-mcp`.
 
 - [Backmaps MCP](https://github.com/backpack-travel/backmaps-mcp): Free zero-API-key MCP server and embed SDK for Backmaps (by Backpack.travel): interactive world travel maps, multi-day routes, geocoding, and shareable map widgets.
+
+- [gewenbo01-debug/placepulse-x402](https://github.com/gewenbo01-debug/placepulse-x402) 📇 🏠 - Zero-API-key OpenStreetMap Overpass POI search, Open-Meteo 7-day weather & Haversine distance/travel-time matrix via Streamable HTTP/stdio MCP & x402 Base USDC.
