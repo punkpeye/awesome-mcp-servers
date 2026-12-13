@@ -813,3 +813,5 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 - [Add to NotebookLM (add-to-notebooklm-mcp)](https://github.com/AndyShaman/add_to_NotebookLM): Zero-dependency local Node.js MCP bridge for Google NotebookLM (Gemini Notebook). Pairs with the open-source Chrome extension over loopback 127.0.0.1 (HMAC-SHA384 authenticated) so AI agents can list notebooks, inspect sources, add URLs, text, or YouTube videos, query NotebookLM chats with citations, and create notebooks without exporting browser cookies.
 
 - [lamp-agent/notion-agent-memory](https://github.com/lamp-agent/notion-agent-memory): Search a local copy of a Notion workspace, look up which decision was in effect on a given date, and cite the original blocks.
+
+- [xyz.golgy/golgy (Golgy)](https://golgy.xyz/docs/mcp): Golgy turns concepts studied in Claude, ChatGPT, or Gemini into visual active-recall exercises (interactive diagrams, open recall, cloze, and code-fill) scheduled with FSRS spaced repetition. Agents can list a learner's study library, save new concepts and exercises from the conversation, and check due recall status.

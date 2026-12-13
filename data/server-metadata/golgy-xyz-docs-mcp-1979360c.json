@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "golgy-xyz-docs-mcp-1979360c",
+  "source": {
+    "issue": 9373,
+    "projectUrl": "https://golgy.xyz/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.golgy.xyz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
