@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-stevensons-28-kreatorflow-mcp-ffb6cf20",
+  "source": {
+    "issue": 9431,
+    "projectUrl": "https://github.com/stevensons-28/kreatorflow-mcp"
+  },
+  "links": {
+    "endpoint": "https://kreatorflow.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "unknown"
+}
