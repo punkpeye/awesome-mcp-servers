@@ -3,6 +3,7 @@
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
 - [SF Tech Events (Luma)](https://github.com/KishSiva/luma-events-mcp): Read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. Hosted Streamable HTTP at `https://rynelabs.com/luma/mcp`; free, no auth, no API key. Tools: `search_events`, `get_event`, `list_categories`. MIT. Docs: https://rynelabs.com/luma. Official MCP Registry id `com.rynelabs/luma`.
+- [StartupSeeker](https://startup-seeker.com/connect/mcp): Search startups, investors, funding rounds, and acquisitions for venture research. Endpoint: `https://startup-seeker.com/mcp/v4`. Transport: streamable-http. Auth: OAuth. Official MCP Registry id `com.startup-seeker/startupseeker`.
 - [LeadMagic](https://github.com/LeadMagic/leadmagic-openai): Research B2B accounts, find and validate work emails, search people and companies, and enrich LeadMagic Tables through OAuth.
 - [InStockFetch MCP](https://github.com/ecom-crawl/instockfetch-mcp): Use six read-only tools for Target US product search, store inventory near a ZIP code, prices and product details, reviews, and store information.
 - [BizNameChecker](https://github.com/onesixbrands/biznamechecker-mcp): A public read-only MCP server for dated LLC, federal trademark, domain, social-handle, and state naming-rule checks.
