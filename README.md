@@ -45,7 +45,6 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 * [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
 * [MCP Context Analyzer & 21-Server Token Benchmark](https://www.educatum.com/tools/mcp-context-analyzer/)
-    (350 tools)
 
 ## Community
 
