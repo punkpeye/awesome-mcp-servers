@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kimoribot-symlink-mcp-f6a29859",
+  "source": {
+    "issue": 9366,
+    "projectUrl": "https://github.com/kimoribot/symlink-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.symlink.online/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SYMLINK_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop/Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "any streamable-HTTP MCP client (server-card at /mcp/server-card",
+    "/.well-known/mcp.json served)"
+  ],
+  "license": "unknown"
+}
