@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "moltcode-com-docs-connect-claude-chatgpt-84cb8787",
+  "source": {
+    "issue": 9387,
+    "projectUrl": "https://moltcode.com/docs/connect-claude-chatgpt/"
+  },
+  "links": {
+    "endpoint": "https://platform.moltcode.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude.ai",
+    "ChatGPT",
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "Proprietary (hosted service)"
+}
