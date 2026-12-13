@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cancelyoursaas-x-mcp-443c2512",
+  "source": {
+    "issue": 9404,
+    "projectUrl": "https://github.com/CancelYourSaas/x-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @cancelyoursaas/x-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}

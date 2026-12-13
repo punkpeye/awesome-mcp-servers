@@ -478,3 +478,5 @@ Servers using tools for browser control, automation, and extracting content from
 - [Scraper Finder](https://scraperfinder.com/mcp-server/): Answer "how do I get data from website X?" for about 170 major websites: the official API route (public, limited, partner-only or none, with its price and limits notes and the docs link) beside ranked hosted scraping tools with price per 1,000 results, core-field coverage and output fields, plus robots.txt and terms facts. `find_by_field` finds tools...
 
 - [mheci/money-extract-mcp](https://github.com/mheci/money-extract-mcp): Stdio MCP wrapper for the Cloudflare Workers edge extraction API (`https://money-extract-api.cf-fc2.workers.dev`) providing form-aware HTML-to-Markdown, bounded <=2MB PDF-to-Markdown, and reasoning-model `<think>` JSON repair with free preview, x402 Base USDC, and RapidAPI Hub support.
+
+- [CancelYourSaas/x-mcp](https://github.com/CancelYourSaas/x-mcp): Finds top posts and reply opportunities on X, drafts, schedules and posts, through a small Chrome extension in your own logged-in browser. Free and MIT, runs on your own computer.
