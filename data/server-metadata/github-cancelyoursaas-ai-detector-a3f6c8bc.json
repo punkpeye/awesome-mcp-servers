@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cancelyoursaas-ai-detector-a3f6c8bc",
+  "source": {
+    "issue": 9403,
+    "projectUrl": "https://github.com/CancelYourSaas/ai-detector"
+  },
+  "install": {
+    "commands": [
+      "npx -y @cancelyoursaas/ai-detector"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}
