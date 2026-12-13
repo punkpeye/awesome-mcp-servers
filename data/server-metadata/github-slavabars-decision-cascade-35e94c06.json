@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-slavabars-decision-cascade-35e94c06",
+  "source": {
+    "issue": 9336,
+    "projectUrl": "https://github.com/slavabars/decision-cascade"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "DECISION_MCP_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "No auth for stdio; bearer token for optional HTTP."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "other MCP clients"
+  ],
+  "license": "Apache-2.0"
+}
