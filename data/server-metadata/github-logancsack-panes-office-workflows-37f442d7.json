@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-logancsack-panes-office-workflows-37f442d7",
+  "source": {
+    "issue": 9333,
+    "projectUrl": "https://github.com/logancsack/panes-office-workflows"
+  },
+  "description": "Windows Server computers for AI agents with PowerShell, file transfer, screenshots, desktop UI automation and browser takeover over remote Streamable HTTP MCP. Desktop Excel, Word and PowerPoint run on the 16 GB size with the user's eligible Microsoft 365 plan.",
+  "links": {
+    "docs": "https://usepanes.com/docs/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key, Authorization: Bearer PANES_API_KEY (catalog and signup tools work without a key)"
+    ]
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9333. Source: - #9188 (merged) updated the entry in `docs/cloud-platforms--services.md` to the description above. - The profile page https://www.tensorblock.co/mcp/servers/github-logancsack-panes-office-workflows-37f442d7..."
+    ]
+  }
+}
