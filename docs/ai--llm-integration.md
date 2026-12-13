@@ -1657,3 +1657,5 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade): It asks typed Noul (yes/no), Choice and Score questions about a state and gets calibrated probabilities back, with a cheap-to-strong cascade and optional feedback/calibration tools.
 
 - [CancelYourSaas/publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp): Writes, scores and publishes SEO articles from Claude to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Free and MIT, runs on your own computer.
+
+- [CancelYourSaas/slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp): Makes TikTok / Instagram photo slideshows; your AI writes the slides and slidecut renders them. Free and MIT, runs on your own computer.
