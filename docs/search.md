@@ -598,3 +598,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [CancelYourSaas/seo-mcp](https://github.com/CancelYourSaas/seo-mcp): Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, AI-readiness and AI-visibility checks for ChatGPT/Claude/Perplexity. Free and MIT, runs on your own computer.
 
 - [EVLease.net EV lease offers (net.evlease/ev-lease-offers)](https://evlease.net): Read-only lookup of live electric car finance offers: search EV lease, UK salary sacrifice, business lease, EV loan and home charger offers in 14 countries (UK, US, NL, DE, BE, FR and more) by country, model and monthly budget; list 100 EV models with their lowest monthly price; and read each country's EV company-car tax rule (UK BIK, Dutch bijtelling,...
+
+- [buffq/ats-jobs-mcp](https://github.com/buffq/ats-jobs-mcp): Pure-HTTP, zero-API-key MCP server, CLI & ESM SDK querying official Greenhouse, Lever & Ashby job board APIs across 166 verified tech/AI companies with salary extraction and benchmark analytics.
