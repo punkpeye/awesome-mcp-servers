@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yordindia-tidybyte-ea4abf9e",
+  "source": {
+    "issue": 9370,
+    "projectUrl": "https://github.com/YORDINDIA/tidybyte"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
