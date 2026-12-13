@@ -482,3 +482,5 @@ Servers using tools for browser control, automation, and extracting content from
 - [CancelYourSaas/x-mcp](https://github.com/CancelYourSaas/x-mcp): Finds top posts and reply opportunities on X, drafts, schedules and posts, through a small Chrome extension in your own logged-in browser. Free and MIT, runs on your own computer.
 
 - [disabro/mokt](https://github.com/disabro/mokt): Mokt captures live Chrome pages as HTML and PNG, including hover states and open menus, and compares a local rebuild with the original at multiple viewport widths. Runs locally; pages stay on your machine.
+
+- [NanoIP Residential MCP (@nanoip/residential-mcp)](https://github.com/nanoip-org/nanoip-residential-mcp): Official MIT MCP server for NanoIP Dynamic Residential Proxies. Includes 3 zero-auth L0 tools (`search_carrier_asns` across 1,390 residential carrier ASNs in 33 countries, `check_native_ip` 4-layer RDAP/BGP/geo/rDNS audit, `compare_proxy_cost`) and 5 local stdio L1 route tools (`list_configured_routes`, `verify_proxy_exit` via live RIPEstat BGP,...

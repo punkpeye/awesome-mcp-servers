@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nanoip-org-nanoip-residential-mcp-62d93b4d",
+  "source": {
+    "issue": 9307,
+    "projectUrl": "https://github.com/nanoip-org/nanoip-residential-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @nanoip/residential-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
