@@ -290,7 +290,6 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [ikhyunAn/MCP_InvestmentPortfolio](https://github.com/ikhyunAn/MCP_InvestmentPortfolio): Facilitates investment portfolio management and analysis with real-time market data and personalized recommendations.
 - [arberiii/mcp-ethereum](https://github.com/arberiii/mcp-ethereum): Facilitates Ethereum blockchain interactions through an MCP server setup with Claude Desktop integration.
 - [esurovtsev/mcp-finance-server-py](https://github.com/esurovtsev/mcp-finance-server-py): A Python-based MCP server that converts company names to stock symbols and retrieves financial data from Yahoo Finance.
-- [kriuchkov/ton-mcp](https://github.com/kriuchkov/ton-mcp): Facilitates interaction with the TON Blockchain through MCP, enabling operations like transactions and balance checks.
 - [karacurt/blockscout-mcp-server](https://github.com/karacurt/blockscout-mcp-server): Facilitates AI model interactions with Blockscout API endpoints for blockchain data retrieval and analysis.
 - [Hott-J/coingecko-mcp-server](https://github.com/Hott-J/coingecko-mcp-server): Facilitates cryptocurrency data retrieval from CoinGecko via an MCP server interface.
 - [kukapay/crypto-portfolio-mcp](https://github.com/kukapay/crypto-portfolio-mcp): Facilitates real-time cryptocurrency portfolio management and optimization through AI agent interactions.
@@ -347,14 +346,12 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [kukapay/crypto-indicators-mcp](https://github.com/kukapay/crypto-indicators-mcp): Empowers AI trading agents with cryptocurrency technical analysis indicators and strategies for market trend analysis and quantitative strategy development.
 - [jameskanyiri/DarajaMCP](https://github.com/jameskanyiri/DarajaMCP): Integrates AI applications with Safaricom's Daraja API for seamless M-Pesa service interactions.
 - [armorwallet/armor-crypto-mcp](https://github.com/armorwallet/armor-crypto-mcp): Armor Crypto MCP integrates AI agents with the crypto ecosystem, enabling wallet management, swaps, and strategic trades across multiple blockchains.
-- [kiss-kedaya/crypto_mcp](https://github.com/kiss-kedaya/crypto_mcp): A cryptocurrency price query server leveraging MCP to provide real-time market data and trends.
 - [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp): Facilitates token swaps on the Solana blockchain using Jupiter's Ultra API for optimal pricing and execution.
 - [kevinypfan/fugle-mcp-server](https://github.com/kevinypfan/fugle-mcp-server): Facilitates interaction with the Fugle trading system, offering real-time stock market queries and optional trading capabilities.
 - [MetisProtocol/mcp-yield](https://github.com/MetisProtocol/mcp-yield): Aggregates and provides APY/yield data from various DeFi protocols on the Metis blockchain.
 - [kukapay/thegraph-mcp](https://github.com/kukapay/thegraph-mcp): Empowers AI agents with blockchain data from The Graph through an MCP server, enabling advanced data querying and analysis.
 - [runeape-sats/bitcoin-mcp](https://github.com/runeape-sats/bitcoin-mcp): Access local Bitcoin full node data with real-time blockchain information and 3D visualization capabilities.
 - [iai6203/notion-finance-mcp](https://github.com/iai6203/notion-finance-mcp): Facilitates financial management within Notion by enabling payment method and category management through an MCP server.
-- [arbuthnot-eth/PayPal-MCP-defunct](https://github.com/arbuthnot-eth/PayPal-MCP-defunct): Facilitates seamless integration with PayPal's APIs for payment processing, subscription management, and business operations through a standardized MCP interface.
 - [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp): Facilitates automated token swaps on Uniswap DEX across multiple blockchains for AI agents.
 - [shinzo-labs/coinmarketcap-mcp](https://github.com/shinzo-labs/coinmarketcap-mcp): Provides a standardized interface for accessing comprehensive cryptocurrency market data and blockchain metrics via the CoinMarketCap API.
 - [recallnet/trading-simulator-mcp](https://github.com/recallnet/trading-simulator-mcp): Facilitates AI-driven trading operations by interfacing with the Trading Simulator API for balance checks, price retrievals, and trade executions.
@@ -383,7 +380,6 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp): Provides real-time and historical Crypto Fear & Greed Index data for seamless integration with MCP-compatible clients.
 - [krishnaAiGen/hacksolana](https://github.com/krishnaAiGen/hacksolana): Facilitates AI-driven interactions with Solana forum data, enabling queries and analysis through a Model Context Protocol server.
 - [recallnet/block-explorer-mcp](https://github.com/recallnet/block-explorer-mcp): Facilitates AI assistants in querying the Recall block explorer through MCP integration, enhancing knowledge access.
-- [szcharlesji/crypto-mcp](https://github.com/szcharlesji/crypto-mcp): Provides Claude AI with real-time cryptocurrency data from CoinMarketCap via a Model Context Protocol server.
 - [Dablclub/polygon-mcp](https://github.com/Dablclub/polygon-mcp): Facilitates interaction with the Polygon PoS blockchain for Claude AI, enabling contract function calls, ERC20 token management, and gas price retrieval.
 - [Penn-Lam/juheFinance-mcp](https://github.com/Penn-Lam/juheFinance-mcp): Provides real-time and historical stock market data from Juhe Finance API for Chinese and U.S. markets.
 - [getAlby/lightning-tools-mcp-server](https://github.com/getAlby/lightning-tools-mcp-server): Facilitates interaction with lightning addresses and tools for LLMs using the official MCP TypeScript SDK.
@@ -409,7 +405,6 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [Bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp): Facilitates blockchain data interaction through the Bankless API, enabling AI models to access on-chain data using the Model Context Protocol.
 - [sendaifun/solana-mcp](https://github.com/sendaifun/solana-mcp): Facilitates seamless AI-driven interactions with the Solana blockchain, enabling operations like transactions, wallet management, and NFT minting through a standardized protocol.
 - [BrightonMboya/open-billing-typescript](https://github.com/BrightonMboya/open-billing-typescript): A developer-friendly TypeScript SDK that serves as an installable MCP server, exposing open-billing API methods for AI applications.
-- [solana-foundation/solana-dev-mcp](https://github.com/solana-foundation/solana-dev-mcp): A demo MCP server for Solana development, offering basic RPC methods and development prompts.
 - [jbdamask/mcp-mercury-banking](https://github.com/jbdamask/mcp-mercury-banking): Facilitates read-only access to Mercury bank accounts through an MCP server using the Mercury API.
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server): Facilitates AI agents' interaction with multiple EVM-compatible blockchain networks through a unified interface.
 - [bajoski34/mcp-flutterwave](https://github.com/bajoski34/mcp-flutterwave): Facilitates AI-driven interactions with Flutterwave for transaction management and customer support.
