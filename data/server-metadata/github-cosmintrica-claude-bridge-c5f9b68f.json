@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cosmintrica-claude-bridge-c5f9b68f",
+  "source": {
+    "issue": 9396,
+    "projectUrl": "https://github.com/cosmintrica/claude-bridge"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code (Claude Desktop's Code tab and the CLI)",
+    "Codex"
+  ],
+  "license": "MIT"
+}
