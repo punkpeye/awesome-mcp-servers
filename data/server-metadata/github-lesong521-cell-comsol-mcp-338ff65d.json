@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lesong521-cell-comsol-mcp-338ff65d",
+  "source": {
+    "issue": 9303,
+    "projectUrl": "https://github.com/lesong521-cell/COMSOL-MCP"
+  },
+  "install": {
+    "commands": [
+      "uvx comsol-mcp serve --backend mock",
+      "comsol-mcp serve --session client-server --cores 4",
+      "docker run -i --rm ghcr.io/lesong521-cell/comsol-mcp:latest"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "OpenAI Codex CLI",
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Cherry Studio",
+    "OpenCode"
+  ],
+  "license": "MIT"
+}
