@@ -3666,6 +3666,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 - [ArtBreguez/greeks-mcp](https://github.com/ArtBreguez/greeks-mcp) [![ArtBreguez/greeks-mcp MCP server](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Live options analytics: Greeks, GEX/DEX and gamma flip, max pain, unusual flow, IV surface, expected move, term structure, a screener and GEX heatmap.
 
 ### 🎯 <a name="marketing"></a>Marketing
+- [Media-Atlas-Team/swipeharbor-mcp](https://github.com/Media-Atlas-Team/swipeharbor-mcp) ☁️ - Hosted Streamable HTTP MCP server (`https://swipeharbor.com/mcp`) for searching live direct-response ads, HTTP redirect funnels, and spoken Rumble video transcripts across NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble.
 
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
