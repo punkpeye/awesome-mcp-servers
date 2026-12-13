@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-celery-pub-celery-agent-96d3fefe",
+  "source": {
+    "issue": 9427,
+    "projectUrl": "https://github.com/celery-pub/celery-agent"
+  },
+  "install": {
+    "commands": [
+      "npm ci --omit=dev --ignore-scripts",
+      "node protocol/scripts/mcp-server.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop and other MCP clients with local stdio support."
+  ],
+  "license": "MIT"
+}
