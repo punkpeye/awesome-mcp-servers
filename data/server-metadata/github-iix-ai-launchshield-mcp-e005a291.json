@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iix-ai-launchshield-mcp-e005a291",
+  "source": {
+    "issue": 9377,
+    "projectUrl": "https://github.com/iix-ai/launchshield-mcp"
+  },
+  "install": {
+    "commands": [
+      "launchshield-mcp"
+    ],
+    "env": [
+      "LAUNCHSHIELD_UNLOCK_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "optional-api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
