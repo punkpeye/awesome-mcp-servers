@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-andyshaman-add-to-notebooklm-a8caef6c",
+  "source": {
+    "issue": 9438,
+    "projectUrl": "https://github.com/AndyShaman/add_to_NotebookLM"
+  },
+  "install": {
+    "commands": [
+      "npx -y add-to-notebooklm-mcp",
+      "add-to-notebooklm-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex",
+    "Antigravity",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Cline",
+    "and any stdio MCP client"
+  ],
+  "license": "MIT"
+}
