@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "caldrin-co-search-9875b71b",
+  "source": {
+    "issue": 9451,
+    "projectUrl": "https://caldrin.co/search"
+  },
+  "links": {
+    "endpoint": "https://search.caldrin.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
