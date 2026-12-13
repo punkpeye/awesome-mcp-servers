@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ztxtech-layer-guard-c391fc17",
+  "source": {
+    "issue": 9343,
+    "projectUrl": "https://github.com/ztxtech/layer-guard"
+  },
+  "install": {
+    "commands": [
+      "uvx --python 3.13 --from git+https://github.com/ztxtech/layer-guard@51f0434e50668ad0917626c8ea825981705a39f5 layer-guard-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP TypeScript SDK 1.32.2 (stdio client)"
+  ],
+  "license": "MIT"
+}
