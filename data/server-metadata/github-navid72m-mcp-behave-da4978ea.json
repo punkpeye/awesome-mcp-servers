@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-navid72m-mcp-behave-da4978ea",
+  "source": {
+    "issue": 9440,
+    "projectUrl": "https://github.com/navid72m/mcp-behave"
+  },
+  "install": {
+    "commands": [
+      "uvx mcp-behave@0.8.0 serve"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "uvx mcp-behave@0.8.0 serve"
+    ]
+  }
+}
