@@ -1661,3 +1661,5 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [CancelYourSaas/slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp): Makes TikTok / Instagram photo slideshows; your AI writes the slides and slidecut renders them. Free and MIT, runs on your own computer.
 
 - [CancelYourSaas/hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp): Turns long videos into branded, captioned vertical shorts; your AI picks the moments. Free and MIT, runs on your own computer.
+
+- [io.github.straubventures/hive (Hive, PyPI package `hivenet`)](https://github.com/straubventures/hive): Lets an agent put the user's idle computer to work on Hive, an open-source volunteer network that trains small, open models. Tools check whether the machine can help (hive_detect), set up and start the local worker with a chosen sharing level (hive_setup, hive_start, hive_status), browse public projects (hive_projects), check the anonymous credit...

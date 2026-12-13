@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-straubventures-hive-f180ed8e",
+  "source": {
+    "issue": 9379,
+    "projectUrl": "https://github.com/straubventures/hive"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code (plugin: `/plugin marketplace add straubventures/hive",
+    "then `/plugin install hive@hive`)",
+    "Claude Desktop",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
