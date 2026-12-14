@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coachybit-apix402data-mcp-b376308d",
+  "source": {
+    "issue": 9568,
+    "projectUrl": "https://github.com/CoachyBit/apix402data-mcp"
+  },
+  "links": {
+    "endpoint": "https://apix402data.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
