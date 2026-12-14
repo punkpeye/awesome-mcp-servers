@@ -3666,7 +3666,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
-- [stdelprato/apify-mcp-b2b-suite](https://github.com/stdelprato/apify-mcp-b2b-suite) 🐍 ☁️ - 10 lightweight HTTP-first (<2s) B2B intelligence, e-commerce, and monitoring tools via Apify: B2B contact/WhatsApp/pixel enrichment, GEO/llms.txt audits, SPF/DMARC/SSL deliverability, Shopify apps/themes, ATS hiring intent (Greenhouse/Lever/Ashby), and stateful Shopify/VTEX/WooCommerce price-drop alerts.
+- [stdelprato/apify-mcp-b2b-suite](https://github.com/stdelprato/apify-mcp-b2b-suite) [![stdelprato/apify-mcp-b2b-suite MCP server](https://glama.ai/mcp/servers/stdelprato/apify-mcp-b2b-suite/badges/score.svg)](https://glama.ai/mcp/servers/stdelprato/apify-mcp-b2b-suite) 🐍 ☁️ - 17 lightweight HTTP-first (<2s) B2B intelligence, KYB, domain security, and e-commerce tools via Apify & stdio: B2B contact/pixel enrichment, GEO/llms.txt audits, SPF/DMARC/SSL/RDAP/CT security monitoring, Shopify apps/themes, ATS hiring intent, GLEIF/SEC KYB, and stateful price-drop alerts.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
