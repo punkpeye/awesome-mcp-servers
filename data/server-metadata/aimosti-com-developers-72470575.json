@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aimosti-com-developers-72470575",
+  "source": {
+    "issue": 9615,
+    "projectUrl": "https://www.aimosti.com/developers"
+  },
+  "links": {
+    "endpoint": "https://www.aimosti.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary (hosted service)"
+}
