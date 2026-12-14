@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yenmulla-moonlist-243e556c",
+  "source": {
+    "issue": 9472,
+    "projectUrl": "https://github.com/yenmulla/Moonlist"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Yenmulla in #9472 under the community profile-claim process.",
+      "Requested profile metadata in #9472: Category: Finance & Crypto Transport: streamable-http Auth: oauth Install confidence: low License: unknown Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Yenmulla"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
