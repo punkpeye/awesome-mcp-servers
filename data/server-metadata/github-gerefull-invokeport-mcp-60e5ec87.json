@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gerefull-invokeport-mcp-60e5ec87",
+  "source": {
+    "issue": 9531,
+    "projectUrl": "https://github.com/gerefull/invokeport-mcp"
+  },
+  "links": {
+    "endpoint": "https://invokeport.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "Node.js 22.5+ with npx -y invokeport-mcp@0.2.0 and INVOKEPORT_ORIGIN set to https://invokeport.com. Remote endpoint https://invokeport.com/api/mcp. Discovery works without a key. Execution of data tools requires a scoped API key."
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "MIT"
+}
