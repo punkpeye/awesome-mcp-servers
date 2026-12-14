@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cerebrixos-org-brand-mcp-servers-a89435bd",
+  "source": {
+    "issue": 9589,
+    "projectUrl": "https://github.com/cerebrixos-org/brand-mcp-servers/tree/HEAD/watchtower"
+  },
+  "links": {
+    "endpoint": "https://watchtower.cerebrixos.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Cline and Grok Bot"
+  ],
+  "license": "Proprietary (hosted service)"
+}
