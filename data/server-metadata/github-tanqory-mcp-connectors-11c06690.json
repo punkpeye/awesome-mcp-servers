@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tanqory-mcp-connectors-11c06690",
+  "source": {
+    "issue": 9470,
+    "projectUrl": "https://github.com/tanqory/mcp-connectors"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @tanqory in #9470 under the community profile-claim process.",
+      "Requested profile metadata in #9470: - Homepage: https://tanqory.com - Documentation: https://docs.tanqory.com/connectors/ - Support: https://tanqory.com/contact - Public connection manifests: https://github.com/tanqory/mcp-connectors - Store endpoint:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@tanqory"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
