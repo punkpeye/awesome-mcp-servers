@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fliclabs-creditable-mcp-a3110ea0",
+  "source": {
+    "projectUrl": "https://github.com/FlicLabs/creditable-mcp"
+  },
+  "links": {
+    "repo": "https://github.com/FlicLabs/creditable-mcp",
+    "docs": "https://creditable.vc/agents",
+    "homepage": "https://creditable.vc",
+    "endpoint": "https://creditable.vc/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No account or API key. The founder must approve the exact application and attachments before submit_project."
+    ]
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http creditable https://creditable.vc/mcp",
+      "codex mcp add creditable --url https://creditable.vc/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "tools": {
+    "names": [
+      "search_investor_routes",
+      "find_builder_resources",
+      "read_program",
+      "validate_submission",
+      "submit_project"
+    ],
+    "count": 5,
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
