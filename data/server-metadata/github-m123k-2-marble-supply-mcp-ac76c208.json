@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-m123k-2-marble-supply-mcp-ac76c208",
+  "source": {
+    "issue": 9556,
+    "projectUrl": "https://github.com/m123k-2/marble-supply-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.marble.supply/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service. The public repository contains connection instructions and the registry manifest."
+}
