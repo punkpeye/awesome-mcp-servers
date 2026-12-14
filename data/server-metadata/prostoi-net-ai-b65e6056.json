@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "prostoi-net-ai-b65e6056",
+  "source": {
+    "issue": 9515,
+    "projectUrl": "https://prostoi.net/ai"
+  },
+  "links": {
+    "endpoint": "https://mcp.prostoi.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any client that supports remote Streamable HTTP servers"
+  ],
+  "license": "Proprietary (hosted service)"
+}
