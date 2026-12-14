@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sheepdontmoo-agent-file-tools-mcp-6004e1a4",
+  "source": {
+    "issue": 9500,
+    "projectUrl": "https://github.com/sheepdontmoo/agent-file-tools-mcp"
+  },
+  "links": {
+    "endpoint": "https://agent-file-tools.basdesignco.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "Proprietary hosted service. Public manifest and examples."
+}
