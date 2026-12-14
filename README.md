@@ -3811,6 +3811,8 @@ Tools for creating and editing marketing content, working with web meta data, pr
 - [prepublish/prepublish-mcp](https://github.com/prepublish/prepublish-mcp) [![prepublish/prepublish-mcp MCP server](https://glama.ai/mcp/servers/prepublish/prepublish-mcp/badges/score.svg)](https://glama.ai/mcp/servers/prepublish/prepublish-mcp) 🎖️ 📇 ☁️ - Audit YouTube scripts before recording: hook, structure and pacing scores, drop-off passages, policy and inauthentic-content checks, and runtime estimates.
 - [verma6uc/mach-gtm-mcp](https://github.com/verma6uc/mach-gtm-mcp) [![verma6uc/mach-gtm-mcp MCP server](https://glama.ai/mcp/servers/verma6uc/mach-gtm-mcp/badges/score.svg)](https://glama.ai/mcp/servers/verma6uc/mach-gtm-mcp) 📇 🏠 🍎 🪟 🐧 - Five outbound sales helpers for B2B teams: build an ICP, draft a cold email or LinkedIn message from a buying signal you provide, get a prospect research checklist, score a lead 0-100 against your ICP, and lay out a multi-touch sequence. Works only from what you give it; it does not look anything up or send anything.
 
+- [ieyer/negeny-ai-visibility](https://github.com/ieyer/negeny-ai-visibility) ☁️ - Negency AI Visibility: free AI-visibility gate check for any brand website (crawler access, server-side rendering, entity identity, answerable content) via remote MCP, no API key. Endpoint: https://mcp.negency.com/mcp
+
 ### 📊 <a name="monitoring"></a>Monitoring
 
 Access and analyze application monitoring data. Enables AI models to review error reports and performance metrics.
