@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "truthsignal-com-054b7a8c",
+  "source": {
+    "issue": 9504,
+    "projectUrl": "https://truthsignal.com"
+  },
+  "links": {
+    "endpoint": "https://truthsignal.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any client that supports remote Streamable HTTP servers"
+  ],
+  "license": "Proprietary (hosted service)"
+}
