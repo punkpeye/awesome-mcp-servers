@@ -462,6 +462,7 @@ Access and explore art collections, cultural heritage, and museum databases. Ena
 - [smeet666/mcp-bideetmusique](https://github.com/smeet666/mcp-bideetmusique) [![smeet666/mcp-bideetmusique MCP server](https://glama.ai/mcp/servers/smeet666/mcp-bideetmusique/badges/score.svg)](https://glama.ai/mcp/servers/smeet666/mcp-bideetmusique) 📇 ☁️ 🍎 🪟 🐧 - Search Bide & Musique's hand-catalogued collection of forgotten French songs by performer, title, writer, lyrics, label or year, and read full records.
 
 ### 📐 <a name="architecture-and-design"></a>Architecture & Design
+- [DepthCarve](https://depthcarve.com/depth-map-api) ☁️ - True 16-bit CNC router and fiber/CO2 laser relief depth-map generator, machine preset lookup, and scrap-waste ROI estimator over Streamable HTTP MCP with OAuth 2.1.
 - [AETumiApp/aetumi-mcp](https://github.com/AETumiApp/aetumi-mcp) [![AETumiApp/aetumi-mcp MCP server](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp) 📇 ☁️ - AETumi MCP — gateway for AI coding assistants (Claude Code, Cursor, Codex) to production-ready Three.js/WebGL 3D web components, templates and interactive scenes.
 
 Design and visualize software architecture, system diagrams, and technical documentation. Enables AI models to generate professional diagrams and architectural documentation.
@@ -3667,6 +3668,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [FindWorkEmails](https://findworkemails.com/docs/mcp) ☁️ - Pay-as-you-go verified B2B work email finder and live SMTP deliverability verifier over Streamable HTTP MCP with OAuth 2.1 (never-expiring credit packs; misses auto-refund 0 credits).
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
@@ -3924,6 +3926,7 @@ Access and analyze application monitoring data. Enables AI models to review erro
 
 Provides the ability to handle multimedia, such as audio and video editing, playback, format conversion, also includes video filters, enhancements, and so on
 
+- [SeedVR2](https://seedvr2.net/skill.md) ☁️ - Cloud 4K AI video restoration and upscaling MCP server (0 GB local VRAM) with OAuth 2.1, credit estimation, async 4K job submission, and automatic failure refunds.
 - [06ketan/slideshot](https://github.com/06ketan/slideshot) [![06ketan/slideshot MCP server](https://glama.ai/mcp/servers/06ketan/slideshot/badges/score.svg)](https://glama.ai/mcp/servers/06ketan/slideshot) 📇 🏠 🍎 🪟 🐧 - Convert HTML into PDF, PNG, WebP or PPTX slide carousels with themes for LinkedIn, Instagram, pitch decks and infographics, rendered via Puppeteer.
 - [1000ri-jp/atsurae](https://github.com/1000ri-jp/atsurae) 🐍 ☁️ 🍎 🪟 🐧 - Video editing: timeline editing, five-layer compositing, semantic operations and FFmpeg rendering to 1080p H.264.
 - [a-y-ibrahim/after-effects-mcp](https://github.com/a-y-ibrahim/after-effects-mcp) [![a-y-ibrahim/after-effects-mcp MCP server](https://glama.ai/mcp/servers/a-y-ibrahim/after-effects-mcp/badges/score.svg)](https://glama.ai/mcp/servers/a-y-ibrahim/after-effects-mcp) 📇 🏠 🍎 🪟 - Control Adobe After Effects: run ExtendScript, render in the background and inspect comps and layers, with Arabic/RTL and multilingual support.
