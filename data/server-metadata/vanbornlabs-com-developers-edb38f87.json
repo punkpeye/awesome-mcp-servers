@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vanbornlabs-com-developers-edb38f87",
+  "source": {
+    "issue": 9575,
+    "projectUrl": "https://vanbornlabs.com/developers/"
+  },
+  "links": {
+    "endpoint": "https://vanbornlabs.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports Streamable HTTP remote servers"
+  ],
+  "license": "unknown"
+}
