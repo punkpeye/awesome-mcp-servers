@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ymchominzzo-k-prompt-skill-42313067",
+  "source": {
+    "issue": 9475,
+    "projectUrl": "https://github.com/ymchominzzo/k-prompt-skill"
+  },
+  "links": {
+    "endpoint": "https://k-prompt.ai.studio/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Codex and any streamable-HTTP MCP client"
+  ],
+  "license": "MIT-0"
+}
