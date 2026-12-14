@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-navid72m-mcp-behave-da4978ea",
   "source": {
-    "issue": 9440,
+    "issue": 9474,
     "projectUrl": "https://github.com/navid72m/mcp-behave"
   },
   "install": {
@@ -13,9 +13,40 @@
     "confidence": "medium"
   },
   "auth": {
-    "type": "unknown",
+    "type": "none",
+    "notes": []
+  },
+  "description": "Runtime security auditing and monitoring for MCP servers, with native Linux and macOS tracing, behavioral lockfiles, tool-call correlation, and experimental Linux eBPF monitoring.",
+  "links": {
+    "docs": "https://github.com/navid72m/mcp-behave/blob/main/docs/mcp_security_assistant.md"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "audit_server",
+      "inspect_manifest",
+      "scan_client_configs",
+      "list_monitored_servers",
+      "get_security_overview",
+      "get_session_summary",
+      "query_runtime_events"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
     "notes": [
-      "uvx mcp-behave@0.8.0 serve"
+      "Metadata updated from issue #9474. Source: Maintainer submission by @navid72m. No environment variables or network authentication are required for basic local stdio initialization. Active auditing requires operator-configured execution authorization. -..."
     ]
   }
 }
