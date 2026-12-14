@@ -4054,6 +4054,8 @@ Servers for controlling the desktop operating system: screenshots, window manage
 - [AmrDab/clawdcursor](https://github.com/AmrDab/clawdcursor) [![AmrDab/clawdcursor MCP server](https://glama.ai/mcp/servers/AmrDab/clawdcursor/badges/score.svg)](https://glama.ai/mcp/servers/AmrDab/clawdcursor) 📇 🏠 🍎 🪟 🐧 - Desktop control for any AI agent on Windows, macOS and Linux. Reads the screen as text (accessibility tree, then OCR) and acts on controls by name, with screenshots only as a last resort, so a task costs a fraction of the tokens of a screenshot loop. 7 compound tools, one safety gate, verifies its own actions, and pauses for the user at sign-ins. Local-only, any tool-calling model.
 - [protocorn/clippy-vision](https://github.com/protocorn/clippy-vision) [![protocorn/clippy-vision MCP server](https://glama.ai/mcp/servers/protocorn/clippy-vision/badges/score.svg)](https://glama.ai/mcp/servers/protocorn/clippy-vision) 🐍 🏠 🪟 🍎 - Fully local screen-aware assistant: exposes window titles, accessibility text and OCR of what's on screen plus local RAG memory, powered by Ollama models with nothing leaving the machine.
 
+- [shifatmasud/winpod](https://github.com/shifatmasud/winpod) 🏎️ 🏠 🪟 - Let an AI agent see and drive a spare Windows PC (screenshot, click, type, keys, scroll, open apps) over MCP. Single .exe with embedded Tailscale Funnel and OAuth device-flow pairing; pc:read/pc:control scopes enforced server-side, console excluded from screen capture so the pairing code can't leak. No install, no admin.
+
 ### 🎙️ <a name="podcasts"></a>Podcasts
 
 Servers for podcast analytics, search, hosting, and discovery.
