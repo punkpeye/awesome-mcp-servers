@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-contextary-hammer-mcp-plugins-65a207e1",
+  "source": {
+    "issue": 9559,
+    "projectUrl": "https://github.com/Contextary/Hammer-MCP-Plugins"
+  },
+  "install": {
+    "commands": [
+      "hammer-mcp-cli.exe --stdio --auto"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "No bearer token is passed to the stdio transport. The product separately requires user-completed account sign-in and an active trial/license for mapping tools. Do not mark the product as unrestricted or credential-free."
+    ]
+  },
+  "clients": [
+    "Local Windows MCP clients",
+    "including Cline",
+    "Codex",
+    "Claude Code and compatible MCPB hosts. [Acceptance scope](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/acceptance.md): MCP discovery and a real Cline account_status response verified",
+    "not a claim that every tool or clean-machine setup has been tested."
+  ],
+  "license": "Commercial / proprietary application. Integration distribution includes its own license/notices. Do not label the..."
+}
