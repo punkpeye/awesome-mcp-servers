@@ -5329,7 +5329,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [awkoy/notion-mcp-server](https://github.com/awkoy/notion-mcp-server) [![awkoy/notion-mcp-server MCP server](https://glama.ai/mcp/servers/awkoy/notion-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/awkoy/notion-mcp-server) 📇 🏠 🍎 🪟 🐧 - Context-efficient Notion access: pages, databases, blocks, comments, files and templates through a minimal tool set, with token auth for headless use.
 - [awkoy/replicate-flux-mcp](https://github.com/awkoy/replicate-flux-mcp) 📇 ☁️ - Generate images via the Replicate API.
 - [awwaiid/mcp-server-taskwarrior](https://github.com/awwaiid/mcp-server-taskwarrior) 🏠 📇 - Basic local Taskwarrior usage: add, update and remove tasks.
-- [Fermium/peel-good-inc](https://github.com/Fermium/peel-good-inc) 🏠 🍎 - Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.
+- [Fermium/peel-good-inc](https://github.com/Fermium/peel-good-inc) [![Fermium/peel-good-inc MCP server](https://glama.ai/mcp/servers/Fermium/peel-good-inc/badges/score.svg)](https://glama.ai/mcp/servers/Fermium/peel-good-inc) 🏠 🍎 - Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.
 - [microsoft/mcp](https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server) 🎖️ #️⃣ ☁️ - Access Azure services including Storage, Cosmos DB and Azure Monitor.
 - [Badhansen/notion-mcp](https://github.com/Badhansen/notion-mcp) 🐍 ☁️ - Manage personal todo lists via Notion's API.
 - [bart6114/my-bear-mcp-server](https://github.com/bart6114/my-bear-mcp-server/) 📇 🏠 🍎 - Read notes and tags from the Bear note-taking app directly from its SQLite database.
