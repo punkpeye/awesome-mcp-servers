@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "isonyma-com-mcp-16102791",
+  "source": {
+    "issue": 9527,
+    "projectUrl": "https://isonyma.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.isonyma.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "ISONYMA_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude.ai",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "ChatGPT"
+  ],
+  "license": "Hosted service (skill and examples repo anyoneElse1/isonyma is MIT)"
+}
