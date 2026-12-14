@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ymchominzzo-cellmath-mcp-eb834405",
+  "source": {
+    "issue": 9468,
+    "projectUrl": "https://github.com/ymchominzzo/cellmath-mcp"
+  },
+  "links": {
+    "endpoint": "https://cellmath.ai.studio/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:ymchominzzo/cellmath-mcp connect",
+      "npx -y github:ymchominzzo/cellmath-mcp"
+    ],
+    "env": [
+      "CELLMATH_MCP_URL",
+      "CELLMATH_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI",
+    "Cline"
+  ],
+  "license": "MIT"
+}
