@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "justrank-it-en-mcp-b6a5cc69",
+  "source": {
+    "issue": 9540,
+    "projectUrl": "https://justrank.it/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://justrank.it/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "claude.ai",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "unknown (hosted commercial service, no public source)"
+}
