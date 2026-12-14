@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mailtrap-mailtrap-mcp-34dcb914",
+  "source": {
+    "projectUrl": "https://github.com/mailtrap/mailtrap-mcp"
+  },
+  "links": {
+    "repo": "https://github.com/mailtrap/mailtrap-mcp",
+    "docs": "https://docs.mailtrap.io/for-ai-agents/tools/mcp-server",
+    "homepage": "https://mailtrap.io"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-mailtrap"
+    ],
+    "env": [
+      "MAILTRAP_API_TOKEN",
+      "MAILTRAP_ACCOUNT_ID",
+      "DEFAULT_FROM_EMAIL"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "MAILTRAP_API_TOKEN is required for all tools. MAILTRAP_ACCOUNT_ID is required for templates, sending stats, email logs, domains and suppressions; DEFAULT_FROM_EMAIL is optional."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
