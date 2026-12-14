@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dominiclifuchun-cell-security-deposit-rules-ebfcd55f",
+  "source": {
+    "issue": 9644,
+    "projectUrl": "https://github.com/dominiclifuchun-cell/security-deposit-rules"
+  },
+  "links": {
+    "endpoint": "https://depositrefundkit.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
