@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lpm-ai-vodkagta-mcp-bfb7aa6b",
+  "source": {
+    "issue": 9637,
+    "projectUrl": "https://github.com/lpm-ai/vodkagta-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm ci --omit=dev --ignore-scripts",
+      "node index.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Tested with the official MCP TypeScript SDK client over stdio."
+  ],
+  "license": "Unspecified"
+}
