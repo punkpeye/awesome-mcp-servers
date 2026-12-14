@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "botbop-club-90d8e9da",
+  "source": {
+    "issue": 9630,
+    "projectUrl": "https://botbop.club"
+  },
+  "links": {
+    "endpoint": "https://botbop.club/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
