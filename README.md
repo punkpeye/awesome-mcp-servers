@@ -3668,6 +3668,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [bryanphandhy/meta-ads-b2b-leads-n8n-mcp-starter](https://github.com/bryanphandhy/meta-ads-b2b-leads-n8n-mcp-starter) 🐍 ☁️ - Chain live Meta Ad Library winning ads (with EU DSA reach & longevity scoring) into MX-verified B2B website leads, role-ranked emails, and 36 ad-pixel/tech signals via lightweight Apify Actors.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
