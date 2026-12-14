@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sipyourdrink-ltd-yople-f3ee838c",
+  "source": {
+    "issue": 9477,
+    "projectUrl": "https://github.com/sipyourdrink-ltd/yople"
+  },
+  "links": {
+    "endpoint": "https://yople.org/mcp"
+  },
+  "install": {
+    "commands": [
+      "python -B catalog_mcp.py"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code"
+  ],
+  "license": "Apache-2.0"
+}
