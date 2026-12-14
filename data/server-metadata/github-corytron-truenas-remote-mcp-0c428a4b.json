@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-corytron-truenas-remote-mcp-0c428a4b",
+  "source": {
+    "issue": 9612,
+    "projectUrl": "https://github.com/corytron/truenas-remote-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "claude.ai custom connectors",
+    "Claude scheduled tasks",
+    "Claude Code"
+  ],
+  "license": "Apache-2.0"
+}
