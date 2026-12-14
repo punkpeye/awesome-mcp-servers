@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-proxy-monster-mcp-099e0370",
+  "source": {
+    "issue": 9494,
+    "projectUrl": "https://github.com/proxy-monster/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.proxy.monster/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any client with remote Streamable HTTP support"
+  ],
+  "license": "MIT"
+}
