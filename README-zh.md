@@ -668,6 +668,7 @@ AI助手可以通过翻译工具和服务在不同语言之间翻译内容。
 - [growilabs/growi-mcp-server](https://github.com/growilabs/growi-mcp-server) 🎖️ 📇 ☁️ - 与 GROWI API 集成的官方 MCP 服务器。
 - [JamesANZ/medical-mcp](https://github.com/JamesANZ/medical-mcp) 📇 🏠 - 一个MCP服务器，提供对医疗信息、药物数据库和医疗保健资源的访问。使AI助手能够查询医疗数据、药物相互作用和临床指南。
 - [SPL-BGU/PlanningCopilot](https://github.com/SPL-BGU/PlanningCopilot) [glama](https://glama.ai/mcp/servers/SPL-BGU/planning-copilot) 🐍🏠 - 一种增强型 LLM 工具系统，支持完整的 PDDL 规划流程，无需领域训练即可提高 PDDL 问题的解决可靠性。
+- [mumingcgy/leetcode-coach-mcp](https://github.com/mumingcgy/leetcode-coach-mcp) 🐍☁️ - 面向力扣中国站（leetcode.cn）与国际站（leetcode.com）的双站刷题教练 MCP：自动汇总今日刷题与错题知识点、内置艾宾浩斯复习错题本、支持字节/小红书/阿里/腾讯大厂定向排期，并可自动沉淀 Markdown 复盘笔记与本地 Agent 面经题库双向联动。
 
 ## 框架
 
