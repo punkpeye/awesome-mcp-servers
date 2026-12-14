@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-connabyss-bite-ac90abb5",
+  "source": {
+    "issue": 9634,
+    "projectUrl": "https://github.com/connabyss/bite"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @connabyss in #9634 under the community profile-claim process.",
+      "Requested profile metadata in #9634: Category: Code Analysis & Quality Transport: stdio Auth: none Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@connabyss"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
