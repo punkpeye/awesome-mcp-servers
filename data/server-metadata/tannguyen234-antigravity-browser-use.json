@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tannguyen234-antigravity-browser-use",
+  "source": {
+    "projectUrl": "https://github.com/TanNguyen234/antigravity-browser-use"
+  },
+  "links": {
+    "repo": "https://github.com/TanNguyen234/antigravity-browser-use",
+    "docs": "https://github.com/TanNguyen234/antigravity-browser-use#readme"
+  },
+  "install": {
+    "commands": [
+      "node scripts/cua-browser-wrapper.mjs mcp --grant existing-profile"
+    ],
+    "env": [
+      "AGY_COMPACT_TOOLS=true",
+      "AGY_SC_MAX_CHARS=12000",
+      "AGY_PAGE_MAX_CHARS=24000"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Runs locally against the user's running Google Chrome profile (--grant existing-profile) with zero API keys."
+    ]
+  },
+  "tools": {
+    "count": 21,
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
