@@ -5,8 +5,16 @@
     "issue": 9345,
     "projectUrl": "https://github.com/Kitetasks/kitetasks-mcp"
   },
+  "description": "Plan your day from Google Tasks and Google Calendar (read only), and list, search, create, update, complete, move and delete tasks, and create and rename task lists. Free hosted server with Google sign-in; no Google Cloud project or API key.",
   "links": {
+    "docs": "https://kitetasks.com/mcp",
+    "homepage": "https://kitetasks.com",
     "endpoint": "https://mcp.kitetasks.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
   },
   "transport": [
     "streamable-http"
@@ -14,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "The client opens a Google sign-in. No API key or environment variables."
     ]
   },
   "clients": [
@@ -25,5 +33,24 @@
     "Cursor",
     "VS Code"
   ],
+  "tools": {
+    "count": 13,
+    "names": [
+      "list_accounts",
+      "list_task_lists",
+      "list_tasks",
+      "search_tasks",
+      "plan_day",
+      "create_task",
+      "create_tasks",
+      "update_task",
+      "complete_task",
+      "move_task",
+      "delete_task",
+      "create_task_list",
+      "rename_task_list"
+    ],
+    "source": "self_reported"
+  },
   "license": "MIT"
 }
