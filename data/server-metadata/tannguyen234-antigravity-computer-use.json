@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tannguyen234-antigravity-computer-use",
+  "source": {
+    "projectUrl": "https://github.com/TanNguyen234/antigravity-computer-use"
+  },
+  "links": {
+    "repo": "https://github.com/TanNguyen234/antigravity-computer-use",
+    "docs": "https://github.com/TanNguyen234/antigravity-computer-use#readme"
+  },
+  "install": {
+    "commands": [
+      "node scripts/cua-desktop-wrapper.mjs mcp"
+    ],
+    "env": [
+      "AGY_COMPACT_TOOLS=true",
+      "AGY_BORDER_ENABLED=true",
+      "AGY_SC_MAX_CHARS=12000"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Runs locally via cua-driver UIA with a 3-tier PreToolUse safety gate and zero API keys."
+    ]
+  },
+  "tools": {
+    "count": 36,
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
