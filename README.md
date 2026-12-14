@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://velopact.com/icon-192.png" height="14"/> [Velopact](https://github.com/AliAdil55/velopact-mcp) - Zero-knowledge AES-256-GCM e-signatures, Ed25519 verification, 67 remote MCP tools, and 11 pay-per-outcome compliance and contract audit packs.
 
 
 <br />
