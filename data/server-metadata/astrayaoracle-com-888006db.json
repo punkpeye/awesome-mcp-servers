@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "astrayaoracle-com-888006db",
+  "source": {
+    "issue": 9576,
+    "projectUrl": "https://astrayaoracle.com"
+  },
+  "links": {
+    "endpoint": "https://astrayaoracle.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports Streamable HTTP remote servers"
+  ],
+  "license": "unknown"
+}
