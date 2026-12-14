@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "coherta-com-uk-399b3a83",
+  "source": {
+    "issue": 9492,
+    "projectUrl": "https://www.coherta.com/uk"
+  },
+  "links": {
+    "endpoint": "https://mcp.coherta.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary hosted service"
+}
