@@ -2268,6 +2268,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 Provides access to documentation and shortcuts for working on embedded devices.
 
 - [0x1abin/matter-controller-mcp](https://github.com/0x1abin/matter-controller-mcp) 📇 📟 - Control and interact with Matter devices via a Matter controller.
+- [3444170875qqcom-blip/silicon-lens](https://github.com/3444170875qqcom-blip/silicon-lens) 📇 🏠 📟 🍎 🪟 🐧 - Local PDF datasheet register/pinout parser, Saleae/Sigrok I2C/SPI trace disassembler, and KiCad `.kicad_sch` schematic auditor MCP server.
+- [3444170875qqcom-blip/timing-lens](https://github.com/3444170875qqcom-blip/timing-lens) 📇 🏠 📟 🍎 🪟 🐧 - Local FPGA/ASIC static timing report (Quartus, Vivado, OpenSTA, nextpnr), 4-state VCD waveform, SDC linter, and SARIF 2.1.0 MCP server.
 - [JannLeo/telinksdk-builder-mcp](https://github.com/JannLeo/telinksdk-builder-mcp) [![JannLeo/telinksdk-builder-mcp MCP server](https://glama.ai/mcp/servers/JannLeo/telinksdk-builder-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JannLeo/telinksdk-builder-mcp) 🐍 🏠 🪟 🐧 🍎 - Build Telink and other embedded SDKs (Eclipse headless, Make or generic) via natural language, with automatic build pattern detection.
 - [adancurusul/embedded-debugger-mcp](https://github.com/adancurusul/embedded-debugger-mcp) 🦀 📟 - Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes.
 - [adancurusul/serial-mcp-server](https://github.com/adancurusul/serial-mcp-server) 🦀 📟 - Serial port communication.
