@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "picorn-com-mcp-0fa3a4e4",
+  "source": {
+    "issue": 9620,
+    "projectUrl": "https://picorn.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://picorn.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (custom connector)",
+    "Claude Code",
+    "ChatGPT (developer mode)",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary hosted service (not open source). Official MCP Registry: io.github.cueqzapper/picorn"
+}
