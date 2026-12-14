@@ -3145,6 +3145,7 @@ Connect AI agents to industrial equipment, machinery, and operational technology
 - [purinzan/gx3-cli-mcp](https://github.com/purinzan/gx3-cli-mcp) [![purinzan/gx3-cli-mcp MCP server](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp/badges/score.svg)](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp) 🐍 🏠 🪟 - Unofficial, read-only analysis of Mitsubishi MELSEC GX Works3 PLC projects: trace ladder logic, find device reads and writes and search device comments.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
+- [awehq/awe-mcp](https://github.com/awehq/awe-mcp) [![awehq/awe-mcp MCP server](https://glama.ai/mcp/servers/awehq/awe-mcp/badges/score.svg)](https://glama.ai/mcp/servers/awehq/awe-mcp) 📇 ☁️ - Personal assistant MCP (memory, calendar, mail, files, reminders, browser errands) via Streamable HTTP + OAuth at https://mcp.awe.run/mcp; docs https://awe.run/mcp/.
 
 Persistent memory storage using knowledge graph structures. Enables AI models to maintain and query structured information across sessions.
 - [eddyflores100-lang/alethech](https://github.com/eddyflores100-lang/alethech) [![eddyflores100-lang/alethech MCP server](https://glama.ai/mcp/servers/eddyflores100-lang/alethech/badges/score.svg)](https://glama.ai/mcp/servers/eddyflores100-lang/alethech) 📇 🏠 🍎 🪟 🐧 - Verifiable Ed25519-signed agent memory chain with fail-closed verification; offline-first TF-IDF recall (zero LLM tokens at runtime), artifact audit, durable snapshots with zero secret leakage, and a measured 42-second disaster-recovery drill.
