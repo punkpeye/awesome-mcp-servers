@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dijkstralabsact-mailpreflight-e2feec49",
+  "source": {
+    "issue": 9502,
+    "projectUrl": "https://github.com/dijkstralabsact/mailpreflight"
+  },
+  "install": {
+    "commands": [
+      "docker run -i --rm ghcr.io/dijkstralabsact/email-preflight-mcp",
+      "npx -y github:dijkstralabsact/mailpreflight"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
