@@ -3667,6 +3667,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [moncy-eng/permit-intel-gtm-templates](https://github.com/moncy-eng/permit-intel-gtm-templates) 🐍 ☁️ 🍎 🪟 🐧 - Live US building permits (30 metros), 12-state contractor license/bonding verification, municipal code violations, and commercial Certificates of Occupancy (CofO) for B2B outbound and property intelligence.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
