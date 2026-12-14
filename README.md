@@ -2323,6 +2323,7 @@ MCP servers for learning management systems (LMS) and educational tools.
 - [peopleworks/SignsofAI](https://github.com/peopleworks/SignsofAI/tree/main/src/SignsOfAI.Mcp) [![peopleworks/SignsofAI MCP server](https://glama.ai/mcp/servers/peopleworks/SignsofAI/badges/score.svg)](https://glama.ai/mcp/servers/peopleworks/SignsofAI) #️⃣ 🏠 🍎 🪟 🐧 - Explainable AI-writing detection and originality checking in English and Spanish, plus citation checks and hidden-character detection.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
+- [yefanTao/storeguard-mcp](https://github.com/yefanTao/storeguard-mcp) [![yefanTao/storeguard-mcp MCP server](https://glama.ai/mcp/servers/yefanTao/storeguard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yefanTao/storeguard-mcp) 🐘 🏠 - Safety-first read-only MCP server for WooCommerce (HPOS-ready, WordPress.org plugin) with built-in PII redaction and order/inventory/revenue analytics for Claude Desktop and Cursor.
 
 MCP servers for e-commerce platforms and online store management.
 
