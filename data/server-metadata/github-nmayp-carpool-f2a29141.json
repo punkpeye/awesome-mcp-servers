@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nmayp-carpool-f2a29141",
+  "source": {
+    "projectUrl": "https://github.com/nmayp/carpool"
+  },
+  "install": {
+    "commands": [
+      "uvx --from carpool-agents carpool-mcp"
+    ],
+    "confidence": "medium"
+  }
+}

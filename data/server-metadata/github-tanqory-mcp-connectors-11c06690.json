@@ -5,6 +5,38 @@
     "issue": 9470,
     "projectUrl": "https://github.com/tanqory/mcp-connectors"
   },
+  "description": "Tanqory Store connects to one store for products, orders, inventory, content and themes. Tanqory Partners connects separately to partner organizations for development stores and theme reviews. Use the Store URL for get_shop or https://mcp.tanqory.com/partners for partner_organizations. The two Claude Code commands register hosted services. Neither requires a local server process.",
+  "links": {
+    "repo": "https://github.com/tanqory/mcp-connectors",
+    "docs": "https://docs.tanqory.com/connectors/",
+    "homepage": "https://tanqory.com",
+    "endpoint": "https://mcp.tanqory.com"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http tanqory-store https://mcp.tanqory.com",
+      "claude mcp add --transport http tanqory-partners https://mcp.tanqory.com/partners"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with S256 PKCE. Review requested permissions before connecting. Changes require appropriate access and confirmation.",
+      "The generated URL selects one store during sign-in. For Partners, connect separately to https://mcp.tanqory.com/partners with the partners scope. Access depends on your organization roles."
+    ]
+  },
+  "tools": {
+    "names": [
+      "get_shop",
+      "partner_organizations"
+    ],
+    "source": "self_reported"
+  },
   "verification": {
     "status": "self_reported",
     "notes": [
