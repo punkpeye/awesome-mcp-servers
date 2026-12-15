@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sagox-planpeek-fac00cef",
+  "source": {
+    "issue": 9989,
+    "projectUrl": "https://github.com/sagox/planpeek"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
