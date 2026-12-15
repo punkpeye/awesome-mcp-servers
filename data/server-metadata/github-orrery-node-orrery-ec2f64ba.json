@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-orrery-node-orrery-ec2f64ba",
+  "source": {
+    "issue": 9802,
+    "projectUrl": "https://github.com/orrery-node/orrery"
+  },
+  "install": {
+    "commands": [
+      "npx -y orrery-node mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
