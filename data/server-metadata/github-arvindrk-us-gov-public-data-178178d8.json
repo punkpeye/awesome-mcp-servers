@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-arvindrk-us-gov-public-data-178178d8",
+  "source": {
+    "issue": 9762,
+    "projectUrl": "https://github.com/arvindrk/us-gov-public-data"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @arvindrk in #9762 under the community profile-claim process.",
+      "Requested profile metadata in #9762: Category: Data Analysis & Business Intelligence Transport: stdio, streamable-http Auth: none Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@arvindrk"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
