@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lymvista-deskdive-500f6ac2",
+  "source": {
+    "issue": 9895,
+    "projectUrl": "https://github.com/lymvista/DeskDive"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "DEEPSEEK_API_KEY",
+      "GEMINI_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode"
+  ],
+  "license": "MIT OR Apache-2.0"
+}
