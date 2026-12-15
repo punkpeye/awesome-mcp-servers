@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "typeza-ai-ai-assistants-eebe54ce",
+  "source": {
+    "issue": 9833,
+    "projectUrl": "https://typeza.ai/ai-assistants"
+  },
+  "links": {
+    "endpoint": "https://api.typeza.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "Proprietary (hosted service)"
+}
