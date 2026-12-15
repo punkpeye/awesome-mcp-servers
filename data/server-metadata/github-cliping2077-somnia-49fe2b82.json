@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cliping2077-somnia-49fe2b82",
+  "source": {
+    "projectUrl": "https://github.com/Cliping2077/somnia"
+  },
+  "install": {
+    "commands": [
+      "npx -y @cliping2077/somnia"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
