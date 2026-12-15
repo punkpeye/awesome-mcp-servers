@@ -1,7 +1,8 @@
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildCatalogFromMarkdown } from "./buildCatalog.js";
 import { readMetadataSidecars } from "./metadata.js";
+import { hasFreshRemoteVerification, readRemoteProbeSnapshot } from "./remoteProbe.js";
 import { readGitLineMetadata } from "./sourceMetadata.js";
 
 const readme = readFileSync("README.md", "utf8");
@@ -23,7 +24,16 @@ const result = buildCatalogFromMarkdown(
   docsByPath,
   readMetadataSidecars(),
   sourceMetadataByLocation,
+  readRemoteProbeSnapshot(),
 );
+
+// Railway rebuilds from the upload. Reject a missing, stale or mismatched
+// probe on that second build even if its build context omitted the input file.
+const requireProbe = process.env.REMOTE_PROBE_SNAPSHOT_PATH === "data/build-probe.json" ||
+  (existsSync("data/build-info.json") && JSON.parse(readFileSync("data/build-info.json", "utf8")).requireProbe === true);
+if (requireProbe && !result.entries.some((entry) => hasFreshRemoteVerification(entry))) {
+  throw new Error("No current remote verification in a probe-enabled build.");
+}
 
 mkdirSync("data", { recursive: true });
 writeFileSync("data/catalog.json", `${JSON.stringify(result.entries, null, 2)}\n`);

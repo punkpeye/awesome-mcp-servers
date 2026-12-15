@@ -38,5 +38,19 @@
     "Gemini CLI",
     "Cline"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @ymchominzzo in #9662 under the community profile-claim process.",
+      "Requested profile metadata in #9662: Category: Knowledge Management & Memory Transport: stdio, streamable-http Auth: bearer Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@ymchominzzo"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
