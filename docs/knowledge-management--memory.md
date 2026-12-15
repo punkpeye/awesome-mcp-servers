@@ -2,6 +2,8 @@
 
 Servers connecting to personal knowledge bases, flashcard apps, building/querying knowledge graphs, or providing persistent memory for LLMs.
 
+- [Etude](https://github.com/Zibhelina/etude): Built-in local stdio MCP server for Etude, a free, open-source, local-first flashcard and Markdown notes app. Exposes tools for decks, programmable cards, study sessions, notes, canvases, kanban boards, databases, and study calendars. Docs: https://etude.study/docs/mcp.
+  
 - [Can MCP](https://can.zeeland.studio/mcp): Built-in local MCP server for Can, a local-first infinite canvas for notes, documents, images, flowcharts, and multi-level mind maps on macOS and Web. Lets Claude Desktop, Claude Code, Codex, and MCP clients inspect selected cards, create boards, organize notes, and build or expand flowcharts and mind maps over loopback (127.0.0.1) with read-only defaults and undo history. Free to use (proprietary desktop/web app). Docs: https://can.zeeland.studio/mcp.
 
 - [Memos (memos.day)](https://memos.day/docs/integrations/mcp/): Streamable HTTP MCP server built into Memos (`memos.day`, Rust/Axum personal notebook for thoughts, photos, and voice notes). Exposes 36 curated operations for memos, comments, attachments, reactions, references, saved views, spaces, and members over `/mcp` with bearer token authentication respecting account and space permissions. Docs: https://memos.day/docs/integrations/mcp/.
