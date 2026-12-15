@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lsszz2100-grok-builders-kit-a563213d",
+  "source": {
+    "issue": 9841,
+    "projectUrl": "https://github.com/lsszz2100/grok-builders-kit"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "XAI_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Any MCP stdio client (Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code)"
+  ],
+  "license": "MIT"
+}
