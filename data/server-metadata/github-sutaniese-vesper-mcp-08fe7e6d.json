@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sutaniese-vesper-mcp-08fe7e6d",
+  "source": {
+    "projectUrl": "https://github.com/sutaniese/vesper-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @vespermcp/mcp-server@1.7.3"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
