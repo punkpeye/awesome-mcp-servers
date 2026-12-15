@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-meridianmindx-aiwarroom-mcp-e1fb94f3",
+  "source": {
+    "issue": 9771,
+    "projectUrl": "https://github.com/meridianmindx/aiwarroom-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y aiwarroom-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor and any stdio MCP client"
+  ],
+  "license": "MIT (code), CC BY 4.0 (price data)"
+}
