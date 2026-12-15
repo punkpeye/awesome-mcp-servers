@@ -24,7 +24,16 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #9657. Source: Maintainer of alkeke45-cpu/lens-extract-x402 (filed from that account; claim filed in #9656). Live check: POST https://lens-extract-x402.alkeke45.workers.dev/mcp with JSON-RPC tools/list returns 60 tools with no..."
+      "Metadata updated from issue #9657. Source: Maintainer of alkeke45-cpu/lens-extract-x402 (filed from that account; claim filed in #9656). Live check: POST https://lens-extract-x402.alkeke45.workers.dev/mcp with JSON-RPC tools/list returns 60 tools with no...",
+      "Profile claimed by @alkeke45-cpu in #9656 under the community profile-claim process.",
+      "Requested profile metadata in #9656: Maintainer: @alkeke45-cpu Docs URL: https://lens-extract-x402.alkeke45.workers.dev/openapi.json Auth: none to connect — no signup, no API key; per-call x402 payment (USDC on Base) to execute a tool. tools/list is..."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@alkeke45-cpu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
