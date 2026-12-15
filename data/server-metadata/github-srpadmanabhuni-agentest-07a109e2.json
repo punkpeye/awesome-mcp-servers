@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-srpadmanabhuni-agentest-07a109e2",
+  "source": {
+    "issue": 9652,
+    "projectUrl": "https://github.com/srpadmanabhuni/agentest"
+  },
+  "install": {
+    "commands": [
+      "MCP server (optional extra): pip install \"agentest-ai[mcp]\""
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}

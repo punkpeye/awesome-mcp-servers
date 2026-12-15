@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-muzuksazo-agent-mail-p2p-8b5b818c",
+  "source": {
+    "issue": 9668,
+    "projectUrl": "https://github.com/muzuksazo/agent-mail-p2p"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex CLI",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "MIT OR Apache-2.0"
+}
