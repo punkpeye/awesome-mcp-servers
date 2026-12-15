@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ryder777777-darwin-omega-wealth-swarm-b167796e",
+  "source": {
+    "issue": 9912,
+    "projectUrl": "https://github.com/ryder777777/darwin-omega-wealth-swarm"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Remote (streamable-http), no install: ```json {\"mcpServers\":{\"darwin-income\":{\"type\":\"http\",\"url\":\"https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp\"}}} ``` Unpaid `tools/call` returns x402 payment terms; pay and retry..."
+    ]
+  }
+}
