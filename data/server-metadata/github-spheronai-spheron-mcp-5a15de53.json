@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-spheronai-spheron-mcp-5a15de53",
+  "source": {
+    "issue": 9836,
+    "projectUrl": "https://github.com/spheronai/spheron-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @rekpero in #9836 under the community profile-claim process.",
+      "Requested profile metadata in #9836: Category: Cloud Platforms & Services Transport: streamable-http Auth: oauth Install confidence: low License: MIT Verification: partial"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@rekpero"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
