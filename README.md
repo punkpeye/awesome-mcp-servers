@@ -137,6 +137,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
 
+- [rhinorescuejason-cpu/social-video-packager-mcp](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp) [![rhinorescuejason-cpu/social-video-packager-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp) 📇 🏠 🍎 🪟 🐧 - Zero-dependency local FFmpeg MCP server & CLI packaging one master video for YouTube Shorts (first-3s hook strip audit), Instagram Reels (seamless loop + `1080x1350` 4:5 cover PNG), X (Twitter) Phoenix (`<=40fps`, `yuv420p`, `-14 LUFS`, `+faststart`) & TikTok (`-n` no-clobber).
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
