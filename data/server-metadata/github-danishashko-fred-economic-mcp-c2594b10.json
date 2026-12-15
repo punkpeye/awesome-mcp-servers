@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-danishashko-fred-economic-mcp-c2594b10",
+  "source": {
+    "projectUrl": "https://github.com/danishashko/fred-economic-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y fred-economic-mcp"
+    ],
+    "env": [
+      "FRED_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}
