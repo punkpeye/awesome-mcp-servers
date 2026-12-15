@@ -2326,7 +2326,7 @@ MCP servers for learning management systems (LMS) and educational tools.
 
 MCP servers for e-commerce platforms and online store management.
 
-- [jackmaikr4-sketch/ai-price-mcp](https://github.com/jackmaikr4-sketch/ai-price-mcp) 📇 🏠 - Real-time AI subscription, account, recharge & LLM API price comparison across 2,300+ storefronts and 87,000+ live offers (ChatGPT, Claude, Gemini, Antigravity, SuperGrok, Cursor), powered by [aiprice.top](https://aiprice.top/).
+- [jackmaikr4-sketch/ai-price-mcp](https://github.com/jackmaikr4-sketch/ai-price-mcp) [![jackmaikr4-sketch/ai-price-mcp MCP server](https://glama.ai/mcp/servers/jackmaikr4-sketch/ai-price-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jackmaikr4-sketch/ai-price-mcp) 📇 🏠 - Real-time AI subscription, account, recharge & LLM API price comparison across 2,300+ storefronts and 87,000+ live offers (ChatGPT, Claude, Gemini, Antigravity, SuperGrok, Cursor), powered by [aiprice.top](https://aiprice.top/).
 
 - [HasData/walmart-mcp](https://github.com/HasData/walmart-mcp) [![HasData/walmart-mcp MCP server](https://glama.ai/mcp/servers/HasData/walmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/walmart-mcp) 📇 ☁️ - Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada.
 - [forgemeshlabs/shopscout-mcp](https://github.com/forgemeshlabs/shopscout-mcp) [![forgemeshlabs/shopscout-mcp MCP server](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Let your agent shop and compare: Shopify catalog search, offer ranking and shipping-plan comparison, $0.01 USDC per call via x402 on Base.
