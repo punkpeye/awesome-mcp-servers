@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-get-mcp-ads-google-ads-mcp-server-a40f8e60",
+  "source": {
+    "projectUrl": "https://github.com/get-mcp-ads/google-ads-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y @getmcpads/google-ads-mcp-server"
+    ],
+    "env": [
+      "GOOGLE_ADS_DEVELOPER_TOKEN",
+      "GOOGLE_ADS_CLIENT_ID",
+      "GOOGLE_ADS_CLIENT_SECRET",
+      "GOOGLE_ADS_REFRESH_TOKEN"
+    ],
+    "confidence": "medium"
+  }
+}
