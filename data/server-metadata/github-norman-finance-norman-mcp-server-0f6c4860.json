@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-norman-finance-norman-mcp-server-0f6c4860",
+  "source": {
+    "issue": 9740,
+    "projectUrl": "https://github.com/norman-finance/norman-mcp-server"
+  },
+  "description": "Find missing receipts, match payments to invoices and review German VAT and Polish JPK records with Norman Finance.",
+  "links": {
+    "docs": "https://norman.finance/de/en/mcp",
+    "endpoint": "https://mcp.norman.finance/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 using a Norman account and browser sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini CLI",
+    "Cursor",
+    "Cline",
+    "n8n"
+  ],
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9740. Source: I work on Norman Finance. The [existing profile](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/data/profiles/github-norman-finance-norman-mcp-server-0f6c4860.json) has no endpoint or setup link, and..."
+    ]
+  }
+}
