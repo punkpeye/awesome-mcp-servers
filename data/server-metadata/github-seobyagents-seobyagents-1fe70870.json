@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-seobyagents-seobyagents-1fe70870",
+  "source": {
+    "issue": 9926,
+    "projectUrl": "https://github.com/SeoByAgents/seobyagents"
+  },
+  "links": {
+    "endpoint": "https://seobyagents.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx seobyagents init"
+    ],
+    "env": [
+      "YOUR_SEOBYAGENTS_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Setup documented for Claude Code",
+    "Codex and Cursor. Public metadata and tool discovery tested",
+    "no authenticated end-to-end pass in these clients is claimed here."
+  ],
+  "license": "MIT for the public client and skills; hosted server is closed-source."
+}
