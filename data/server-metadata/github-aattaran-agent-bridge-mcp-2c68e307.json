@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aattaran-agent-bridge-mcp-2c68e307",
+  "source": {
+    "projectUrl": "https://github.com/aattaran/agent-bridge-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:aattaran/agent-bridge-mcp mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}

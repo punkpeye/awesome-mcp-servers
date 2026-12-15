@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-raunaqbn-html-docs-skill-b88efffc",
+  "source": {
+    "projectUrl": "https://github.com/raunaqbn/html-docs-skill"
+  },
+  "install": {
+    "commands": [
+      "npx -y @html-docs/cli --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
