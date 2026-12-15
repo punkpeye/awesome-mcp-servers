@@ -1,0 +1,71 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zibhelina-etude-a0d7e01c",
+  "source": {
+    "issue": 9874,
+    "projectUrl": "https://github.com/Zibhelina/etude"
+  },
+  "links": {
+    "docs": "https://etude.study/docs/mcp"
+  },
+  "install": {
+    "commands": [
+      "etude mcp"
+    ],
+    "env": [
+      "ETUDE_DB",
+      "ETUDE_MCP_PROFILE"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Windsurf",
+    "any stdio MCP client"
+  ],
+  "tools": {
+    "count": 22,
+    "names": [
+      "notify",
+      "notes_tree",
+      "notes_search",
+      "notes_read",
+      "notes_create",
+      "notes_append",
+      "notes_patch",
+      "notes_block",
+      "notes_canvas",
+      "notes_kanban",
+      "notes_database",
+      "notes_edit",
+      "notes_organize",
+      "notes_view",
+      "home_summary",
+      "calendar_read",
+      "calendar_write",
+      "plugins_info",
+      "widget_ui",
+      "etudim",
+      "etude_help",
+      "etude_run"
+    ],
+    "source": "self_reported"
+  },
+  "license": "AGPL-3.0-only",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9874. Source: Official MCP documentation: https://etude.study/docs/mcp (this URL is documentation only, not an HTTP/SSE MCP endpoint). Server implementation:..."
+    ]
+  }
+}
