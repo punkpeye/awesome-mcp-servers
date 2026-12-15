@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-niranravindran-siftctx-2c10bf52",
+  "source": {
+    "issue": 9844,
+    "projectUrl": "https://github.com/niranravindran/siftctx"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI",
+    "OpenCode"
+  ],
+  "license": "Apache-2.0"
+}

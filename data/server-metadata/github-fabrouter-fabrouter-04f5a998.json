@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fabrouter-fabrouter-04f5a998",
+  "source": {
+    "issue": 9861,
+    "projectUrl": "https://github.com/FabRouter/fabrouter"
+  },
+  "links": {
+    "endpoint": "https://fabrouter.vbottechnologies.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx fabrouter"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (claude.ai and Claude Code)",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}
