@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yagcioglutoprak-crossmem-dc3ee148",
+  "source": {
+    "issue": 9686,
+    "projectUrl": "https://github.com/yagcioglutoprak/crossmem"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex CLI"
+  ],
+  "license": "MIT"
+}
