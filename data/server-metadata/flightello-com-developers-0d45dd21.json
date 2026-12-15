@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "flightello-com-developers-0d45dd21",
+  "source": {
+    "issue": 9982,
+    "projectUrl": "https://flightello.com/developers"
+  },
+  "links": {
+    "endpoint": "https://flightello.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code)"
+  ],
+  "license": "Hosted service (source not public)"
+}
