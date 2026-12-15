@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "zerokolejek-pl-85eb8371",
+  "source": {
+    "issue": 9747,
+    "projectUrl": "https://zerokolejek.pl"
+  },
+  "links": {
+    "endpoint": "https://zerokolejek.pl/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "node index.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

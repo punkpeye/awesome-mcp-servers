@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "outcaps-com-api-211e71c2",
+  "source": {
+    "issue": 9732,
+    "projectUrl": "https://outcaps.com/api"
+  },
+  "links": {
+    "endpoint": "https://outcaps.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key (`X-API-Key` or `Authorization: Bearer`; free 15-minute tier available at https://outcaps.com/api)"
+    ]
+  }
+}
