@@ -6,6 +6,7 @@ import type {
   ParsedMarkdownEntry,
 } from "./types.js";
 import { CATEGORY_TO_DOCS_PATH } from "./category-map.js";
+import { findLaunchCommand } from "../../config-generator/src/generateConfig.js";
 import { parseMarkdownEntries, slugFromUrl } from "./parseMarkdown.js";
 import { applyRemoteProbe, type RemoteProbeResult } from "./remoteProbe.js";
 
@@ -307,7 +308,7 @@ function withDerivedSignals(entry: CatalogEntry): CatalogEntry {
 }
 
 function isInstallReady(entry: CatalogEntry): boolean {
-  const hasInstallTarget = entry.install.commands.length > 0 || Boolean(entry.links.endpoint);
+  const hasInstallTarget = Boolean(entry.links.endpoint || findLaunchCommand(entry));
   const hasKnownTransport = entry.transport.some((transport) => transport !== "unknown");
 
   return hasInstallTarget && hasKnownTransport && entry.install.confidence !== "low";
@@ -424,6 +425,9 @@ function looksLikeRemoteEndpoint(url: string): boolean {
     const parsed = new URL(url);
     const hostname = parsed.hostname.toLowerCase().replace(/^www\./, "");
     const pathname = parsed.pathname.toLowerCase().replace(/\/+$/, "");
+
+    // Directory listings are not MCP endpoints, even when their path begins with /mcp/.
+    if (hostname === "glama.ai" && pathname.startsWith("/mcp/servers/")) return false;
 
     return (
       hostname.startsWith("mcp.") ||

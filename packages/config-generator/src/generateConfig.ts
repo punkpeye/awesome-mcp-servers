@@ -36,7 +36,7 @@ export const generateClientConfig = (
   entry: CatalogEntry,
   client: ClientName
 ): GeneratedConfig => {
-  const launch = findLaunchCommand(entry.install.commands);
+  const launch = findLaunchCommand(entry);
   const serverConfig = buildServerConfig(entry, launch);
 
   return {
@@ -144,9 +144,14 @@ const buildNotes = (entry: CatalogEntry, launch: string[] | null): string[] => {
   return notes;
 };
 
-const findLaunchCommand = (commands: string[]): string[] | null => {
-  for (const command of commands) {
+export const findLaunchCommand = (entry: CatalogEntry): string[] | null => {
+  for (const command of entry.install.commands) {
     const parts = splitCommand(command);
+
+    // For HTTP-only profiles prefer the endpoint over local utility scripts.
+    if (entry.links.endpoint && !entry.transport.includes("stdio") &&
+        entry.transport.some(t => t === "streamable-http" || t === "sse") &&
+        /^(node|python3?)$/i.test(parts[0])) continue;
 
     if (isLaunchCommand(command, parts)) {
       return parts;
@@ -156,14 +161,28 @@ const findLaunchCommand = (commands: string[]): string[] | null => {
   return null;
 };
 
-const isNpxSetup = (parts: string[]): boolean => {
-  if (parts[0]?.toLowerCase() !== "npx") return false;
-  const pkg = parts.findIndex((part, index) => index > 0 && !part.startsWith("-"));
-  return pkg > 0 && parts[pkg + 1] === "setup";
+// Skip runner options, including the package spec in `uvx --from pkg cmd` and `npx -p pkg cmd`.
+const runnerTarget = (parts: string[]): number => {
+  let index = 1;
+  while (parts[index]?.startsWith("-")) {
+    index += ["--from", "--python", "--with", "--registry", "--package", "-p"].includes(parts[index]) ? 2 : 1;
+  }
+  return index;
+};
+
+const isNpxSetup = (parts: string[]): boolean =>
+  parts[0]?.toLowerCase() === "npx" && parts[runnerTarget(parts) + 1] === "setup";
+
+const isOneOff = (parts: string[], index: number): boolean => {
+  const action = parts[index] ?? "";
+  return /^(setup|init|install|login|signup|pair|deploy|help|add|register)$/.test(action) ||
+    (action === "agent" && parts[index + 1] === "register") ||
+    (action === "mcp" && parts[index + 1] === "add");
 };
 
 const isLaunchCommand = (command: string, parts: string[]): boolean => {
-  if (parts.length === 0 || /(?:&&|\|\||[;|<>])/.test(command)) {
+  if (parts.length === 0 || /(?:&&|[;|<>]|\s#|\s\((?:Python|PyPI)\b)/.test(command) ||
+      parts.includes("--help") || parts.includes("--print")) {
     return false;
   }
 
@@ -183,27 +202,30 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "run" && parts.length > 2;
   }
 
-  if (normalizedBinary === "npx") {
-    return !isNpxSetup(parts);
-  }
-
-  if (normalizedBinary === "uvx") {
-    return true;
+  if (normalizedBinary === "npx" || normalizedBinary === "uvx") {
+    const target = runnerTarget(parts);
+    return target < parts.length && !/^add-mcp(?:@|$)/.test(parts[target]) && !isOneOff(parts, target + 1);
   }
 
   if (normalizedBinary === "docker") {
-    return firstArg === "run";
+    return firstArg === "run" && parts.slice(2).some(part => !part.startsWith("-"));
   }
 
-  if (normalizedBinary === "node" || normalizedBinary === "python" || normalizedBinary === "python3") {
-    return true;
+  if (normalizedBinary === "python" || normalizedBinary === "python3") {
+    if (firstArg === "-m") return Boolean(parts[2]) && !["pip", "venv"].includes(parts[2]) && !isOneOff(parts, 3);
+    return Boolean(firstArg) && !isOneOff(parts, 2);
+  }
+
+  if (normalizedBinary === "node") {
+    return Boolean(firstArg) && !isOneOff(parts, 2);
   }
 
   if (normalizedBinary === "npm") {
     return firstArg === "exec" || firstArg === "start";
   }
 
-  return normalizedBinary.includes("mcp");
+  return binary !== "MCP" && !/^mcp\.json:?$/i.test(binary) && !/^https?:/i.test(binary) &&
+    normalizedBinary.includes("mcp") && !isOneOff(parts, 1);
 };
 
 const splitCommand = (command: string): string[] => {

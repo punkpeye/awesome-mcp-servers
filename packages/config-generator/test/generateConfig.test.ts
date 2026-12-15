@@ -90,6 +90,31 @@ describe("generateClientConfig", () => {
     expect(generated.notes.join(" ")).not.toContain("setup");
   });
 
+  it.each([
+    "npx wrangler deploy", "npx -y demo-mcp login", "npx skills add owner/project",
+    "npx --registry https://registry.npmjs.org demo setup", "uvx --with mcp demo login",
+    "npx smithery mcp add demo", "npx atxp agent register", "relaymcp setup", "relaymcp mcp --print",
+    "python3 -m pip install -r requirements.txt", "python -m venv .venv",
+    "npx", "uvx", "docker run --network=none", "MCP registry name: example", "mcp.json:",
+    "https://example.org/mcp", "uvx demo # usage", "npx demo --help",
+  ])("skips %s in favor of the actual server", (command) => {
+    const entry = createEntry({
+      install: { commands: [command, "python -m memory_book mcp"], env: [], confidence: "medium" },
+    });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "python", args: ["-m", "memory_book", "mcp"],
+    });
+  });
+
+  it("uses the HTTP endpoint instead of a skills installer or local utility script", () => {
+    const entry = createEntry({
+      links: { ...createEntry().links, endpoint: "https://example.org/mcp" },
+      transport: ["streamable-http"],
+      install: { commands: ["npx skills add owner/demo", "node bin/demo.mjs drops"], env: [], confidence: "medium" },
+    });
+    expect(generateClientConfig(entry, "codex").config.mcpServers[entry.id]).toEqual({ url: entry.links.endpoint });
+  });
+
   it("does not treat a flag value named setup as an npx subcommand", () => {
     const entry = createEntry({
       install: { commands: ["npx -y demo-mcp --profile setup"], env: [], confidence: "medium" },

@@ -252,6 +252,31 @@ describe("buildCatalogFromMarkdown", () => {
     expect(entry?.license).toBe("MIT");
   });
 
+  it.each([
+    { commands: ["pip install demo"], endpoint: null, ready: false },
+    { commands: ["npx wrangler deploy"], endpoint: null, ready: false },
+    { commands: ["npx demo login"], endpoint: "https://example.org/mcp", ready: true },
+    { commands: ["npx demo init", "npx demo start"], endpoint: null, ready: true },
+  ])("derives installReady from launch or endpoint: $commands", ({ commands, endpoint, ready }) => {
+    const url = "https://github.com/owner/demo";
+    const metadata: CatalogMetadataOverride = {
+      links: { endpoint }, transport: [endpoint ? "streamable-http" : "stdio"],
+      install: { commands, confidence: "medium" },
+    };
+    const result = buildCatalogFromMarkdown(`## Experimental\n- [Demo](${url}): Demo server.`,
+      new Map(), new Map([[slugFromUrl(url), metadata]]));
+    expect(result.entries[0].installReady).toBe(ready);
+  });
+
+  it("does not fall back to a Glama listing for an incomplete docker command", () => {
+    const result = buildCatalogFromMarkdown([
+      "## Experimental",
+      "- [Demo](https://github.com/owner/demo): stdio. `docker run --network=none`. [Glama](https://glama.ai/mcp/servers/owner/demo)",
+    ].join("\n"), new Map());
+    expect(result.entries[0].links.endpoint).toBeNull();
+    expect(result.entries[0].installReady).toBe(false);
+  });
+
   it("applies sidecar metadata over markdown inference", () => {
     const projectUrl = "https://github.com/owner/plain-mcp";
     const id = slugFromUrl(projectUrl);
