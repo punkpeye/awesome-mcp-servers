@@ -1,6 +1,7 @@
 ## 📈 Marketing, Sales & CRM
 
 Servers integrating with CRM platforms, marketing analytics, customer data platforms, or advertising platforms.
+- [Real Data Tech Stack](https://realdatahq.com/docs/tech-stack-api): Official hosted server for Real Data. Look up the technologies any website runs (CMS, ecommerce platform, analytics, payments, CRM, hosting) from its home page and DNS records, list the domains that use a given technology, and find sites that recently added or dropped one. 5 tools. Hosted Streamable HTTP at `https://realdatahq.com/mcp`; requires a paid Real Data API key in the `x-api-key` header. Official MCP Registry id `com.realdatahq/tech-stack`. Hosted service is proprietary.
 
 - [RankConsole (ai.rankconsole/rankconsole)](https://rankconsole.ai/?utm_source=tensorblock&utm_medium=directory&utm_campaign=listing): Measure how visible a business is in Google Search, Google Maps and AI answers (ChatGPT, Gemini, Perplexity, AI Overviews, AI Mode): rankings, competitors, gaps and the fix for each gap; start measurements and mark fixes as done. Hosted Streamable HTTP at `https://rankconsole.ai/mcp`; OAuth sign-in, requires a RankConsole account. Official MCP Registry id `ai.rankconsole/rankconsole`. [Docs](https://rankconsole.ai/api-docs). Hosted service is proprietary.
 
