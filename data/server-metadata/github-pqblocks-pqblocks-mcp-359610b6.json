@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pqblocks-pqblocks-mcp-359610b6",
+  "source": {
+    "issue": 9676,
+    "projectUrl": "https://github.com/PQBlocks/pqblocks-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/PQBlocks/pqblocks-mcp pqblocks-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code (any MCP client that can launch a stdio server)"
+  ],
+  "license": "Apache-2.0"
+}

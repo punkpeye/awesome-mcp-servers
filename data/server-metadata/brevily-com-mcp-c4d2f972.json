@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "brevily-com-mcp-c4d2f972",
+  "source": {
+    "issue": 9712,
+    "projectUrl": "https://brevily.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://console.brevily.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_SECRET"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "unknown"
+}
