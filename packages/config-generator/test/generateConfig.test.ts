@@ -368,6 +368,41 @@ describe("memdsl stdio configuration", () => {
   });
 });
 
+describe("native install targets", () => {
+  const local = createEntry({ install: { commands: ["npx demo-mcp"], env: ["API_KEY"], confidence: "medium" } });
+  const remote = createEntry({ links: { ...local.links, endpoint: "https://example.org/mcp" }, transport: ["streamable-http"] });
+
+  it.each(["claude", "cursor", "vscode"] as const)("renders %s local JSON without changing the API object", client => {
+    const output = generateClientConfig(local, client);
+    const target = { command: "npx", args: ["demo-mcp"], env: { API_KEY: "<API_KEY>" } };
+    expect(output.config.mcpServers[local.id]).toEqual(target);
+    expect(JSON.parse(output.nativeConfig!.content).mcpServers[local.id]).toEqual(
+      client === "vscode" ? { type: "stdio", ...target } : target);
+  });
+
+  it("distinguishes Claude connector URLs from desktop JSON and local-only endpoints", () => {
+    expect(generateClientConfig(remote, "claude").nativeConfig).toEqual({ format: "url", content: remote.links.endpoint });
+    expect(generateClientConfig({ ...remote, links: { ...remote.links, endpoint: "http://localhost:8765/mcp" } },
+      "claude").nativeConfig).toBeUndefined();
+  });
+
+  it("preserves the Copilot transport and suppresses unsupported Codex SSE", () => {
+    for (const transport of ["sse", "streamable-http"] as const) {
+      const entry = { ...remote, transport: [transport] };
+      const config = generateClientConfig(entry, "vscode").nativeConfig!;
+      expect(config.filename).toBe("~/.copilot/mcp-config.json");
+      expect(JSON.parse(config.content)).toEqual({ mcpServers: {
+        [entry.id]: { type: transport === "sse" ? "sse" : "http", url: entry.links.endpoint },
+      } });
+      expect(Boolean(generateClientConfig(entry, "codex").nativeConfig)).toBe(transport !== "sse");
+    }
+  });
+
+  it.each(["claude", "cursor", "codex", "vscode"] as const)("omits placeholder output for %s", client => {
+    expect(generateClientConfig(createEntry(), client).nativeConfig).toBeUndefined();
+  });
+});
+
 describe("Codex native configuration", () => {
   it("adds a copyable MCP TOML section without replacing the legacy JSON object", () => {
     const entry = createEntry({
@@ -383,7 +418,7 @@ describe("Codex native configuration", () => {
       filename: "config.toml", format: "toml",
       content: '[mcp_servers."github-owner-demo"]\nurl = "https://example.invalid/mcp?first=1&second=2"\n',
     });
-    expect(generateClientConfig(entry, "cursor")).not.toHaveProperty("nativeConfig");
+    expect(JSON.parse(generateClientConfig(entry, "cursor").nativeConfig!.content)).toEqual(generated.config);
     expect(generated.notes).toContain("Merge this MCP section into config.toml; do not replace the whole file.");
   });
 
@@ -406,7 +441,7 @@ describe("Codex native configuration", () => {
   });
 
   it("rejects non-scalar Unicode instead of emitting invalid TOML", () => {
-    const entry = createEntry({ id: "bad\ud800" });
+    const entry = createEntry({ id: "bad\ud800", install: { commands: ["npx demo"], env: [], confidence: "medium" } });
     expect(() => generateClientConfig(entry, "codex")).toThrow("TOML strings must contain valid Unicode scalar values");
     expect(() => generateClientConfig(entry, "cursor")).not.toThrow();
   });

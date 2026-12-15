@@ -359,6 +359,17 @@ describe("registry API server", () => {
     expect(await textResponse.text()).toBe(body.nativeConfig.content);
   });
 
+  it("does not return placeholder TOML for an unavailable target", async () => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
+    const baseUrl = await startServer([{ ...catalog[0], links: { ...catalog[0].links, endpoint: null },
+      install: { ...catalog[0].install, commands: [] }, installReady: false }], undefined, undefined, observation);
+    const response = await fetch(`${baseUrl}/v1/servers/postgres-mcp/install-config?client=codex&format=toml`,
+      { headers: { authorization } });
+    expect(response.status).toBe(422);
+    expect(observation.validateAndRecord).toHaveBeenCalledWith(expect.objectContaining({ records: 0 }));
+    expect(await response.text()).not.toContain("<command>");
+  });
+
   it.each(["client=cursor&format=toml", "client=codex&format=yaml"])(
     "rejects unsupported install output %s", async (query) => {
       const baseUrl = await startServer();

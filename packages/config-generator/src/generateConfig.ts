@@ -10,8 +10,8 @@ export interface GeneratedConfig {
     mcpServers: Record<string, ServerConfig>;
   };
   nativeConfig?: {
-    filename: "config.toml";
-    format: "toml";
+    filename?: string;
+    format: "toml" | "json" | "url";
     content: string;
   };
   notes: string[];
@@ -38,6 +38,8 @@ export const generateClientConfig = (
 ): GeneratedConfig => {
   const launch = findLaunchCommand(entry);
   const serverConfig = buildServerConfig(entry, launch);
+  const notes = buildNotes(entry, launch);
+  const nativeConfig = renderNativeConfig(entry, client, serverConfig, notes);
 
   return {
     serverId: entry.id,
@@ -48,18 +50,41 @@ export const generateClientConfig = (
         [entry.id]: serverConfig,
       },
     },
-    ...(client === "codex" ? {
-      nativeConfig: {
-        filename: "config.toml" as const,
-        format: "toml" as const,
-        content: renderCodexConfig(entry.id, serverConfig),
-      },
-    } : {}),
-    notes: [
-      ...buildNotes(entry, launch),
-      ...(client === "codex" ? ["Merge this MCP section into config.toml; do not replace the whole file."] : []),
-    ],
+    ...(nativeConfig ? { nativeConfig } : {}),
+    notes,
   };
+};
+
+const renderNativeConfig = (
+  entry: CatalogEntry, client: ClientName, server: ServerConfig, notes: string[]
+): GeneratedConfig["nativeConfig"] => {
+  if (server === PLACEHOLDER_CONFIG) return;
+  const remote = "url" in server;
+  const legacySse = remote && entry.transport.includes("sse") && !entry.transport.includes("streamable-http");
+  if (client === "codex") {
+    if (legacySse) {
+      notes.push("Codex requires stdio or Streamable HTTP, not a legacy SSE endpoint.");
+      return;
+    }
+    notes.push("Merge this MCP section into config.toml; do not replace the whole file.");
+    return { filename: "config.toml", format: "toml", content: renderCodexConfig(entry.id, server) };
+  }
+  if (client === "claude" && remote) {
+    if (!server.url.startsWith("https://")) {
+      notes.push("Claude Connectors require a publicly reachable HTTPS endpoint.");
+      return;
+    }
+    notes.push("Add this URL as a custom connector in Claude Settings, not in the desktop JSON file.");
+    return { format: "url", content: server.url };
+  }
+  const filename = {
+    claude: "claude_desktop_config.json",
+    cursor: ".cursor/mcp.json",
+    vscode: "~/.copilot/mcp-config.json",
+  }[client];
+  const type = !remote ? "stdio" : legacySse ? "sse" : "http";
+  const target = client === "vscode" ? { type, ...server } : server;
+  return { filename, format: "json", content: JSON.stringify({ mcpServers: { [entry.id]: target } }, null, 2) };
 };
 
 const tomlString = (value: string): string => {

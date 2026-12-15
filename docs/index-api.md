@@ -151,11 +151,20 @@ The deployment workflow runs on every push to `main` that touches the catalog, d
 The workflow requires a GitHub repository secret named `RAILWAY_TOKEN` with deploy access to the Railway project.
 
 
-### Codex config.toml output
+### Native client output
 
-`client=codex` keeps the existing JSON `config.mcpServers` object for API consumers
-and additionally returns `nativeConfig` with `filename`, `format`, and `content`.
-The content is a TOML MCP section for Codex's `config.toml`, not a whole configuration
+The JSON response preserves `config.mcpServers` for API consumers. For preview and
+copy use `nativeConfig.content`. If absent, read `notes` instead of copying a placeholder.
+
+| Client | Native destination |
+| --- | --- |
+| Claude Desktop | Local: `claude_desktop_config.json`. Remote: HTTPS URL for [Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), not a JSON file. |
+| Cursor | `.cursor/mcp.json` |
+| VS Code | [Copilot user config](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) in `~/.copilot/mcp-config.json`, not the legacy editor file |
+| Codex | `config.toml` for stdio or Streamable HTTP |
+
+`nativeConfig.format` is `json`, `toml`, or `url`. File-based outputs include
+`filename`. The Codex content is a TOML MCP section, not a whole configuration
 file. Merge the section into the existing file; do not replace other settings.
 See the [official Codex MCP configuration documentation](https://learn.chatgpt.com/docs/extend/mcp).
 
@@ -167,5 +176,10 @@ curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/ser
 
 This opt-in response is `text/plain; charset=utf-8`. Other client targets retain
 JSON output. Unsupported format/client combinations return a JSON 400 error.
+Requesting TOML without a compatible target returns a JSON 422 error.
 Environment values remain placeholders from the catalog; the generator does not
 read local credentials, contact MCP servers, or change install-confidence scores.
+
+Run `npm run catalog:build` then `npm run config:audit` (Python 3.11+ for TOML).
+CI checks every client output without running catalog commands. Missing metadata
+and review hints are non-blocking; broken output and falsely ready placeholders fail CI.

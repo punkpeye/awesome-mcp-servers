@@ -97,6 +97,9 @@ jobs:
       - name: Generate catalog
         run: npm run catalog:build
 
+      - name: Audit client install configs
+        run: npm run config:audit
+
       - name: Generate profiles
         run: npm run profiles:build
 

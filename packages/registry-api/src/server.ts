@@ -447,8 +447,12 @@ const handleInstallConfig = async (
   }
 
   const generated = generateClientConfig(entry, client);
-  if (!await beforeSend(1)) return;
-  if (format === "toml" && generated.nativeConfig) {
+  if (!await beforeSend(format === "toml" && !generated.nativeConfig ? 0 : 1)) return;
+  if (format === "toml") {
+    if (!generated.nativeConfig) {
+      sendError(response, 422, "No compatible Codex launch target. Use JSON to inspect the install notes.");
+      return;
+    }
     response.writeHead(200, {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, OPTIONS",

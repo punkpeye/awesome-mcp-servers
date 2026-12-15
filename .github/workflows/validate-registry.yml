@@ -8,6 +8,9 @@ on:
       - ".github/workflows/remote-mcp-probe.yml"
       - ".github/workflows/deploy-registry-api.yml"
       - "data/*probe*.json"
+      - "README.md"
+      - "docs/*.md"
+      - "data/server-metadata/*.json"
       - "packages/**"
       - "schemas/**"
       - "package.json"
@@ -33,6 +36,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run catalog:build
+      - run: npm run config:audit
       - run: node --test .github/scripts/probe-remote-mcp.test.mjs
       - run: npm test
       - run: npm run typecheck
