@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "atto-market-setup-2ec0f066",
+  "source": {
+    "issue": 9753,
+    "projectUrl": "https://atto.market/setup"
+  },
+  "links": {
+    "endpoint": "https://atto.market/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx --yes @attocash/marketplace-mcp@latest setup"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Streamable HTTP clients and local stdio clients"
+  ],
+  "license": "BSD-3-Clause (local npm package)"
+}
