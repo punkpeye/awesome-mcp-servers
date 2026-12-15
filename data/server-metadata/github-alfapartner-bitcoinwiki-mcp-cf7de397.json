@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alfapartner-bitcoinwiki-mcp-cf7de397",
+  "source": {
+    "issue": 9955,
+    "projectUrl": "https://github.com/Alfapartner/bitcoinwiki-mcp"
+  },
+  "links": {
+    "endpoint": "https://bitcoinwiki.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "OpenClaw",
+    "Glama Inspector"
+  ],
+  "license": "Hosted service. MIT-0 applies only to the standalone OpenClaw instructions."
+}
