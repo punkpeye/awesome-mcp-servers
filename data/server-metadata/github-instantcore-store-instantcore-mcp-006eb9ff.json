@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-instantcore-store-instantcore-mcp-006eb9ff",
+  "source": {
+    "issue": 9817,
+    "projectUrl": "https://github.com/InstantCore-Store/instantcore-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.instantcore.store/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "INSTANTCORE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "ChatGPT",
+    "n8n"
+  ],
+  "license": "MIT"
+}
