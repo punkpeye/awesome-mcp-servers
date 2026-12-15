@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "prosel-dev-b6f21ca5",
+  "source": {
+    "issue": 9757,
+    "projectUrl": "https://prosel.dev"
+  }
+}

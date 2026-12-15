@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-data-x-api-dataxapi-a5b64b7f",
+  "source": {
+    "projectUrl": "https://github.com/data-x-api/dataxapi"
+  },
+  "install": {
+    "commands": [
+      "npx -y @dataxapi/mcp"
+    ],
+    "env": [
+      "DATAXAPI_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}
