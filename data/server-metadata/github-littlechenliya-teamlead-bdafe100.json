@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-littlechenliya-teamlead-bdafe100",
+  "source": {
+    "projectUrl": "https://github.com/LittleChenLiya/teamlead"
+  },
+  "install": {
+    "commands": [
+      "npx -y @xiangyixie/teamlead mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
