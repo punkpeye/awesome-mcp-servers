@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "omkar-cloud-tools-google-maps-scraper-integrate-62387132",
+  "source": {
+    "issue": 9670,
+    "projectUrl": "https://www.omkar.cloud/tools/google-maps-scraper/integrate?utm_source=tensorblock&utm_medium=mcp-directory"
+  },
+  "links": {
+    "endpoint": "https://mcp.omkar.cloud/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Windsurf"
+  ],
+  "license": "Proprietary hosted service (connection files MIT)"
+}
