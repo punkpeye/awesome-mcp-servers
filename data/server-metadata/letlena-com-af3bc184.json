@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "letlena-com-af3bc184",
+  "source": {
+    "issue": 9923,
+    "projectUrl": "https://www.letlena.com/"
+  },
+  "links": {
+    "endpoint": "https://www.letlena.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Codex"
+  ],
+  "license": "Unknown"
+}
