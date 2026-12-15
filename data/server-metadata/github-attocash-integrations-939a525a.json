@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-attocash-integrations-939a525a",
+  "source": {
+    "issue": 9754,
+    "projectUrl": "https://github.com/attocash/integrations/tree/main/atto-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx --yes @attocash/mcp@latest setup",
+      "npx --yes @attocash/mcp@latest"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "VS Code"
+  ],
+  "license": "BSD-3-Clause"
+}
