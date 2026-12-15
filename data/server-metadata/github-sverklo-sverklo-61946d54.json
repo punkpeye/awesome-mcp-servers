@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sverklo-sverklo-61946d54",
+  "source": {
+    "projectUrl": "https://github.com/sverklo/sverklo"
+  },
+  "install": {
+    "commands": [
+      "npx sverklo /path/to/your/project",
+      "npm install -g sverklo",
+      "npm exec --yes --package=sverklo@latest -- sverklo prove --no-write --guided --markdown"
+    ],
+    "confidence": "medium"
+  }
+}

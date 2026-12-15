@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-openitcockpit-openitcockpit-mcp-server-736bb9fb",
+  "source": {
+    "projectUrl": "https://github.com/openITCOCKPIT/openITCOCKPIT-MCP-Server"
+  },
+  "links": {
+    "endpoint": "http://localhost:8000/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Start the self-hosted server before connecting."
+    ]
+  }
+}

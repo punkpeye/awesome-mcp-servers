@@ -6,11 +6,12 @@
     "projectUrl": "https://wonderai.network/mcp"
   },
   "links": {
-    "endpoint": "https://wonderai.network/mcp"
+    "docs": "https://wonderai.network/mcp"
   },
   "install": {
-    "commands": [],
+    "commands": ["wonder-mcp --mcp"],
     "env": [
+      "WONDER_PASSPORT_FILE",
       "WONDER_API_KEY"
     ],
     "confidence": "low"

@@ -15,6 +15,7 @@
     "profiles:build": "tsx packages/profile-renderer/src/cli.ts",
     "config:generate": "tsx packages/config-generator/src/cli.ts",
     "config:audit": "tsx packages/config-generator/src/audit.ts",
+    "config:handshake": "tsx packages/config-generator/src/handshake.ts",
     "registry:mcp": "tsx packages/registry-mcp/src/server.ts",
     "registry:api": "node dist-ts/packages/registry-api/src/server.js",
     "registry:api:dev": "tsx packages/registry-api/src/server.ts",

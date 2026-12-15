@@ -443,8 +443,9 @@ export async function probeServer(entry, { timeoutMs = 8_000, resolveHost, reque
   let outcome;
   try {
     const url = validateTargetUrl(entry.links.endpoint);
-    // Never forward credentials or placeholders embedded in catalog query strings.
-    if (url.search || url.hash) throw blocked("unsafe_endpoint");
+    // Only allow a single public Apify actor slug, never tokens or template parameters.
+    const publicActor = /^https:\/\/mcp\.apify\.com\/\?(actors|tools)=[\w-]+\/[\w-]+$/.test(url.href);
+    if ((url.search && !publicActor) || url.hash || /%(3c|3e|7b|7d)/i.test(url.pathname)) throw blocked("unsafe_endpoint");
     const preferLegacy = url.pathname.replace(/\/+$/, "").endsWith("/sse")
       && entry.transport?.length === 1 && entry.transport[0] === "sse";
     const result = await probeTransport(url, preferLegacy, context);

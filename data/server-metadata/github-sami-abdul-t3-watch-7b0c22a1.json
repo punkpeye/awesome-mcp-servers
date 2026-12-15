@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sami-abdul-t3-watch-7b0c22a1",
+  "source": {
+    "projectUrl": "https://github.com/sami-abdul/t3-watch"
+  },
+  "install": {
+    "commands": [
+      "npx @lfg-labs/t3-watch mcp",
+      "npx @lfg-labs/t3-watch demo"
+    ],
+    "confidence": "medium"
+  }
+}

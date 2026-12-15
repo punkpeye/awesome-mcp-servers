@@ -5,13 +5,11 @@
     "issue": 1741,
     "projectUrl": "https://github.com/JosejuX/rapidapi-metadata-extractor"
   },
-  "links": {
-    "endpoint": "https://mcp.rapidapi.com"
-  },
   "install": {
-    "commands": [],
+    "commands": [
+      "npx -y mcp-remote https://mcp.rapidapi.com --header x-api-host:web-metadata-and-contact-extractor.p.rapidapi.com --header x-api-key:${RAPIDAPI_KEY}"
+    ],
     "env": [
-      "YOUR_RAPIDAPI_KEY",
       "RAPIDAPI_KEY"
     ],
     "confidence": "low"

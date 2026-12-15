@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-apidly-ltd-apidly-mcp-98090b86",
+  "source": {
+    "projectUrl": "https://github.com/apidly-ltd/apidly-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y --allow-remote=root https://apidly.com/downloads/apidly-mcp.tgz --read-only"
+    ],
+    "confidence": "medium"
+  }
+}

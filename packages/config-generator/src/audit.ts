@@ -10,6 +10,8 @@ if (!entries.length) throw new Error("Cannot audit an empty catalog");
 const clients = ["claude", "cursor", "codex", "vscode"] as const;
 const toml: unknown[] = [];
 const counts = { json: 0, url: 0, toml: 0, unavailable: 0 };
+const handshakes = { verified: 0, auth_required: 0, unreachable: 0, unchecked: 0 };
+let templates = 0;
 let review = 0;
 let failures = 0;
 
@@ -22,7 +24,7 @@ for (const entry of entries) {
       failures++;
       console.error(`Install audit: ${id} (${client}): ${reason}`);
     };
-    const { config, nativeConfig } = generateClientConfig(entry, client);
+    const { config, nativeConfig, notes } = generateClientConfig(entry, client);
     const target = config.mcpServers[id];
     if (canonical && !isDeepStrictEqual(target, canonical)) fail("inconsistent normalized target");
     canonical = target;
@@ -34,6 +36,12 @@ for (const entry of entries) {
 
     // Check the emitted argv independently of the launch selector, never execute it.
     if (client === "cursor") {
+      const template = "url" in target ? /[<>{}]|%(3c|3e|7b|7d)/i.test(target.url)
+        : /\/(absolute\/path|path\/to)\/|forcepack-demo\/knowledge/.test([target.command, ...target.args].join(" "));
+      if (template) {
+        templates++;
+        if (entry.installReady || !notes.some(note => note.startsWith("Template only:"))) fail("unmarked template");
+      }
       if ("command" in target) {
         const { command, args } = target;
         const words = args.filter(arg => !arg.startsWith("-"));
@@ -44,12 +52,15 @@ for (const entry of entries) {
             /^(setup|init|install|login|signup|pair|deploy|help|add|register)$/.test(action) ||
             args.includes("--help") || args.includes("--print") ||
             /^(?:python3? -m (?:pip install|venv)|npx (?:-y )?(?:smithery mcp add|atxp agent register))\b/.test([command, ...args].join(" ")) ||
-            (command === "docker" && !words.slice(1).length)) fail("incomplete or one-shot command");
-        if ((command === "docker" && !args.some(a => a === "--interactive" || /^-[^-]*i/.test(a))) ||
-            (command === "npx" && /^(connect|scan|demo|search|check|control)$/.test(words[1])) ||
-            (command === "npm" && args.includes("prove")) || words[0] === "meok-setup" ||
-            /\/(absolute\/path|path\/to)\//.test([command, ...args].join(" "))) review++;
-      } else if (transport.join(",") === "stdio" || /[<>{}]/.test(target.url)) review++;
+            (command === "docker" && (!words.slice(1).length || !args.some(a => a === "--interactive" || /^-[^-]*i/.test(a)))) ||
+            (command === "npm" && args.includes("prove")) || words[0] === "meok-setup") fail("incomplete or one-shot command");
+        if (command === "npx" && /^(connect|scan|demo|search|check|control)$/.test(words[1]) &&
+            args.join(" ") !== "-y plumbcheck control") review++;
+      } else {
+        if (transport.join(",") === "stdio") review++;
+        if (!template) handshakes[entry.health.handshake ?? "unchecked"]++;
+        if (entry.health.handshake === "unreachable" && entry.installReady) fail("failed remote marked ready");
+      }
     }
 
     const remote = "url" in target;
@@ -89,5 +100,6 @@ for server_id, content, expected in json.load(sys.stdin):
 `], { input: JSON.stringify(toml) });
 
 console.log(`${entries.length} entries, ${entries.length * clients.length} client checks`, counts);
+console.log(`${templates} templates; selected remote MCP handshakes:`, handshakes);
 console.log(`${review} manual review hints (non-blocking), ${failures} errors`);
 if (failures) process.exitCode = 1;

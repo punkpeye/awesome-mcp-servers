@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-szj2ys-pic2svg-mcp-865278d0",
+  "source": {
+    "projectUrl": "https://github.com/szj2ys/pic2svg-mcp"
+  },
+  "install": {
+    "commands": [
+      "node /absolute/path/to/pic2svg-mcp/pic2svg-mcp.mjs"
+    ],
+    "confidence": "medium"
+  }
+}

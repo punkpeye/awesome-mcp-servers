@@ -222,6 +222,17 @@ test("prefers Legacy SSE only for an SSE-only endpoint ending in /sse and valida
   assert.equal(result.error, "cross_origin_endpoint");
 });
 
+test("only probes public Apify slugs and rejects templates before DNS", async (t) => {
+  const options = await mockServer(t, (_request, response) => response.writeHead(401).end());
+  const probe = endpoint => probeServer({ ...entry(), links: { endpoint } }, options);
+  const actor = "https://mcp.apify.com/?actors=user/project-name";
+  assert.equal((await probe(actor)).status, "auth_required");
+  for (const url of [actor + "&token=x", actor.replace("apify.com", "example.org"),
+    actor.replace("project-name", "<name>"), "https://example.org/{tenant}/mcp", "https://example.org/%3cid%3e"]) {
+    assert.equal((await probe(url)).status, "blocked_ssrf");
+  }
+});
+
 test("does not follow POST redirects and re-resolves each Legacy SSE GET redirect", async (t) => {
   const requests = [];
   const resolutions = [];

@@ -1,0 +1,28 @@
+name: MCP install handshake
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/verify-install.yml"
+      - "packages/config-generator/**"
+      - "data/server-metadata/github-attocash-integrations-939a525a.json"
+      - "data/server-metadata/github-stepan4002-plumbcheck-27d95acd.json"
+
+permissions:
+  contents: read
+
+jobs:
+  handshake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci --ignore-scripts
+      - run: npm run catalog:build
+      - run: npm run config:handshake

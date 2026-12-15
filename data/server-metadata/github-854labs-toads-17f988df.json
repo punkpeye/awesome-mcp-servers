@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-854labs-toads-17f988df",
+  "source": {
+    "projectUrl": "https://github.com/854Labs/toads"
+  },
+  "install": {
+    "commands": [
+      "/Applications/Toads.app/Contents/MacOS/toads-mcp"
+    ],
+    "confidence": "medium"
+  }
+}

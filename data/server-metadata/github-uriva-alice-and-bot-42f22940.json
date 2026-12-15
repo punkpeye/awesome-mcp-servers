@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-uriva-alice-and-bot-42f22940",
+  "source": {
+    "projectUrl": "https://github.com/uriva/alice-and-bot/tree/main/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y alice-and-bot-mcp"
+    ],
+    "confidence": "medium"
+  }
+}

@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import type { FormatsPlugin } from "ajv-formats";
 import { Ajv2020 as Ajv } from "ajv/dist/2020.js";
 import { buildCatalogFromMarkdown } from "../src/buildCatalog.js";
+import { generateClientConfig } from "../../config-generator/src/generateConfig.js";
 import { slugFromUrl } from "../src/parseMarkdown.js";
 import type { RemoteProbeResult } from "../src/remoteProbe.js";
 import type { CatalogMetadataOverride } from "../src/types.js";
@@ -257,6 +258,10 @@ describe("buildCatalogFromMarkdown", () => {
     { commands: ["npx wrangler deploy"], endpoint: null, ready: false },
     { commands: ["npx demo login"], endpoint: "https://example.org/mcp", ready: true },
     { commands: ["npx demo init", "npx demo start"], endpoint: null, ready: true },
+    { commands: ["node /absolute/path/to/server.js"], endpoint: null, ready: false },
+    { commands: [], endpoint: "https://example.org/{tenant}/mcp", ready: false },
+    { commands: ["docker run ghcr.io/example/server"], endpoint: null, ready: false },
+    { commands: ["docker run --rm -i ghcr.io/example/server"], endpoint: null, ready: true },
   ])("derives installReady from launch or endpoint: $commands", ({ commands, endpoint, ready }) => {
     const url = "https://github.com/owner/demo";
     const metadata: CatalogMetadataOverride = {
@@ -266,6 +271,17 @@ describe("buildCatalogFromMarkdown", () => {
     const result = buildCatalogFromMarkdown(`## Experimental\n- [Demo](${url}): Demo server.`,
       new Map(), new Map([[slugFromUrl(url), metadata]]));
     expect(result.entries[0].installReady).toBe(ready);
+  });
+
+  it("distinguishes stdio docs from an additional hosted MCP endpoint", () => {
+    const url = "https://example.org/docs/mcp";
+    const build = (label: string) => buildCatalogFromMarkdown(
+      `## Experimental\n- [Demo](https://github.com/owner/demo): Transport: stdio. ${label} ${url}`,
+      new Map()).entries[0];
+    expect(build("Docs:").links).toMatchObject({ docs: url, endpoint: null });
+    expect(build("Hosted endpoint at")).toMatchObject({
+      transport: ["stdio", "streamable-http"], links: { endpoint: url },
+    });
   });
 
   it("does not fall back to a Glama listing for an incomplete docker command", () => {
@@ -448,6 +464,24 @@ describe("remote probe catalog integration", () => {
     const ajv = new Ajv();
     addFormats(ajv);
     expect(ajv.compile(JSON.parse(readFileSync("schemas/server.schema.json", "utf8")))(result)).toBe(true);
+  });
+
+  it("reports only fresh matching handshakes on the selected remote target", () => {
+    const remote: CatalogMetadataOverride = {
+      transport: ["streamable-http"], install: { commands: ["npx example setup"], confidence: "medium" },
+    };
+    const current = { ...verified, checkedAt: new Date().toISOString() };
+    const notes = (result: RemoteProbeResult, overrides = remote) =>
+      generateClientConfig(build(result, overrides), "cursor").notes.join(" ");
+    expect(notes(current)).toContain("tools/list passed");
+    expect(notes(current, {})).not.toContain("handshake");
+    expect(notes({ ...current, endpoint: endpoint + "/old" })).not.toContain("handshake");
+    expect(notes({ ...current, checkedAt: "2020-01-01T00:00:00Z" })).not.toContain("passed");
+    expect(notes({ ...current, status: "auth_required" })).toContain("not verified");
+    const failed = { ...current, status: "unreachable" as const, previouslyVerified: true, consecutiveFailures: 1 };
+    expect(notes(failed)).toContain("handshake failed");
+    expect(build(failed, remote).installReady).toBe(false);
+    expect(build(failed).installReady).toBe(true);
   });
 
   it("records authentication without replacing explicit auth or manual verification", () => {

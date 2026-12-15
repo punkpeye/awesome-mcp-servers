@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-garalex-promoshot-04bdbab4",
+  "source": {
+    "projectUrl": "https://github.com/GarAlex/promoshot"
+  },
+  "install": {
+    "commands": [
+      "promoshot-mcp",
+      "docker pull ghcr.io/garalex/promoshot-mcp"
+    ],
+    "confidence": "medium"
+  }
+}

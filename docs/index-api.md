@@ -183,3 +183,12 @@ read local credentials, contact MCP servers, or change install-confidence scores
 Run `npm run catalog:build` then `npm run config:audit` (Python 3.11+ for TOML).
 CI checks every client output without running catalog commands. Missing metadata
 and review hints are non-blocking; broken output and falsely ready placeholders fail CI.
+
+Example paths and URL parameters are editable templates, not install-ready targets.
+Remote notes use the scheduled probe for the same URL. Only a fresh successful
+handshake and `tools/list` count as verified; an auth challenge is not a pass.
+This does not verify a local command on the same profile.
+
+`npm run config:handshake` requires Docker. It compares two reviewed stdio targets
+with expected arguments and runs pinned versions offline after image build.
+It never executes catalog input or calls tools.

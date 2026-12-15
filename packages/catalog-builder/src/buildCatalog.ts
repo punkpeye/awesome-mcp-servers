@@ -6,7 +6,7 @@ import type {
   ParsedMarkdownEntry,
 } from "./types.js";
 import { CATEGORY_TO_DOCS_PATH } from "./category-map.js";
-import { findLaunchCommand } from "../../config-generator/src/generateConfig.js";
+import { findLaunchCommand, isInstallTemplate } from "../../config-generator/src/generateConfig.js";
 import { parseMarkdownEntries, slugFromUrl } from "./parseMarkdown.js";
 import { applyRemoteProbe, type RemoteProbeResult } from "./remoteProbe.js";
 
@@ -236,7 +236,20 @@ function toCatalogEntry(
     },
   };
 
-  return withDerivedSignals(applyRemoteProbe(applyMetadataOverride(catalogEntry, metadata), remoteProbe));
+  const merged = applyMetadataOverride(catalogEntry, metadata);
+  // A stdio project's documentation often ends in /mcp too. Respect explicit sidecar endpoints.
+  const endpoint = merged.links.endpoint;
+  if (endpoint && !metadata?.links?.endpoint && merged.transport.join() === "stdio") {
+    const index = entry.description.indexOf(endpoint);
+    const label = index < 0 ? "" : entry.description.slice(0, index);
+    if (/^https:\/\/mcp\.apify\.com\/?\?(actors|tools)=/.test(endpoint) || /hosted(?: endpoint(?: at)?)?[: ]+\x60?$/i.test(label)) {
+      merged.transport.push("streamable-http");
+    } else if (merged.links.docs === endpoint || /(?:docs:\s*|\[(?:docs|mcp reference|setup guide)\]\()$/i.test(label)) {
+      merged.links.docs ??= endpoint;
+      merged.links.endpoint = null;
+    }
+  }
+  return withDerivedSignals(applyRemoteProbe(merged, remoteProbe));
 }
 
 function locationKey(entry: ParsedMarkdownEntry): string {
@@ -308,7 +321,10 @@ function withDerivedSignals(entry: CatalogEntry): CatalogEntry {
 }
 
 function isInstallReady(entry: CatalogEntry): boolean {
-  const hasInstallTarget = Boolean(entry.links.endpoint || findLaunchCommand(entry));
+  const launch = findLaunchCommand(entry);
+  if (isInstallTemplate(launch, entry.links.endpoint)) return false;
+  if (!launch && entry.health.handshake === "unreachable") return false;
+  const hasInstallTarget = Boolean(entry.links.endpoint || launch);
   const hasKnownTransport = entry.transport.some((transport) => transport !== "unknown");
 
   return hasInstallTarget && hasKnownTransport && entry.install.confidence !== "low";
@@ -428,6 +444,7 @@ function looksLikeRemoteEndpoint(url: string): boolean {
 
     // Directory listings are not MCP endpoints, even when their path begins with /mcp/.
     if (hostname === "glama.ai" && pathname.startsWith("/mcp/servers/")) return false;
+    if (hostname === "mcp.zovo.one" && !pathname) return false;
 
     return (
       hostname.startsWith("mcp.") ||

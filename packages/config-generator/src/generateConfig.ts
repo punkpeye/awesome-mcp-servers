@@ -1,4 +1,5 @@
 import type { CatalogEntry, Confidence } from "../../catalog-builder/src/types.js";
+import { hasFreshRemoteVerification } from "../../catalog-builder/src/remoteProbe.js";
 
 export type ClientName = "claude" | "cursor" | "codex" | "vscode";
 
@@ -39,6 +40,19 @@ export const generateClientConfig = (
   const launch = findLaunchCommand(entry);
   const serverConfig = buildServerConfig(entry, launch);
   const notes = buildNotes(entry, launch);
+  const template = isInstallTemplate(launch, entry.links.endpoint);
+  if (template) {
+    notes.push("Template only: replace the example path or endpoint parameters before connecting.");
+  } else if ("url" in serverConfig) {
+    const { lastCheckedAt, handshake } = entry.health;
+    if (handshake === "unreachable") {
+      notes.push("The last remote MCP handshake failed. Check the endpoint before use.");
+    } else if (handshake === "verified" && lastCheckedAt === entry.verifiedAt && hasFreshRemoteVerification(entry)) {
+      notes.push(`Remote MCP handshake and tools/list passed at ${lastCheckedAt}.`);
+    } else if (handshake === "auth_required") {
+      notes.push("The endpoint requested authentication. Its MCP handshake is not verified.");
+    }
+  }
   const nativeConfig = renderNativeConfig(entry, client, serverConfig, notes);
 
   return {
@@ -169,6 +183,10 @@ const buildNotes = (entry: CatalogEntry, launch: string[] | null): string[] => {
   return notes;
 };
 
+export const isInstallTemplate = (launch: string[] | null, endpoint?: string | null): boolean =>
+  launch ? launch.some(part => /\/(absolute\/path|path\/to)\//.test(part) || part === "forcepack-demo/knowledge")
+    : /[<>{}]|%(?:3C|3E|7B|7D)/i.test(endpoint ?? "");
+
 export const findLaunchCommand = (entry: CatalogEntry): string[] | null => {
   for (const command of entry.install.commands) {
     const parts = splitCommand(command);
@@ -229,11 +247,14 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
 
   if (normalizedBinary === "npx" || normalizedBinary === "uvx") {
     const target = runnerTarget(parts);
+    if (normalizedBinary === "npx" && (/^(connect|scan|demo|search|check)$/.test(parts[target + 1]) ||
+        /^meok-setup(?:@|$)/.test(parts[target]))) return false;
     return target < parts.length && !/^add-mcp(?:@|$)/.test(parts[target]) && !isOneOff(parts, target + 1);
   }
 
   if (normalizedBinary === "docker") {
-    return firstArg === "run" && parts.slice(2).some(part => !part.startsWith("-"));
+    return firstArg === "run" && parts.slice(2).some(part => !part.startsWith("-")) &&
+      parts.some(part => part === "--interactive" || /^-[^-]*i/.test(part));
   }
 
   if (normalizedBinary === "python" || normalizedBinary === "python3") {
@@ -246,8 +267,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
   }
 
   if (normalizedBinary === "npm") {
-    return firstArg === "exec" || firstArg === "start";
+    return (firstArg === "exec" && !parts.includes("prove")) || firstArg === "start";
   }
+
+  if (["posh", "etude", "guardlink", "sightline-cli"].includes(binaryName ?? "")) return firstArg === "mcp";
 
   return binary !== "MCP" && !/^mcp\.json:?$/i.test(binary) && !/^https?:/i.test(binary) &&
     normalizedBinary.includes("mcp") && !isOneOff(parts, 1);

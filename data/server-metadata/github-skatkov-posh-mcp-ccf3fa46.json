@@ -10,7 +10,8 @@
   },
   "install": {
     "commands": [
-      "brew install --cask skatkov/tap/poshtui"
+      "brew install --cask skatkov/tap/poshtui",
+      "posh mcp"
     ],
     "env": [],
     "confidence": "low"

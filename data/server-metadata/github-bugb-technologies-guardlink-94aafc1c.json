@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bugb-technologies-guardlink-94aafc1c",
+  "source": {
+    "projectUrl": "https://github.com/Bugb-Technologies/guardlink"
+  },
+  "install": {
+    "commands": [
+      "guardlink mcp",
+      "npm install -g guardlink"
+    ],
+    "confidence": "medium"
+  }
+}

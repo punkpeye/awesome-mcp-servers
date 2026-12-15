@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-philjay-sightline-mcp-da30c829",
+  "source": {
+    "projectUrl": "https://github.com/PhilJay/sightline-mcp"
+  },
+  "install": {
+    "commands": [
+      "/Applications/Sightline.app/Contents/MacOS/sightline-cli mcp"
+    ],
+    "confidence": "medium"
+  }
+}

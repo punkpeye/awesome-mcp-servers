@@ -115,6 +115,7 @@ export function applyRemoteProbe(entry: CatalogEntry, result: RemoteProbeResult 
     ...entry,
     health: {
       ...entry.health,
+      handshake: result.status,
       endpointReachable: result.status !== "unreachable",
       lastCheckedAt: result.checkedAt,
     },

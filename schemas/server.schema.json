@@ -138,6 +138,7 @@
         "repoPublic": { "type": ["boolean", "null"] },
         "packageFound": { "type": ["boolean", "null"] },
         "endpointReachable": { "type": ["boolean", "null"] },
+        "handshake": { "enum": ["verified", "auth_required", "unreachable"] },
         "lastCheckedAt": {
           "anyOf": [
             { "type": "string", "format": "date-time", "minLength": 1 },

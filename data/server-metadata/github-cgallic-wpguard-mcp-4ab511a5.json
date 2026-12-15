@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cgallic-wpguard-mcp-4ab511a5",
+  "source": {
+    "projectUrl": "https://github.com/cgallic/wpguard-mcp"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8642/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Start the self-hosted server before connecting."
+    ]
+  }
+}

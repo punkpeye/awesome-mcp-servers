@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tarek369-asomaster-mcp-baa73983",
+  "source": {
+    "projectUrl": "https://github.com/tarek369/asomaster-mcp"
+  },
+  "install": {
+    "commands": [
+      "/Applications/ASOMaster.app/Contents/MacOS/asomaster-mcp"
+    ],
+    "confidence": "medium"
+  }
+}

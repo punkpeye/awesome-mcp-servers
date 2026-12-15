@@ -96,6 +96,9 @@ describe("generateClientConfig", () => {
     "npx smithery mcp add demo", "npx atxp agent register", "relaymcp setup", "relaymcp mcp --print",
     "python3 -m pip install -r requirements.txt", "python -m venv .venv",
     "npx", "uvx", "docker run --network=none", "MCP registry name: example", "mcp.json:",
+    "npx landmines scan", "npx sf-forcepack demo", "npx meok-setup --pack governance",
+    "npx awesome-mcp search postgres", "npx agentrail-cli check", "npx jadectl connect",
+    "npm exec --yes --package=sverklo@latest -- sverklo prove", "docker run -p 8000:8000 demo",
     "https://example.org/mcp", "uvx demo # usage", "npx demo --help",
   ])("skips %s in favor of the actual server", (command) => {
     const entry = createEntry({
