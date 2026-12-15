@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tently-team-tently-mcp-2e7d2f5d",
+  "source": {
+    "projectUrl": "https://github.com/tently-team/tently-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @tently/mcp mcp"
+    ],
+    "env": [
+      "TENTLY_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}

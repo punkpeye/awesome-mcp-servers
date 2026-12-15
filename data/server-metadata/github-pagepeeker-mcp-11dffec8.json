@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pagepeeker-mcp-11dffec8",
+  "source": {
+    "issue": 9718,
+    "projectUrl": "https://github.com/PagePeeker/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @PagePeeker in #9718 under the community profile-claim process.",
+      "Requested profile metadata in #9718: Category: Browser Automation & Web Scraping Transport: streamable-http Auth: oauth Install confidence: low License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@PagePeeker"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
