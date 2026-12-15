@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-diegomontoya21-factsforai-mcp-7dbbbdf2",
+  "source": {
+    "issue": 9855,
+    "projectUrl": "https://github.com/DiegoMontoya21/factsforai-mcp"
+  },
+  "links": {
+    "endpoint": "https://factsforai.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code"
+  ],
+  "license": "hosted service; repo holds setup docs and server.json"
+}
