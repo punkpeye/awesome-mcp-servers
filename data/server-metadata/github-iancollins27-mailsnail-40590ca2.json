@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iancollins27-mailsnail-40590ca2",
+  "source": {
+    "issue": 9750,
+    "projectUrl": "https://github.com/iancollins27/mailsnail"
+  },
+  "links": {
+    "endpoint": "https://api.mailsnail.dev/guest/mcp?ref=tensorblock"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Remote server, Streamable HTTP. Three addresses: No sign-in, the user pays by a card link: https://api.mailsnail.dev/guest/mcp?ref=tensorblock With an account (OAuth): https://api.mailsnail.dev/mcp With an API key, for unattended..."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
