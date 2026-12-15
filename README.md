@@ -137,6 +137,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
 
+- [rhinorescuejason-cpu/astra-video-guard](https://github.com/rhinorescuejason-cpu/astra-video-guard) [![rhinorescuejason-cpu/astra-video-guard MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/astra-video-guard/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/astra-video-guard) 📇 🏠 🍎 🪟 🐧 - Zero-dependency local FFmpeg MCP server & CLI for GPT-6.3 Astra video workflows: guard the 272K token 2x cliff & 512MB upload cap, chunk 720p proxies, cut untouched masters (`-n`), audit A/V sync drift, and run `-14 LUFS` + `9:16` QC.
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
