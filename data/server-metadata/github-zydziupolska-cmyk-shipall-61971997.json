@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx shipall init"
+      "npx -y shipall mcp"
     ],
     "env": [
       "STEAM_WEBAPI_KEY",

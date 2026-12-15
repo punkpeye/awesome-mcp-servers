@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jongall45-frontrun-mcp-server-16d5ce7e",
+  "source": {
+    "projectUrl": "https://github.com/jongall45/frontrun-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y frontrun-mcp-server"
+    ],
+    "env": [
+      "FRONTRUN_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}
