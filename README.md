@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [sovereignalphasignals/sovereign-alpha-mcp](https://github.com/sovereignalphasignals/sovereign-alpha-mcp) [![sovereignalphasignals/sovereign-alpha-mcp MCP server](https://glama.ai/mcp/servers/sovereignalphasignals/sovereign-alpha-mcp/badges/score.svg)](https://glama.ai/mcp/servers/sovereignalphasignals/sovereign-alpha-mcp) 📇 ☁️ 🍎 🪟 🐧 - Paid prediction-market consensus signals via x402 on Base (USDC): current consensus, open markets, resolved track record, and full feed. No API key; payment is verified on-chain before data is released.
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
