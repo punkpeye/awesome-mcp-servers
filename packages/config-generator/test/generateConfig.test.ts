@@ -60,6 +60,45 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("keeps Atto Wallet setup in the terminal, not the four client launch configs", () => {
+    const path = "docs/finance--crypto.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-attocash-integrations-939a525a")!;
+    const setup = "npx --yes @attocash/mcp@latest setup";
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "npx",
+        args: ["--yes", "@attocash/mcp@latest"],
+      });
+      expect(generated.notes).toContain(`Run separately in a terminal before first use: ${setup}`);
+      if (client === "codex") {
+        expect(generated.nativeConfig?.content).toContain('args = ["--yes", "@attocash/mcp@latest"]');
+        expect(generated.nativeConfig?.content).not.toContain("setup");
+      }
+    }
+    expect(entry.install.commands[0]).toBe(setup);
+  });
+
+  it("uses the Atto Marketplace endpoint when the only command is setup", () => {
+    const path = "docs/search.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "atto-market-setup-2ec0f066")!;
+    const generated = generateClientConfig(entry, "cursor");
+    expect(generated.config.mcpServers[entry.id]).toEqual({ url: "https://atto.market/mcp" });
+    expect(generated.notes.join(" ")).not.toContain("setup");
+  });
+
+  it("does not treat a flag value named setup as an npx subcommand", () => {
+    const entry = createEntry({
+      install: { commands: ["npx -y demo-mcp --profile setup"], env: [], confidence: "medium" },
+    });
+    expect(generateClientConfig(entry, "claude").config.mcpServers[entry.id]).toEqual({
+      command: "npx", args: ["-y", "demo-mcp", "--profile", "setup"],
+    });
+  });
+
   it("launches the ContextStream server without running editor setup", () => {
     const path = "docs/knowledge-management--memory.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());

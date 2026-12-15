@@ -36,7 +36,8 @@ export const generateClientConfig = (
   entry: CatalogEntry,
   client: ClientName
 ): GeneratedConfig => {
-  const serverConfig = buildServerConfig(entry);
+  const launch = findLaunchCommand(entry.install.commands);
+  const serverConfig = buildServerConfig(entry, launch);
 
   return {
     serverId: entry.id,
@@ -55,7 +56,7 @@ export const generateClientConfig = (
       },
     } : {}),
     notes: [
-      ...buildNotes(entry),
+      ...buildNotes(entry, launch),
       ...(client === "codex" ? ["Merge this MCP section into config.toml; do not replace the whole file."] : []),
     ],
   };
@@ -88,9 +89,7 @@ const renderCodexConfig = (serverId: string, config: ServerConfig): string => {
   return `${lines.join("\n")}\n`;
 };
 
-const buildServerConfig = (entry: CatalogEntry): ServerConfig => {
-  const commandParts = findLaunchCommand(entry.install.commands);
-
+const buildServerConfig = (entry: CatalogEntry, commandParts: string[] | null): ServerConfig => {
   if (commandParts) {
     const [command, ...args] = commandParts;
     const config: ServerConfig = {
@@ -116,7 +115,7 @@ const buildServerConfig = (entry: CatalogEntry): ServerConfig => {
   return PLACEHOLDER_CONFIG;
 };
 
-const buildNotes = (entry: CatalogEntry): string[] => {
+const buildNotes = (entry: CatalogEntry, launch: string[] | null): string[] => {
   const notes: string[] = [];
 
   if (entry.install.confidence === "low") {
@@ -129,7 +128,16 @@ const buildNotes = (entry: CatalogEntry): string[] => {
     notes.push(`Authentication type: ${entry.auth.type}.`);
   }
 
-  if (entry.install.commands.length > 0 && !findLaunchCommand(entry.install.commands)) {
+  if (launch?.[0].toLowerCase() === "npx") {
+    const setup = entry.install.commands.find(command => {
+      const parts = splitCommand(command);
+      return isNpxSetup(parts) && parts.length === launch.length + 1 &&
+        launch.every((part, index) => part === parts[index]);
+    });
+    if (setup) notes.push(`Run separately in a terminal before first use: ${setup}`);
+  }
+
+  if (entry.install.commands.length > 0 && !launch && !entry.links.endpoint) {
     notes.push("Install commands look like setup steps; provide the server launch command before use.");
   }
 
@@ -146,6 +154,12 @@ const findLaunchCommand = (commands: string[]): string[] | null => {
   }
 
   return null;
+};
+
+const isNpxSetup = (parts: string[]): boolean => {
+  if (parts[0]?.toLowerCase() !== "npx") return false;
+  const pkg = parts.findIndex((part, index) => index > 0 && !part.startsWith("-"));
+  return pkg > 0 && parts[pkg + 1] === "setup";
 };
 
 const isLaunchCommand = (command: string, parts: string[]): boolean => {
@@ -169,7 +183,11 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "run" && parts.length > 2;
   }
 
-  if (normalizedBinary === "npx" || normalizedBinary === "uvx") {
+  if (normalizedBinary === "npx") {
+    return !isNpxSetup(parts);
+  }
+
+  if (normalizedBinary === "uvx") {
     return true;
   }
 
