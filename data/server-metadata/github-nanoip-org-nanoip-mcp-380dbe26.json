@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nanoip-org-nanoip-mcp-380dbe26",
+  "source": {
+    "issue": 9929,
+    "projectUrl": "https://github.com/nanoip-org/nanoip-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.nanoip.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 PKCE (RFC 9728 / RFC 8414 / RFC 7591 DCR, 30-day sliding tokens) or scoped Personal API Key (`np_pat_`)"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Antigravity",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

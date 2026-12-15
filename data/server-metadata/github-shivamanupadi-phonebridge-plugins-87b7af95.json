@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shivamanupadi-phonebridge-plugins-87b7af95",
+  "source": {
+    "issue": 9848,
+    "projectUrl": "https://github.com/shivamanupadi/phonebridge-plugins"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI"
+  ],
+  "license": "MIT (plugins); the Mac app is proprietary"
+}

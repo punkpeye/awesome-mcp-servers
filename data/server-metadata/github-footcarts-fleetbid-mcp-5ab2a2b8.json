@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-footcarts-fleetbid-mcp-5ab2a2b8",
+  "source": {
+    "issue": 9775,
+    "projectUrl": "https://github.com/footcarts/fleetbid-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.fleetbid.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ]
+}

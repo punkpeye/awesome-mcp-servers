@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "jabbot-jabbfusion-com-12372f27",
+  "source": {
+    "issue": 9846,
+    "projectUrl": "https://jabbot.jabbfusion.com/?utm_source=tensorblock"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "Proprietary (hosted service), free during early access"
+}
