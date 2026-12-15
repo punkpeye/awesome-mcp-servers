@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "qotify-io-en-mcp-aecc93c5",
+  "source": {
+    "issue": 9986,
+    "projectUrl": "https://www.qotify.io/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.qotify.io/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "Grok"
+  ],
+  "license": "Proprietary (hosted service, closed source)"
+}
