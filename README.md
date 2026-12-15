@@ -137,6 +137,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
 
+- [rhinorescuejason-cpu/video-contact-sheet-mcp](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp) [![rhinorescuejason-cpu/video-contact-sheet-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp) 📇 🏠 🍎 🪟 🐧 - Zero-dependency local FFmpeg MCP server & CLI turning videos into low-token `3x3`/`4x4` keyframe contact-sheet PNGs, scene-cut maps, keyframe strips & structured `VIDEO.md` shot timelines (`-n` no-clobber).
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
