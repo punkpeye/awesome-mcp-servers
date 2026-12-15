@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bryanphandhy-meta-ads-b2b-leads-n8n-mcp-starter-68a59031",
+  "source": {
+    "issue": 9820,
+    "projectUrl": "https://github.com/bryanphandhy/meta-ads-b2b-leads-n8n-mcp-starter"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=apexfetch/meta-ad-library-winning-ads-scraper"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "license": "MIT"
+}
