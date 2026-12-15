@@ -29,7 +29,9 @@
     "commands": [
       "npx -y mergestorm-mcp"
     ],
-    "env": [],
+    "env": [
+      "MERGESTORM_API_KEY"
+    ],
     "confidence": "medium"
   },
   "transport": [
