@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "useflowapi-com-mcp-3ff6d5a3",
+  "source": {
+    "issue": 9810,
+    "projectUrl": "https://useflowapi.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://useflowapi.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "FLOWAPI_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT (examples & SDKs) / Commercial hosted endpoint"
+}
