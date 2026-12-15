@@ -1,6 +1,7 @@
 ## 💰 Finance & Crypto
 
 Servers dealing with financial data, stock markets, cryptocurrency exchanges/data, trading bots, banking APIs, accounting software, or blockchain interactions.
+- [CrCurrency Crypto MCP](https://github.com/crcurrency/crcurrency-mcp) - Free, read-only live crypto prices, market data, conversions, price history, ICOs and funding rounds for thousands of cryptocurrencies through 11 tools. Streamable HTTP at `https://crcurrency.com/mcp`. No auth, no API key. Docs: https://crcurrency.com/crypto-mcp-server
 - [CompsAPI](https://github.com/getcompsapi/ebay-sold-listings-api) - Real sold prices from eBay (accepted Best Offer prices included) and 13 more resale marketplaces such as StockX, GOAT, TCGplayer and PSA, plus live listings, through two read-only tools (`search_sold_listings`, `search_live_listings`). Streamable HTTP at `https://api.compsapi.com/mcp`, OAuth or a Bearer API key (free tier). Docs: https://compsapi.com/docs#mcp.
 - [FundingRadar](https://github.com/adityawirawan002/funding-radar) - Live 7-venue perpetual funding-rate arbitrage scanner (Hyperliquid, Binance, Bybit, Lighter, dYdX, Aster, Bitget) with OI filtering and fee-adjusted net APR. Streamable HTTP at `https://funding.monis.dpdns.org/mcp`.
 - [CrossArb](https://github.com/adityawirawan002/crossarb) - Real-time Polymarket vs Kalshi (+ Limitless Base) cross-platform arbitrage and spread scanner with strict entity/date matching and fee-adjusted net edge. Streamable HTTP at `https://arb.monis.dpdns.org/mcp`.
