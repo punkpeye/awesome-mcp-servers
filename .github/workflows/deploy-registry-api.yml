@@ -16,7 +16,20 @@ on:
       - "schemas/**"
       - "tsconfig.base.json"
       - "vitest.config.ts"
+  workflow_call:
+    inputs:
+      published_probe:
+        required: true
+        type: boolean
+    secrets:
+      RAILWAY_TOKEN:
+        required: true
+      REMOTE_PROBE_KEY:
+        required: true
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 concurrency:
   group: deploy-registry-api-production
@@ -24,6 +37,9 @@ concurrency:
 
 jobs:
   deploy:
+    if: >-
+      inputs.published_probe != true ||
+      (vars.REMOTE_PROBE_ENABLED == 'true' && vars.REMOTE_PROBE_DEPLOY_ENABLED == 'true')
     name: Build and deploy registry API
     runs-on: ubuntu-latest
     env:
@@ -37,7 +53,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.published_probe == true && 'refs/heads/main' || github.sha }}
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Record checked-out commit
+        run: echo "DEPLOY_COMMIT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -47,6 +68,31 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Prepare verified metadata for both catalog builds
+        if: vars.REMOTE_PROBE_ENABLED == 'true' && vars.REMOTE_PROBE_DEPLOY_ENABLED == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMOTE_PROBE_KEY: ${{ secrets.REMOTE_PROBE_KEY }}
+        run: |
+          set -euo pipefail
+          # Both switches are on. Preserve the running deployment if the release is unavailable.
+          # Disable REMOTE_PROBE_DEPLOY_ENABLED for an intentional catalog-only deployment.
+          gh release download remote-probe-latest -p snapshot.enc -O "$RUNNER_TEMP/latest.enc"
+          node .github/scripts/probe-snapshot.mjs open "$RUNNER_TEMP/latest.enc" "$RUNNER_TEMP/latest.json"
+          # Only the fields consumed by the catalog builder belong in Railway's build context.
+          node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync } from "node:fs";
+          const snapshot = JSON.parse(readFileSync(process.env.RUNNER_TEMP + "/latest.json", "utf8"));
+          for (const server of Object.values(snapshot.servers)) {
+            for (const key of ["name", "description", "category", "repo", "homepage", "serverInfo"]) delete server[key];
+            server.tools = { names: server.tools.names };
+          }
+          writeFileSync("data/build-probe.json", JSON.stringify(snapshot), { flag: "wx" });
+          NODE
+          echo "REMOTE_PROBE_SNAPSHOT_PATH=data/build-probe.json" >> "$GITHUB_ENV"
+          # Only this disposable build checkout may send the reduced file to Railway.
+          echo '!/data/build-probe.json' >> .gitignore
 
       - name: Generate catalog
         run: npm run catalog:build
@@ -63,15 +109,17 @@ jobs:
       - name: Write build metadata
         run: |
           node --input-type=module <<'NODE'
-          import { mkdirSync, writeFileSync } from "node:fs";
+          import { appendFileSync, mkdirSync, writeFileSync } from "node:fs";
 
           const metadata = {
-            commitSha: process.env.GITHUB_SHA ?? null,
+            commitSha: process.env.DEPLOY_COMMIT_SHA || process.env.GITHUB_SHA || null,
             builtAt: new Date().toISOString(),
+            requireProbe: Boolean(process.env.REMOTE_PROBE_SNAPSHOT_PATH),
           };
 
           mkdirSync("data", { recursive: true });
           writeFileSync("data/build-info.json", `${JSON.stringify(metadata, null, 2)}\n`, "utf8");
+          appendFileSync(process.env.GITHUB_ENV, `EXPECTED_BUILT_AT=${metadata.builtAt}\n`);
           console.log(JSON.stringify(metadata));
           NODE
 
@@ -89,7 +137,7 @@ jobs:
           --service "$RAILWAY_SERVICE_ID"
           --environment "$RAILWAY_ENVIRONMENT"
           --detach
-          --message "Deploy registry API from ${GITHUB_SHA}"
+          --message "Deploy registry API from ${DEPLOY_COMMIT_SHA}"
 
       - name: Smoke test deployed registry API
         if: env.RAILWAY_TOKEN != ''
@@ -100,25 +148,25 @@ jobs:
           base_url="${REGISTRY_API_BASE_URL%/}"
           health_url="$base_url/health"
           badge_url="$base_url/v1/servers/postgres-mcp/badge.svg"
-          expected_commit_sha="$GITHUB_SHA"
+          expected_commit_sha="$DEPLOY_COMMIT_SHA"
           delay_seconds=10
           max_attempts=72
 
           for attempt in $(seq 1 "$max_attempts"); do
             health_status="$(curl -sS -o /tmp/registry-health.json -w "%{http_code}" "$health_url" || true)"
             badge_status="$(curl -sS -D /tmp/registry-badge.headers -o /tmp/registry-badge.svg -w "%{http_code}" "$badge_url" || true)"
-            health_commit_sha="$(node -e 'const fs = require("node:fs"); const health = JSON.parse(fs.readFileSync("/tmp/registry-health.json", "utf8")); process.stdout.write(health.build?.commitSha ?? "");' 2>/tmp/registry-health-parse.err || true)"
+            health_build="$(node -e 'const fs = require("node:fs"); const health = JSON.parse(fs.readFileSync("/tmp/registry-health.json", "utf8")); process.stdout.write([health.build?.commitSha, health.build?.builtAt].join("@"));' 2>/tmp/registry-health-parse.err || true)"
 
             if [ "$health_status" = "200" ] \
               && [ "$badge_status" = "200" ] \
-              && [ "$health_commit_sha" = "$expected_commit_sha" ] \
+              && [ "$health_build" = "$expected_commit_sha@$EXPECTED_BUILT_AT" ] \
               && grep -qi '^content-type: image/svg+xml' /tmp/registry-badge.headers \
               && grep -q '<svg' /tmp/registry-badge.svg; then
               echo "Registry API smoke test passed on attempt $attempt."
               exit 0
             fi
 
-            echo "Attempt $attempt/$max_attempts failed: health=$health_status badge=$badge_status commit=$health_commit_sha expected=$expected_commit_sha"
+            echo "Attempt $attempt/$max_attempts failed: health=$health_status badge=$badge_status build=$health_build expected=$expected_commit_sha@$EXPECTED_BUILT_AT"
             if [ "$attempt" -lt "$max_attempts" ]; then
               sleep "$delay_seconds"
             fi

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "acriftphase-github-io-alphalab-docs-querygate-bc8409da",
+  "source": {
+    "issue": 9725,
+    "projectUrl": "https://acriftphase.github.io/alphalab-docs/querygate/"
+  },
+  "links": {
+    "endpoint": "https://querygate.mcpize.run/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx mcpize install querygate --client claude-code"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  }
+}
