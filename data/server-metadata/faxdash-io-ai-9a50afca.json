@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "faxdash-io-ai-9a50afca",
+  "source": {
+    "issue": 9898,
+    "projectUrl": "https://faxdash.io/ai/"
+  },
+  "links": {
+    "endpoint": "https://api.faxdash.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
