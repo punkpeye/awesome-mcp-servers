@@ -1,7 +1,7 @@
 {
   "build": {
     "builder": "NIXPACKS",
-    "buildCommand": "npm run catalog:build && npm run profiles:build && npm run build"
+    "buildCommand": "if [ -f data/build-probe.json ]; then export REMOTE_PROBE_SNAPSHOT_PATH=data/build-probe.json; fi; npm run catalog:build && npm run profiles:build && npm run build"
   },
   "deploy": {
     "startCommand": "npm run start",

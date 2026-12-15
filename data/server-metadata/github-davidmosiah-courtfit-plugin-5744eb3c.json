@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-davidmosiah-courtfit-plugin-5744eb3c",
+  "source": {
+    "issue": 9793,
+    "projectUrl": "https://github.com/davidmosiah/courtfit-plugin"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none",
+      "I maintain CourtFit. The listing currently says “api-key”",
+      "which can lead people to look for a key they do not need. Please correct the auth label and refresh the installation metadata. The existing endpoint and transport are correct."
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9793. Source: [Official setup instructions](https://plugin.courtfit.app/) · [Source repository](https://github.com/davidmosiah/courtfit-plugin) On December 14, 2026, I checked the public endpoint without an account, API key or..."
+    ]
+  }
+}
