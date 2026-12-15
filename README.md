@@ -2326,6 +2326,7 @@ MCP servers for learning management systems (LMS) and educational tools.
 
 MCP servers for e-commerce platforms and online store management.
 
+- [bittee/packopt-mcp](https://github.com/bittee/packopt-mcp) 🦀 ☁️ - Deterministic sub-ms Rust 3D bin-packing, 2027 UPS/FedEx/USPS/EU/UK/PL/UA dimensional-weight rating, box-fleet Pareto optimization, Pallet Ti-Hi, and EU PPWR Art. 24 empty-space compliance (8 Streamable HTTP MCP tools at https://packopt.xyz/mcp).
 - [HasData/walmart-mcp](https://github.com/HasData/walmart-mcp) [![HasData/walmart-mcp MCP server](https://glama.ai/mcp/servers/HasData/walmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/walmart-mcp) 📇 ☁️ - Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada.
 - [forgemeshlabs/shopscout-mcp](https://github.com/forgemeshlabs/shopscout-mcp) [![forgemeshlabs/shopscout-mcp MCP server](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Let your agent shop and compare: Shopify catalog search, offer ranking and shipping-plan comparison, $0.01 USDC per call via x402 on Base.
 - [HasData/amazon-mcp](https://github.com/HasData/amazon-mcp) [![HasData/amazon-mcp MCP server](https://glama.ai/mcp/servers/HasData/amazon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/amazon-mcp) 📇 ☁️ - Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces.
