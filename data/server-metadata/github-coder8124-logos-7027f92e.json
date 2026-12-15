@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coder8124-logos-7027f92e",
+  "source": {
+    "projectUrl": "https://github.com/Coder8124/logos"
+  },
+  "install": {
+    "commands": [
+      "npx -y @noeton/logos mcp serve"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
