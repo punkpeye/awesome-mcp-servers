@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "api-phishnoo-nl-docs-tensorblock-mcp-68b834ce",
+  "source": {
+    "issue": 9797,
+    "projectUrl": "https://api.phishnoo.nl/docs/tensorblock-mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "ChatGPT",
+    "other MCP clients"
+  ],
+  "license": "unknown"
+}
