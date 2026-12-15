@@ -3,9 +3,12 @@
   "id": "github-inchwormz-iter0-mcp-23bd5572",
   "source": {
     "issue": 3364,
-    "projectUrl": "https://github.com/inchwormz/iter0-mcp"
+    "projectUrl": "https://github.com/inchwormz/website-builder-mcp"
   },
   "links": {
+    "repo": "https://github.com/inchwormz/website-builder-mcp",
+    "docs": "https://iter0.com/developers",
+    "homepage": "https://iter0.com/mcp",
     "endpoint": "https://iter0.com/api/mcp"
   },
   "transport": [
@@ -14,7 +17,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "OAuth 2.1 or API key; paid steps run immediately with optional quoteOnly: true"
     ]
   },
   "clients": [
