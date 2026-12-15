@@ -5019,6 +5019,7 @@ Tools for converting text-to-speech and vice-versa
 - [mberg/kokoro-tts-mcp](https://github.com/mberg/kokoro-tts-mcp) 🐍 🏠 - Text-to-speech with the open-weight Kokoro TTS models, saving MP3s locally or uploading them to an S3 bucket.
 - [transcribe-app/mcp-transcribe](https://github.com/transcribe-app/mcp-transcribe) 📇 🏠 - Transcribe audio and video files and voice memos and work with their text content.
 - [ybouhjira/claude-code-tts](https://github.com/ybouhjira/claude-code-tts) 🏎️ ☁️ 🍎 🪟 🐧 - Text-to-speech for Claude Code using OpenAI's TTS API, with multiple voices and cross-platform playback.
+- [synthcue/synthcue-mcp](https://github.com/synthcue/synthcue-mcp) [![synthcue/synthcue-mcp MCP server](https://glama.ai/mcp/servers/synthcue/synthcue-mcp/badges/score.svg)](https://glama.ai/mcp/servers/synthcue/synthcue-mcp) 📇 ☁️ - Programmable text-to-speech & audio production Remote MCP server (`-14 LUFS`, `@remotion/captions`, `.srt`/`.ass`, Partial Scene Cache `$0`, SRT dubbing, and per-key Spend Caps across 10 languages).
 
 ### 🚆 <a name="travel-and-transportation"></a>Travel & Transportation
 
