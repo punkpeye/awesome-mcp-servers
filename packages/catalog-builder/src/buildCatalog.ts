@@ -7,6 +7,7 @@ import type {
 } from "./types.js";
 import { CATEGORY_TO_DOCS_PATH } from "./category-map.js";
 import { parseMarkdownEntries, slugFromUrl } from "./parseMarkdown.js";
+import { applyRemoteProbe, type RemoteProbeResult } from "./remoteProbe.js";
 
 export interface CatalogBuildResult {
   entries: CatalogEntry[];
@@ -29,6 +30,7 @@ export function buildCatalogFromMarkdown(
   docsByPath: Map<string, string>,
   metadataById: Map<string, CatalogMetadataOverride> = new Map(),
   sourceMetadataByLocation: Map<string, CatalogSourceMetadata> = new Map(),
+  remoteProbeById: ReadonlyMap<string, RemoteProbeResult> = new Map(),
 ): CatalogBuildResult {
   const readmeEntries = parseMarkdownEntries(readmeMarkdown, "README.md");
   const docsEntries = parseDocsEntries(docsByPath);
@@ -59,6 +61,7 @@ export function buildCatalogFromMarkdown(
       readmeEntriesByUrl.has(docsEntry.normalizedUrl),
       metadataById.get(id),
       sourceMetadataByLocation.get(locationKey(docsEntry.entry)),
+      remoteProbeById.get(id),
     ));
   }
 
@@ -89,6 +92,7 @@ export function buildCatalogFromMarkdown(
       true,
       metadataById.get(id),
       sourceMetadataByLocation.get(locationKey(readmeEntry)),
+      remoteProbeById.get(id),
     ));
   }
 
@@ -173,6 +177,7 @@ function toCatalogEntry(
   featuredInReadme: boolean,
   metadata: CatalogMetadataOverride | undefined,
   sourceMetadata: CatalogSourceMetadata | undefined,
+  remoteProbe: RemoteProbeResult | undefined,
 ): CatalogEntry {
   const repo = isGithubUrl(entry.url) ? entry.url : null;
   const installCommands = extractInstallCommands(entry.description);
@@ -230,7 +235,7 @@ function toCatalogEntry(
     },
   };
 
-  return withDerivedSignals(applyMetadataOverride(catalogEntry, metadata));
+  return withDerivedSignals(applyRemoteProbe(applyMetadataOverride(catalogEntry, metadata), remoteProbe));
 }
 
 function locationKey(entry: ParsedMarkdownEntry): string {
@@ -313,7 +318,7 @@ function verifiedAt(entry: CatalogEntry): string | null {
     return null;
   }
 
-  return entry.health.lastCheckedAt ?? entry.source.lastUpdatedAt ?? null;
+  return entry.verifiedAt ?? entry.source.lastUpdatedAt ?? null;
 }
 
 function nonEmptyArray<T extends string>(value: T[] | undefined): T[] | null {
