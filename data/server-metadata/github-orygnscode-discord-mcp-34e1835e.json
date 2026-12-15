@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-orygnscode-discord-mcp-34e1835e",
+  "source": {
+    "projectUrl": "https://github.com/OrygnsCode/discord-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @orygn/discord-mcp"
+    ],
+    "env": [
+      "DISCORD_TOKEN"
+    ],
+    "confidence": "medium"
+  }
+}
