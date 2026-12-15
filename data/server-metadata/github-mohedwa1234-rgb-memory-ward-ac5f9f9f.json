@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mohedwa1234-rgb-memory-ward-ac5f9f9f",
+  "source": {
+    "issue": 9765,
+    "projectUrl": "https://github.com/mohedwa1234-rgb/memory-ward"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Gemini CLI",
+    "any MCP stdio client"
+  ],
+  "license": "MIT (open-core: CLI scanner open, hosted semantic engine closed and not yet launched)"
+}
