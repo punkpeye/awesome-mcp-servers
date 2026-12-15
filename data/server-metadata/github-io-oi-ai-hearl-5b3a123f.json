@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-io-oi-ai-hearl-5b3a123f",
+  "source": {
+    "projectUrl": "https://github.com/io-oi-ai/hearl"
+  },
+  "install": {
+    "commands": [
+      "npx -y hearl mcp"
+    ],
+    "env": [
+      "HEARL_TOKEN"
+    ],
+    "confidence": "medium"
+  }
+}
