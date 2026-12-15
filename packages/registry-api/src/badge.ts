@@ -1,3 +1,4 @@
+import { hasFreshRemoteVerification } from "../../catalog-builder/src/remoteProbe.js";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { webProfileUrl } from "./webProfile.js";
 
@@ -9,40 +10,44 @@ export const badgeImageUrl = (serverId: string): string =>
 export const badgeMarkdown = (
   entry: CatalogEntry,
   profileUrl = webProfileUrl(entry.id)
-): string =>
-  `[![Indexed on TensorBlock MCP Index](${badgeImageUrl(entry.id)})](${profileUrl})`;
+): string => {
+  const action = hasFreshRemoteVerification(entry) ? "Verified" : "Indexed";
+  return `[![${action} on TensorBlock MCP Index](${badgeImageUrl(entry.id)})](${profileUrl})`;
+};
 
 // Sized to sit level with the shields.io badges it shares a README line with:
 // 20px tall, 3px corners. Both blocks are opaque so the badge keeps its
 // contrast on light and dark README backgrounds alike.
 const BADGE_HEIGHT = 20;
 const LABEL_WIDTH = 98;
-const VALUE_WIDTH = 89;
-const BADGE_WIDTH = LABEL_WIDTH + VALUE_WIDTH;
 const FONT_STACK = "Inter,Segoe UI,Helvetica,Arial,sans-serif";
 // Natural widths under the common Helvetica/Arial fallback. Pinning them with
 // textLength keeps the text inside its block whatever font the viewer resolves.
 const LABEL_TEXT_WIDTH = 66;
-const VALUE_TEXT_WIDTH = 69;
 
 export const renderBadgeSvg = (entry: CatalogEntry): string => {
-  const title = `${entry.name} is indexed on TensorBlock MCP Index`;
+  const verified = hasFreshRemoteVerification(entry);
+  const value = verified ? "Verified" : "Indexed";
+  const valueTextWidth = verified ? 66 : 69;
+  const valueWidth = valueTextWidth + 20;
+  const badgeWidth = LABEL_WIDTH + valueWidth;
+  const title = `${entry.name} is ${value.toLowerCase()} on TensorBlock MCP Index`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${BADGE_WIDTH}" height="${BADGE_HEIGHT}" viewBox="0 0 ${BADGE_WIDTH} ${BADGE_HEIGHT}" role="img" aria-label="${escapeAttribute(title)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${badgeWidth}" height="${BADGE_HEIGHT}" viewBox="0 0 ${badgeWidth} ${BADGE_HEIGHT}" role="img" aria-label="${escapeAttribute(title)}">
   <title>${escapeXml(title)}</title>
   <defs>
     <clipPath id="r">
-      <rect width="${BADGE_WIDTH}" height="${BADGE_HEIGHT}" rx="3"/>
+      <rect width="${badgeWidth}" height="${BADGE_HEIGHT}" rx="3"/>
     </clipPath>
   </defs>
   <g clip-path="url(#r)">
     <rect width="${LABEL_WIDTH}" height="${BADGE_HEIGHT}" fill="#0c0a09"/>
-    <rect x="${LABEL_WIDTH}" width="${VALUE_WIDTH}" height="${BADGE_HEIGHT}" fill="#b5b09b"/>
+    <rect x="${LABEL_WIDTH}" width="${valueWidth}" height="${BADGE_HEIGHT}" fill="${verified ? "#15803d" : "#b5b09b"}"/>
     <g transform="translate(12.5,10) scale(0.37) translate(-26,-21)">
       <path d="M14 8h16l8 4-8 4H14l8-4-8-4Zm0 9h16l8 4-8 4H14l8-4-8-4Zm0 9h16l8 4-8 4H14l8-4-8-4Z" fill="none" stroke="#f8f7f3" stroke-width="3" stroke-linejoin="round"/>
     </g>
     <text x="24" y="14" fill="#f8f7f3" font-family="${FONT_STACK}" font-size="11" font-weight="600" textLength="${LABEL_TEXT_WIDTH}" lengthAdjust="spacingAndGlyphs">TensorBlock</text>
-    <text x="${LABEL_WIDTH + 10}" y="14" fill="#0c0a09" font-family="${FONT_STACK}" font-size="11" font-weight="600" textLength="${VALUE_TEXT_WIDTH}" lengthAdjust="spacingAndGlyphs">MCP Indexed</text>
+    <text x="${LABEL_WIDTH + 10}" y="14" fill="${verified ? "#f8f7f3" : "#0c0a09"}" font-family="${FONT_STACK}" font-size="11" font-weight="600" textLength="${valueTextWidth}" lengthAdjust="spacingAndGlyphs">MCP ${value}</text>
   </g>
 </svg>`;
 };

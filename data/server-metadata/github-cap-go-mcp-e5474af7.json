@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-cap-go-capgo-app-d0084c33",
+  "id": "github-cap-go-mcp-e5474af7",
   "source": {
     "issue": 8655,
-    "projectUrl": "https://github.com/Cap-go/capgo.app"
+    "projectUrl": "https://github.com/Cap-go/mcp"
   },
   "links": {
     "endpoint": "https://api.capgo.app/mcp"
