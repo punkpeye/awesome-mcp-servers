@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-curzibn-maliang-mcp-a0bc6e91",
+  "source": {
+    "issue": 9859,
+    "projectUrl": "https://github.com/Curzibn/maliang-mcp"
+  },
+  "links": {
+    "endpoint": "https://maliang.wizthink.cn/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT (manifest/docs repo); hosted commercial service with free 60s no-signup trial and 300s free registration tier"
+}

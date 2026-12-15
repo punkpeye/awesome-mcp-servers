@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "acriftphase-github-io-alphalab-docs-ledgerpulse-7857d0d7",
+  "source": {
+    "issue": 9726,
+    "projectUrl": "https://acriftphase.github.io/alphalab-docs/ledgerpulse/"
+  },
+  "links": {
+    "endpoint": "https://ledgerpulse.mcpize.run/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx mcpize install ledgerpulse --client claude-code"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  }
+}
