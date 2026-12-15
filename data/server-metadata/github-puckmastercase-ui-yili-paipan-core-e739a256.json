@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y yilibazi-core-mcp (npm: yilibazi-core@0.2.1, MIT, zero API keys or env vars required)"
+      "npx -y yilibazi-core-mcp"
     ],
     "env": [],
     "confidence": "medium"
