@@ -23,5 +23,19 @@
     "Cline",
     "Codex and any streamable-HTTP MCP client"
   ],
-  "license": "MIT-0"
+  "license": "MIT-0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @ymchominzzo in #9664 under the community profile-claim process.",
+      "Requested profile metadata in #9664: Category: AI & LLM Integration Transport: streamable-http Auth: bearer Install confidence: low License: MIT-0 Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@ymchominzzo"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
