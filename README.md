@@ -137,6 +137,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
 
+- [rhinorescuejason-cpu/video-edl-nle-mcp](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp) [![rhinorescuejason-cpu/video-edl-nle-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp) 📇 🏠 🍎 🪟 🐧 - Zero-dependency local MCP server & CLI converting GPT-6.3 Astra / AI video JSON rough-cut EDLs into DaVinci Resolve, Adobe Premiere Pro & Final Cut Pro timelines (CMX 3600 `.edl`, FCPXML v1.10 with hook markers, YouTube chapters & SRT drafts).
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
