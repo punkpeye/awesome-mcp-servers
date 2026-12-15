@@ -5,6 +5,8 @@ import type { FormatsPlugin } from "ajv-formats";
 import { Ajv2020 as Ajv } from "ajv/dist/2020.js";
 import { buildCatalogFromMarkdown } from "../src/buildCatalog.js";
 import { slugFromUrl } from "../src/parseMarkdown.js";
+import type { RemoteProbeResult } from "../src/remoteProbe.js";
+import type { CatalogMetadataOverride } from "../src/types.js";
 
 const require = createRequire(import.meta.url);
 const addFormats = require("ajv-formats") as FormatsPlugin;
@@ -384,5 +386,83 @@ describe("buildCatalogFromMarkdown", () => {
 
     expect(validate(result.entries[0])).toBe(true);
     expect(validate.errors).toBeNull();
+  });
+});
+
+describe("remote probe catalog integration", () => {
+  const projectUrl = "https://example.com/remote-project";
+  const id = slugFromUrl(projectUrl);
+  const endpoint = "https://example.com/mcp";
+  const verifiedAt = "2026-12-10T01:00:00.000Z";
+  const checkedAt = "2026-12-12T01:00:00.000Z";
+  const note = "Remote MCP handshake and tools/list verified by TensorBlock MCP Index.";
+  const readme = `## Experimental\n- [Remote MCP](${projectUrl}): Run \`npx remote-mcp\`.`;
+  const metadata: CatalogMetadataOverride = { links: { endpoint }, transport: ["stdio", "unknown"] };
+  const verified: RemoteProbeResult = {
+    endpoint, status: "verified", checkedAt, verifiedAt: checkedAt, previouslyVerified: false,
+    consecutiveFailures: 0, transportDetected: "streamable-http", authDetected: "unknown", toolNames: ["list/items"],
+  };
+  const build = (result: RemoteProbeResult, overrides: CatalogMetadataOverride = {}, useDocs = false) => {
+    const docs = useDocs ? new Map([["docs/demo.md", readme]]) : new Map();
+    return buildCatalogFromMarkdown(readme, docs, new Map([[id, { ...metadata, ...overrides }]]),
+      new Map(), new Map([[id, result]])).entries[0];
+  };
+
+  it.each([false, true])("merges positive results after sidecars and before derived fields (docs=%s)", (useDocs) => {
+    const result = build(verified, { verification: { status: "self_reported", notes: [note, "Maintainer note."] } }, useDocs);
+    expect(result).toMatchObject({
+      links: { endpoint },
+      transport: ["stdio", "streamable-http"],
+      auth: { type: "none" },
+      tools: { count: 1, names: ["list/items"], source: "verified" },
+      verification: { status: "verified", notes: [note, "Maintainer note."] },
+      health: { endpointReachable: true, lastCheckedAt: checkedAt },
+      verifiedAt: checkedAt,
+      installReady: true,
+    });
+    const ajv = new Ajv();
+    addFormats(ajv);
+    expect(ajv.compile(JSON.parse(readFileSync("schemas/server.schema.json", "utf8")))(result)).toBe(true);
+  });
+
+  it("records authentication without replacing explicit auth or manual verification", () => {
+    const result: RemoteProbeResult = { ...verified, status: "auth_required", authDetected: "oauth", previouslyVerified: true };
+    expect(build(result, { verification: { status: "self_reported" } })).toMatchObject({
+      auth: { type: "oauth" },
+      verification: { status: "partial" },
+      health: { endpointReachable: true, lastCheckedAt: checkedAt },
+      verifiedAt: null,
+    });
+    expect(build(result, { auth: { type: "api-key" }, verification: { status: "verified" } })).toMatchObject({
+      auth: { type: "api-key" },
+      verification: { status: "verified" },
+    });
+    expect(build(verified, { auth: { type: "bearer" }, tools: { count: 7 } }).auth.type).toBe("bearer");
+    expect(build({ ...verified, toolNames: [] }, { tools: { count: 7 } }).tools.count).toBe(7);
+  });
+
+  it("retains the last successful check through two failures and downgrades on the third", () => {
+    const failed: RemoteProbeResult = { ...verified, status: "unreachable", previouslyVerified: true, verifiedAt, consecutiveFailures: 2 };
+    expect(build(failed)).toMatchObject({
+      verification: { status: "verified" },
+      verifiedAt,
+      health: { endpointReachable: false, lastCheckedAt: checkedAt },
+    });
+    const third = { ...failed, consecutiveFailures: 3, transportDetected: null };
+    expect(build(third)).toMatchObject({ verification: { status: "failing" }, verifiedAt: null });
+    expect(build(third, { verification: { status: "verified" } }).verification.status).toBe("verified");
+    expect(build({ ...third, previouslyVerified: false }, { verification: { status: "self_reported" } })).toMatchObject({
+      verification: { status: "self_reported" },
+      health: { endpointReachable: false, lastCheckedAt: checkedAt },
+    });
+  });
+
+  it("ignores blocked endpoints and results for a superseded endpoint", () => {
+    for (const result of [{ ...verified, status: "blocked_ssrf" as const }, { ...verified, endpoint: "https://old.example.com/mcp" }]) {
+      expect(build(result, { verification: { status: "self_reported" } })).toMatchObject({
+        verification: { status: "self_reported" },
+        health: { endpointReachable: null, lastCheckedAt: null },
+      });
+    }
   });
 });

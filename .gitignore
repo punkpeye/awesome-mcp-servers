@@ -2,3 +2,5 @@ node_modules/
 dist-ts/
 coverage/
 /data/catalog.json
+/data/remote-probe-snapshot.json
+/data/build-probe.json

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "dotstown-org-11e1c992",
+  "source": {
+    "issue": 9853,
+    "projectUrl": "https://dotstown.org/"
+  },
+  "links": {
+    "endpoint": "https://dotstown.org/mcp?lang=en&kit=core"
+  },
+  "install": {
+    "commands": [
+      "npx skills add https://dotstown.org"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "OpenClaw",
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "Proprietary hosted service"
+}
