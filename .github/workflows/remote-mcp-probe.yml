@@ -1,0 +1,145 @@
+name: Probe Remote MCP Servers
+
+on:
+  schedule:
+    - cron: "37 3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_servers:
+        description: Maximum servers to check (0 checks all)
+        type: number
+        default: 20
+      dry_run:
+        description: Report summary only, without publishing or deploying
+        type: boolean
+        default: true
+      reset_baseline:
+        description: Rebuild history after recovery (full publication only, suppresses all deltas)
+        type: boolean
+        default: false
+      publish_release:
+        description: Publish a complete run when enabled (production rebuild requires separate opt-in)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: remote-mcp-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.event_name == 'workflow_dispatch' || vars.REMOTE_PROBE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    outputs:
+      publish: ${{ steps.seal.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run catalog:build
+      - run: node --test .github/scripts/probe-remote-mcp.test.mjs
+
+      - name: Restore the last complete baseline
+        if: >-
+          vars.REMOTE_PROBE_ENABLED == 'true' && github.ref == 'refs/heads/main' &&
+          (github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.dry_run == false &&
+          inputs.publish_release == true && inputs.max_servers == 0))
+        env:
+          RESET_BASELINE: ${{ inputs.reset_baseline }}
+          GH_TOKEN: ${{ github.token }}
+          REMOTE_PROBE_KEY: ${{ secrets.REMOTE_PROBE_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$REMOTE_PROBE_KEY"
+          if [[ "$RESET_BASELINE" == "true" ]]; then
+            echo "::warning::A manual baseline rebuild was requested."
+          elif gh release view remote-probe-latest >/dev/null 2>"$RUNNER_TEMP/release.err"; then
+            gh release download remote-probe-latest -p snapshot.enc -O "$RUNNER_TEMP/previous.enc"
+            node .github/scripts/probe-snapshot.mjs open "$RUNNER_TEMP/previous.enc" "$RUNNER_TEMP/previous.json"
+          elif ! grep -qi 'release not found' "$RUNNER_TEMP/release.err"; then
+            echo "::error::Unable to establish whether a baseline exists."
+            exit 1
+          fi
+
+      - name: Probe catalog endpoints without credentials
+        env:
+          MAX_SERVERS: ${{ inputs.max_servers || 0 }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ -f "$RUNNER_TEMP/previous.json" ]]; then
+            args+=(--previous "$RUNNER_TEMP/previous.json")
+          fi
+          if [[ "$MAX_SERVERS" != "0" ]]; then
+            args+=(--max-servers "$MAX_SERVERS")
+          fi
+          node .github/scripts/probe-remote-mcp.mjs "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Protect the complete snapshot
+        id: seal
+        if: >-
+          vars.REMOTE_PROBE_ENABLED == 'true' && github.ref == 'refs/heads/main' &&
+          (github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.dry_run == false &&
+          inputs.publish_release == true && inputs.max_servers == 0))
+        env:
+          REMOTE_PROBE_KEY: ${{ secrets.REMOTE_PROBE_KEY }}
+        run: |
+          set -euo pipefail
+          mode=initial
+          if [[ -f "$RUNNER_TEMP/previous.json" ]]; then mode=update; fi
+          node .github/scripts/probe-snapshot.mjs seal data/remote-probe-snapshot.json "$RUNNER_TEMP/snapshot.enc" "$mode" data/catalog.json
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.seal.outputs.publish == 'true'
+        with:
+          name: protected-remote-probe
+          path: ${{ runner.temp }}/snapshot.enc
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: probe
+    if: vars.REMOTE_PROBE_ENABLED == 'true' && github.ref == 'refs/heads/main' && needs.probe.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: protected-remote-probe
+      - name: Publish the encrypted baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view remote-probe-latest >/dev/null 2>release.err; then
+            gh release upload remote-probe-latest snapshot.enc --clobber
+          elif grep -qi 'release not found' release.err; then
+            gh release create remote-probe-latest snapshot.enc --latest=false --target "$GITHUB_SHA" \
+              --title "Remote probe baseline" --notes "Encrypted remote MCP verification data."
+          else
+            exit 1
+          fi
+
+  rebuild:
+    needs: publish
+    if: vars.REMOTE_PROBE_ENABLED == 'true' && vars.REMOTE_PROBE_DEPLOY_ENABLED == 'true'
+    uses: ./.github/workflows/deploy-registry-api.yml
+    with:
+      published_probe: true
+    secrets:
+      RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+      REMOTE_PROBE_KEY: ${{ secrets.REMOTE_PROBE_KEY }}

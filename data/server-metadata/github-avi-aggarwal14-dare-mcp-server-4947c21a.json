@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-avi-aggarwal14-dare-mcp-server-4947c21a",
+  "source": {
+    "projectUrl": "https://github.com/avi-aggarwal14/dare-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y dare-mcp-server"
+    ],
+    "env": [
+      "DARE_CLIENT_TOKEN"
+    ],
+    "confidence": "medium"
+  }
+}

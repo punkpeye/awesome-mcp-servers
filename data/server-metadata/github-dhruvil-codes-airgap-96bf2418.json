@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dhruvil-codes-airgap-96bf2418",
+  "source": {
+    "projectUrl": "https://github.com/dhruvil-codes/airgap"
+  },
+  "install": {
+    "commands": [
+      "npx -y airgap-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
