@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "keyway-rajgupta-site-2ed984ea",
+  "source": {
+    "issue": 9767,
+    "projectUrl": "https://keyway.rajgupta.site/"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "any stdio MCP client"
+  ],
+  "license": "Proprietary (paid app, closed source). Public docs and issues: https://github.com/Rajgupta36/keyway-mac"
+}
