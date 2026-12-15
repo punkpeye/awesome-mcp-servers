@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mirra-tech-ltd-mirra-mcp-fdca4093",
+  "source": {
+    "issue": 9970,
+    "projectUrl": "https://github.com/Mirra-Tech-LTD/mirra-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.mirra.page/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Desktop",
+    "Code)",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
