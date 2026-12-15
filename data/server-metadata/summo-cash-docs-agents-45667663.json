@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "summo-cash-docs-agents-45667663",
+  "source": {
+    "issue": 9992,
+    "projectUrl": "https://summo.cash/docs/agents"
+  },
+  "links": {
+    "endpoint": "https://mcp.summo.cash"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Hermes Agent",
+    "OpenClaw"
+  ],
+  "license": "Proprietary hosted service"
+}
