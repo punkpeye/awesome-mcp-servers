@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xtikapi-xtikapi-03803d09",
+  "source": {
+    "projectUrl": "https://github.com/xtikapi/xtikapi"
+  },
+  "install": {
+    "commands": [
+      "npx -y @xtikapi/mcp"
+    ],
+    "env": [
+      "XTIKAPI_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}
