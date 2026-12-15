@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-thuztra-thuztra-checks-433a8efb",
+  "source": {
+    "issue": 9867,
+    "projectUrl": "https://github.com/thuztra/thuztra-checks"
+  },
+  "install": {
+    "commands": [
+      "uvx thuztra-mcp",
+      "thuztra-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Apache-2.0"
+}
