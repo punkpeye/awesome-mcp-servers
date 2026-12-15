@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "memos-day-docs-integrations-mcp-62d2b0a3",
+  "source": {
+    "projectUrl": "https://memos.day/docs/integrations/mcp/"
+  },
+  "links": {
+    "docs": "https://memos.day/docs/integrations/mcp/"
+  }
+}

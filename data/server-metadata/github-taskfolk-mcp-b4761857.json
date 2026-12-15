@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/taskfolk/mcp"
   },
   "links": {
-    "endpoint": "https://github.com/taskfolk/mcp"
+    "endpoint": "https://taskfolk.ai/api/mcp/v1"
   },
   "install": {
     "commands": [],

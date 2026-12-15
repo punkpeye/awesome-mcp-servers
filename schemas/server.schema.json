@@ -139,6 +139,7 @@
         "packageFound": { "type": ["boolean", "null"] },
         "endpointReachable": { "type": ["boolean", "null"] },
         "handshake": { "enum": ["verified", "auth_required", "unreachable"] },
+        "httpStatus": { "type": "integer", "minimum": 100, "maximum": 599 },
         "lastCheckedAt": {
           "anyOf": [
             { "type": "string", "format": "date-time", "minLength": 1 },

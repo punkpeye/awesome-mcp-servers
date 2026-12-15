@@ -285,6 +285,52 @@ test("classifies authentication and exposes only a safe error code", async (t) =
   assert.equal(blocked.error, "non_public_address");
 });
 
+test("retries only rejected HTTP initialization once and bounds large tool lists", async (t) => {
+  const versions = [];
+  const options = await mockServer(t, async (request, response) => {
+    const msg = await readMessage(request);
+    const version = request.headers["mcp-protocol-version"];
+    if (msg.method === "initialize") {
+      versions.push(version);
+      assert.equal(version, msg.params.protocolVersion);
+      if (version === protocolVersion || request.url === "/always400") {
+        if (request.url === "/rpc") {
+          return sendJson(response, { jsonrpc: "2.0", id: msg.id, error: { message: "Unsupported protocol version" } });
+        }
+        return response.writeHead(400).end();
+      }
+      return sendJson(response, reply(msg.id, { ...initialization, protocolVersion: version }));
+    }
+    assert.equal(version, "2025-11-25");
+    if (msg.method === "notifications/initialized") return response.writeHead(202).end();
+    assert.equal(msg.method, "tools/list");
+    const size = request.url === "/too-large" ? 2 * 1024 * 1024 : 600 * 1024;
+    sendJson(response, reply(msg.id, { tools, padding: "x".repeat(size) }));
+  });
+  for (const path of ["/mcp", "/rpc", "/too-large", "/always400"]) {
+    const result = await probeServer(entry(path), options);
+    assert.deepEqual(versions.splice(0), [protocolVersion, "2025-11-25"]);
+    if (path === "/too-large") assert.equal(result.error, "body_too_large");
+    else if (path === "/always400") assert.equal(result.httpStatus, 400);
+    else assert.equal(result.status, "verified");
+  }
+});
+
+test("distinguishes explicit missing API credentials from unrelated RPC errors", async (t) => {
+  const options = await mockServer(t, async (request, response) => {
+    const msg = await readMessage(request);
+    const message = request.url === "/key" ? "Invalid or missing GramClaw API key." :
+      request.url === "/token" ? "Missing API token" : "Missing tool";
+    sendJson(response, { jsonrpc: "2.0", id: msg.id, error: { code: -32000, message } });
+  });
+  for (const path of ["/key", "/token"]) {
+    const result = await probeServer(entry(path), options);
+    assert.equal(result.status, "auth_required");
+    assert.equal(result.authDetected, "api-key");
+  }
+  assert.equal((await probeServer(entry(), options)).error, "rpc_error");
+});
+
 test("caps chunked responses and DNS or streaming waits", async (t) => {
   const options = await mockServer(t, (request, response) => {
     if (request.url === "/oversized") {

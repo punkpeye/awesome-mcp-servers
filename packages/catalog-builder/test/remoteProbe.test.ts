@@ -46,6 +46,12 @@ describe("readRemoteProbeSnapshot", () => {
     expect(warn).toHaveBeenCalledWith("Remote probe snapshot skipped: file could not be read.");
   });
 
+  it("keeps HTTP status from a failed handshake for client diagnostics", () => {
+    const failed = { ...server, status: "unreachable", httpStatus: 503 };
+    const env = snapshotFile({ ...snapshot, servers: { sample: failed } });
+    expect(readRemoteProbeSnapshot(env, now).get("sample")?.httpStatus).toBe(503);
+  });
+
   it("loads a fresh report and retains only schema-compatible probe fields", () => {
     const env = snapshotFile(snapshot);
     const { endpoint, status, verifiedAt, previouslyVerified, consecutiveFailures, transportDetected, authDetected } = server;

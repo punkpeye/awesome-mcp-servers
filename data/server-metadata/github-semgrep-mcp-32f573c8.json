@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-semgrep-mcp-32f573c8",
+  "source": {
+    "projectUrl": "https://github.com/semgrep/mcp"
+  },
+  "install": {
+    "commands": [
+      "semgrep mcp"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "links": {
+    "docs": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp"
+  }
+}

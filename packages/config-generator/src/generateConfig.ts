@@ -46,7 +46,7 @@ export const generateClientConfig = (
   } else if ("url" in serverConfig) {
     const { lastCheckedAt, handshake } = entry.health;
     if (handshake === "unreachable") {
-      notes.push("The last remote MCP handshake failed. Check the endpoint before use.");
+      notes.push(handshakeFailureNote(entry.health.httpStatus));
     } else if (handshake === "verified" && lastCheckedAt === entry.verifiedAt && hasFreshRemoteVerification(entry)) {
       notes.push(`Remote MCP handshake and tools/list passed at ${lastCheckedAt}.`);
     } else if (handshake === "auth_required") {
@@ -68,6 +68,16 @@ export const generateClientConfig = (
     notes,
   };
 };
+
+function handshakeFailureNote(status?: number): string {
+  if (status === 402) return "The endpoint requested payment (HTTP 402). Its MCP handshake is not verified.";
+  if (status === 429) return "The endpoint rate-limited the last MCP check. Try again later.";
+  if (status === 404 || status === 410) return `The previous MCP URL returned HTTP ${status}. Check the project's current setup instructions.`;
+  if (status && status >= 300 && status < 400) return "The MCP URL redirected. Confirm the new address with the project before connecting.";
+  if (status && status >= 500) return `The server returned HTTP ${status} during the last MCP check. This may be temporary.`;
+  if (status) return `The endpoint responded (HTTP ${status}) but did not complete the MCP handshake.`;
+  return "The last remote MCP handshake failed. Check the endpoint before use.";
+}
 
 const renderNativeConfig = (
   entry: CatalogEntry, client: ClientName, server: ServerConfig, notes: string[]
@@ -270,7 +280,7 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return (firstArg === "exec" && !parts.includes("prove")) || firstArg === "start";
   }
 
-  if (["posh", "etude", "guardlink", "sightline-cli"].includes(binaryName ?? "")) return firstArg === "mcp";
+  if (["posh", "etude", "guardlink", "sightline-cli", "semgrep"].includes(binaryName ?? "")) return firstArg === "mcp";
 
   return binary !== "MCP" && !/^mcp\.json:?$/i.test(binary) && !/^https?:/i.test(binary) &&
     normalizedBinary.includes("mcp") && !isOneOff(parts, 1);

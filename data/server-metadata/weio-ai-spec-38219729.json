@@ -5,9 +5,6 @@
     "issue": 4030,
     "projectUrl": "https://weio.ai/spec/"
   },
-  "links": {
-    "endpoint": "https://weio.ai/mcp"
-  },
   "transport": [
     "streamable-http"
   ],
@@ -16,5 +13,11 @@
     "notes": []
   },
   "clients": [],
-  "license": "Hosted service under the linked terms; no source-code license is claimed."
+  "license": "Hosted service under the linked terms; no source-code license is claimed.",
+  "verification": {
+    "status": "failing",
+    "notes": [
+      "The provider retired this endpoint (HTTP 410)."
+    ]
+  }
 }

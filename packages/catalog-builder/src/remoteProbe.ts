@@ -9,6 +9,7 @@ export interface RemoteProbeResult {
   endpoint: string;
   status: ProbeStatus;
   checkedAt: string;
+  httpStatus?: number;
   verifiedAt: string | null;
   previouslyVerified: boolean;
   consecutiveFailures: number;
@@ -84,6 +85,8 @@ function parseServer(value: unknown, id: string, generatedAt: string): RemotePro
     endpoint: value.endpoint,
     status,
     checkedAt,
+    ...(typeof value.httpStatus === "number" && Number.isInteger(value.httpStatus) &&
+      value.httpStatus >= 100 && value.httpStatus <= 599 ? { httpStatus: value.httpStatus } : {}),
     verifiedAt,
     previouslyVerified,
     consecutiveFailures,
@@ -116,6 +119,7 @@ export function applyRemoteProbe(entry: CatalogEntry, result: RemoteProbeResult 
     health: {
       ...entry.health,
       handshake: result.status,
+      ...(result.status === "unreachable" && result.httpStatus ? { httpStatus: result.httpStatus } : {}),
       endpointReachable: result.status !== "unreachable",
       lastCheckedAt: result.checkedAt,
     },

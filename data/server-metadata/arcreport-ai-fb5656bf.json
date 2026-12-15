@@ -6,7 +6,8 @@
     "projectUrl": "https://www.arcreport.ai"
   },
   "links": {
-    "endpoint": "https://www.arcreport.ai/mcp"
+    "endpoint": "https://www.arcreport.ai/api/mcp",
+    "docs": "https://www.arcreport.ai/mcp"
   },
   "transport": [
     "streamable-http"

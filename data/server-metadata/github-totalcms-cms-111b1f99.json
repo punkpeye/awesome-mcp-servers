@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-totalcms-cms-111b1f99",
+  "source": {
+    "projectUrl": "https://github.com/totalcms/cms"
+  },
+  "links": {
+    "docs": "https://docs.totalcms.co/mcp/server"
+  }
+}

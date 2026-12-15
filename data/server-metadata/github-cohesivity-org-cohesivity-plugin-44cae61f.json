@@ -8,12 +8,12 @@
   "category": "Cloud Platforms & Services",
   "links": {
     "docs": "https://cohesivity.ai/auth.md",
-    "endpoint": "https://cohesivity.ai/mcp/manage"
+    "endpoint": "https://cohesivity.ai/mcp"
   },
   "install": {
     "commands": [
-      "claude mcp add --transport http --scope user cohesivity https://cohesivity.ai/mcp/manage",
-      "codex mcp add cohesivity --url https://cohesivity.ai/mcp/manage"
+      "claude mcp add --transport http --scope user cohesivity https://cohesivity.ai/mcp",
+      "codex mcp add cohesivity --url https://cohesivity.ai/mcp"
     ],
     "confidence": "high"
   },
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The hosted management MCP uses OAuth 2.1 authorization code flow with mandatory PKCE S256 and dynamic client registration.",
+      "Account actions use OAuth; anonymous access exposes a limited set of tools.",
       "The bundled local project-bootstrap stdio server needs no Cohesivity account or authentication."
     ]
   },
@@ -36,16 +36,11 @@
     "Hermes",
     "Other MCP-compatible Streamable HTTP clients"
   ],
-  "tools": {
-    "count": 68,
-    "source": "self_reported"
-  },
   "license": "MIT",
   "verification": {
     "status": "partial",
     "notes": [
-      "On 2026-08-23, the live endpoint returned the expected OAuth protected-resource challenge, and its public server card confirmed the Streamable HTTP transport and endpoint.",
-      "The official implementation declares 68 typed management tools; tools/list requires an authorized Cohesivity account."
+      "The unified endpoint replaces /mcp/manage. Account tools depend on granted scopes."
     ]
   },
   "community": {

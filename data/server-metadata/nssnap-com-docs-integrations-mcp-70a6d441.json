@@ -6,7 +6,7 @@
     "projectUrl": "https://nssnap.com/docs/integrations/mcp"
   },
   "links": {
-    "endpoint": "https://nssnap.com/api/mcp"
+    "endpoint": "https://s.eus/api/mcp"
   },
   "transport": [
     "streamable-http"
@@ -14,7 +14,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "Bearer token for https://nssnap.com/api/mcp; the read-only https://nssnap.com/api/mcp-public endpoint requires no authentication."
+      "Bearer token for https://s.eus/api/mcp; the read-only https://s.eus/api/mcp-public endpoint requires no authentication."
     ]
   },
   "clients": [

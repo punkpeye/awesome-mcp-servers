@@ -48,6 +48,7 @@ export interface CatalogEntry {
   verifiedAt: string | null;
   health: {
     handshake?: "verified" | "auth_required" | "unreachable";
+    httpStatus?: number;
     repoPublic: boolean | null;
     packageFound: boolean | null;
     endpointReachable: boolean | null;

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amkentech-oyeh-49119fc8",
+  "source": {
+    "projectUrl": "https://github.com/amkentech/oyeh"
+  },
+  "links": {
+    "endpoint": "https://oyeh.app/lite"
+  }
+}

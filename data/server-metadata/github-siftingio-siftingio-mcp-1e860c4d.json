@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-siftingio-siftingio-mcp-1e860c4d",
+  "source": {
+    "projectUrl": "https://github.com/SiftingIO/siftingio-mcp"
+  },
+  "links": {
+    "homepage": "https://sifting.io/integrations/mcp"
+  },
+  "install": {
+    "commands": [
+      "node /absolute/path/to/siftingio-mcp/dist/index.js"
+    ],
+    "env": [
+      "SIFTING_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ]
+}

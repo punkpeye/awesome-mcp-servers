@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "zop-dev-learn-mcp-server-be6edc57",
+  "source": {
+    "projectUrl": "https://zop.dev/learn/mcp-server?utm_source=tensorblock-awesome-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory"
+  },
+  "links": {
+    "endpoint": "https://api.zop.dev/mcp-server"
+  }
+}

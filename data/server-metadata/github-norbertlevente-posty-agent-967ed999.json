@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-norbertlevente-posty-agent-967ed999",
+  "source": {
+    "projectUrl": "https://github.com/norbertlevente/posty-agent"
+  },
+  "links": {
+    "endpoint": "https://api.posty.hu/mcp-oauth",
+    "docs": "https://posty.hu/en/docs/mcp"
+  }
+}

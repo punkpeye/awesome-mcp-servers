@@ -10,6 +10,7 @@ import { pathToFileURL } from "node:url";
 const PROTOCOL_VERSION = "2025-03-26";
 const USER_AGENT = "TensorBlock-MCP-Verifier/1.0";
 const MAX_BODY = 512 * 1024;
+const MAX_TOOLS_BODY = 2 * 1024 * 1024;
 const MAX_TIMEOUT_MS = 10_000;
 const MAX_CONCURRENCY = 20;
 const FAILURE_THRESHOLD = 3;
@@ -167,15 +168,15 @@ export function detectAuth(header) {
   return "unknown";
 }
 
-async function* bodyChunks(response) {
-  if (Number(response.headers["content-length"]) > MAX_BODY) {
+async function* bodyChunks(response, limit = MAX_BODY) {
+  if (Number(response.headers["content-length"]) > limit) {
     response.destroy();
     throw new ProbeError("body_too_large");
   }
   let size = 0;
   for await (const chunk of response) {
     size += chunk.length;
-    if (size > MAX_BODY) {
+    if (size > limit) {
       response.destroy();
       throw new ProbeError("body_too_large");
     }
@@ -183,9 +184,9 @@ async function* bodyChunks(response) {
   }
 }
 
-async function readJson(response) {
+async function readJson(response, limit) {
   const chunks = [];
-  for await (const chunk of bodyChunks(response)) chunks.push(chunk);
+  for await (const chunk of bodyChunks(response, limit)) chunks.push(chunk);
   const text = Buffer.concat(chunks).toString("utf8");
   if (!text.trim()) return null;
   try {
@@ -195,12 +196,12 @@ async function readJson(response) {
   }
 }
 
-async function* sseLines(response) {
+async function* sseLines(response, limit) {
   const decoder = new StringDecoder("utf8");
   let line = "";
   let skipLf = false;
   let firstChunk = true;
-  for await (const chunk of bodyChunks(response)) {
+  for await (const chunk of bodyChunks(response, limit)) {
     let text = decoder.write(chunk);
     if (firstChunk && text) {
       text = text.replace(/^\uFEFF/, "");
@@ -225,10 +226,10 @@ async function* sseLines(response) {
   }
 }
 
-async function* sseEvents(response) {
+async function* sseEvents(response, limit) {
   let event = "message";
   let data = [];
-  for await (const line of sseLines(response)) {
+  for await (const line of sseLines(response, limit)) {
     if (!line) {
       if (data.length) yield { event, data: data.join("\n") };
       event = "message";
@@ -269,7 +270,13 @@ async function readSseRpc(events, id) {
 
 function rpcResult(message) {
   if (!message) throw new ProbeError("missing_rpc_response");
-  if (Object.hasOwn(message, "error")) throw new ProbeError("rpc_error");
+  if (Object.hasOwn(message, "error")) {
+    const reason = message.error?.message;
+    if (typeof reason === "string" && /\bmissing (?:[\w-]+ )?api (?:key|token)\b/i.test(reason)) {
+      throw new ProbeError("auth_required", { auth: "api-key" });
+    }
+    throw new ProbeError("rpc_error", { versionRejected: /unsupported protocol version/i.test(reason) });
+  }
   return message.result;
 }
 
@@ -285,16 +292,17 @@ async function postRpc(target, context, message, sessionId, protocolVersion, leg
   try {
     checkStatus(response);
     if (message.id === undefined) return {};
-    const reply = await readPostReply(response, message.id, legacyEvents);
+    const limit = message.method === "tools/list" ? MAX_TOOLS_BODY : MAX_BODY;
+    const reply = await readPostReply(response, message.id, legacyEvents, limit);
     return { result: rpcResult(reply), sessionId: response.headers["mcp-session-id"] };
   } finally {
     response.destroy();
   }
 }
 
-async function readPostReply(response, id, legacyEvents) {
+async function readPostReply(response, id, legacyEvents, limit) {
   if (isSse(response)) {
-    const events = sseEvents(response);
+    const events = sseEvents(response, limit);
     try {
       return await readSseRpc(events, id);
     } finally {
@@ -305,7 +313,7 @@ async function readPostReply(response, id, legacyEvents) {
   const isLegacyAcknowledgment = legacyEvents && response.statusCode === 202
     && !response.headers["content-type"]?.toLowerCase().includes("application/json");
   if (!isLegacyAcknowledgment) {
-    const reply = matchingRpc(await readJson(response), id);
+    const reply = matchingRpc(await readJson(response, limit), id);
     if (reply || !legacyEvents) return reply;
   }
   response.destroy();
@@ -342,15 +350,20 @@ function isRecord(value) {
 }
 
 async function handshake(target, context, legacyEvents) {
-  const { result, sessionId } = await postRpc(target, context, {
+  const initialize = (version) => postRpc(target, context, {
     method: "initialize",
     id: 1,
     params: {
-      protocolVersion: PROTOCOL_VERSION,
+      protocolVersion: version,
       capabilities: {},
       clientInfo: { name: "tensorblock-mcp-verifier", version: "1.0.0" },
     },
-  }, null, PROTOCOL_VERSION, legacyEvents);
+  }, null, version, legacyEvents);
+  // Some HTTP servers reject older initialize requests instead of negotiating a version.
+  const { result, sessionId } = await initialize(PROTOCOL_VERSION).catch(error => {
+    if (legacyEvents || (error.status !== 400 && !error.versionRejected)) throw error;
+    return initialize("2025-11-25");
+  });
   const protocolVersion = result?.protocolVersion;
   const serverInfo = {
     name: cleanText(result?.serverInfo?.name, 120),

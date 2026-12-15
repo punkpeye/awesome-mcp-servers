@@ -284,6 +284,16 @@ describe("buildCatalogFromMarkdown", () => {
     });
   });
 
+  it("does not probe a declared documentation page unless it is explicitly an endpoint", () => {
+    const docs = "https://service.test/docs/mcp";
+    const url = "https://github.com/owner/service";
+    const build = (endpoint?: string) => buildCatalogFromMarkdown(
+      `## Experimental\n- [Service](${url}): Streamable HTTP. Docs: ${docs}`,
+      new Map(), new Map([[slugFromUrl(url), { links: { docs, endpoint } }]])).entries[0];
+    expect(build().links.endpoint).toBeNull();
+    expect(build(docs).links.endpoint).toBe(docs);
+  });
+
   it("does not fall back to a Glama listing for an incomplete docker command", () => {
     const result = buildCatalogFromMarkdown([
       "## Experimental",
@@ -480,6 +490,11 @@ describe("remote probe catalog integration", () => {
     expect(notes({ ...current, status: "auth_required" })).toContain("not verified");
     const failed = { ...current, status: "unreachable" as const, previouslyVerified: true, consecutiveFailures: 1 };
     expect(notes(failed)).toContain("handshake failed");
+    expect(notes({ ...failed, httpStatus: 402 })).toContain("requested payment");
+    expect(notes({ ...failed, httpStatus: 429 })).toContain("rate-limited");
+    expect(notes({ ...failed, httpStatus: 503 })).toContain("temporary");
+    expect(notes({ ...failed, httpStatus: 404 })).toContain("404");
+    expect(notes({ ...failed, httpStatus: 308 })).toContain("redirected");
     expect(build(failed, remote).installReady).toBe(false);
     expect(build(failed).installReady).toBe(true);
   });

@@ -237,6 +237,10 @@ function toCatalogEntry(
   };
 
   const merged = applyMetadataOverride(catalogEntry, metadata);
+  if (!metadata?.links?.endpoint && merged.links.endpoint &&
+      (merged.links.endpoint === metadata?.links?.docs || merged.links.endpoint === metadata?.links?.homepage)) {
+    merged.links.endpoint = null;
+  }
   // A stdio project's documentation often ends in /mcp too. Respect explicit sidecar endpoints.
   const endpoint = merged.links.endpoint;
   if (endpoint && !metadata?.links?.endpoint && merged.transport.join() === "stdio") {

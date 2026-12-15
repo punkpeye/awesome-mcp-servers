@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "can-zeeland-studio-mcp-109c6c36",
+  "source": {
+    "projectUrl": "https://can.zeeland.studio/mcp"
+  },
+  "links": {
+    "docs": "https://can.zeeland.studio/mcp"
+  }
+}

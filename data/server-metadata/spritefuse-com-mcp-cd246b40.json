@@ -5,9 +5,6 @@
     "issue": 3804,
     "projectUrl": "https://spritefuse.com/mcp"
   },
-  "links": {
-    "endpoint": "https://spritefuse.com/api/mcp"
-  },
   "transport": [
     "streamable-http"
   ],
@@ -17,5 +14,11 @@
       "oauth"
     ]
   },
-  "license": "Proprietary hosted service; public documentation and MCP endpoint."
+  "license": "Proprietary hosted service; public documentation and MCP endpoint.",
+  "verification": {
+    "status": "failing",
+    "notes": [
+      "The provider removed the MCP page (410) and the endpoint returns 404."
+    ]
+  }
 }

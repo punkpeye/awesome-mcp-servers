@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-linkcraftstudio-feedlog-aeab6c42",
+  "source": {
+    "projectUrl": "https://github.com/linkcraftstudio/feedlog"
+  },
+  "links": {
+    "docs": "https://help.feedlog.ai/mcp"
+  }
+}
