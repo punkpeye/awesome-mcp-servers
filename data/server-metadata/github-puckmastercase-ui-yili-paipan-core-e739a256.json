@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-puckmastercase-ui-yili-paipan-core-e739a256",
+  "source": {
+    "issue": 9941,
+    "projectUrl": "https://github.com/puckmastercase-ui/yili-paipan-core"
+  },
+  "install": {
+    "commands": [
+      "npx -y yilibazi-core-mcp (npm: yilibazi-core@0.2.1, MIT, zero API keys or env vars required)"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
