@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yonilev2003-locusfiles-2b0812e1",
+  "source": {
+    "issue": 9674,
+    "projectUrl": "https://github.com/yonilev2003/locusfiles"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code (tested on one Mac",
+    "one Windows 11 machine and Linux)"
+  ],
+  "license": "Apache-2.0"
+}
