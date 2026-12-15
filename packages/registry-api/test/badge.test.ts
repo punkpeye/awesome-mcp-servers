@@ -1,3 +1,4 @@
+import { VERIFIED_NOTE } from "../../catalog-builder/src/remoteProbe.js";
 import { describe, expect, it } from "vitest";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { badgeImageUrl, badgeMarkdown, renderBadgeSvg, renderMissingServerBadgeSvg } from "../src/badge.js";
@@ -91,6 +92,25 @@ describe("badge helpers", () => {
     expect(badgeImageUrl(entry.id)).toBe("https://mcp-index.tensorblock.co/v1/servers/unsafe-demo/badge.svg");
     expect(badgeMarkdown(entry, "https://example.com/profile")).toBe(
       "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/unsafe-demo/badge.svg)](https://example.com/profile)"
+    );
+  });
+
+  it("renders a green verified badge with matching accessible text and markdown", () => {
+    const manual: CatalogEntry = { ...entry, verifiedAt: new Date().toISOString(), verification: { status: "verified", notes: [] } };
+    expect(renderBadgeSvg(manual)).toContain("MCP Indexed");
+    const verified: CatalogEntry = { ...manual, verification: { status: "verified", notes: [VERIFIED_NOTE] } };
+    expect(renderBadgeSvg({ ...verified, verifiedAt: new Date(0).toISOString() })).toContain("MCP Indexed");
+    const svg = renderBadgeSvg(verified);
+
+    expect(svg).toContain('<title>Unsafe &lt;Demo&gt; is verified on TensorBlock MCP Index</title>');
+    expect(svg).toContain('aria-label="Unsafe &lt;Demo&gt; is verified on TensorBlock MCP Index"');
+    expect(svg).toContain('viewBox="0 0 184 20"');
+    expect(svg).toContain('height="20" rx="3"');
+    expect(svg).toContain('width="98" height="20" fill="#0c0a09"');
+    expect(svg).toContain('width="86" height="20" fill="#15803d"');
+    expect(svg).toMatch(/<text[^>]+fill="#f8f7f3"[^>]+textLength="66"[^>]+>MCP Verified<\/text>/);
+    expect(badgeMarkdown(verified, "https://example.com/profile")).toBe(
+      "[![Verified on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/unsafe-demo/badge.svg)](https://example.com/profile)",
     );
   });
 

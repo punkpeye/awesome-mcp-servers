@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getpathprobe-com-lossight-for-agents-91f236c2",
+  "source": {
+    "issue": 9666,
+    "projectUrl": "https://getpathprobe.com/lossight/for-agents/"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
