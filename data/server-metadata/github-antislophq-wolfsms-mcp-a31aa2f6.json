@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-antislophq-wolfsms-mcp-a31aa2f6",
+  "source": {
+    "issue": 9839,
+    "projectUrl": "https://github.com/antislophq/wolfsms-mcp"
+  },
+  "links": {
+    "endpoint": "https://usewolfsms.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary hosted service (setup repo is MIT)"
+}
