@@ -35746,5 +35746,22 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "DARWIN Income",
+    "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
+    "description": "Remote x402 pay-per-call MCP: 17 tools gated by HTTP 402, USDC micropayments on Base per call, no API keys. Risk digests, drainer signatures, scope tables, asset packs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Darwin",
+    "tags": [
+      "x402",
+      "usdc",
+      "payments",
+      "mcp",
+      "remote",
+      "intel"
+    ],
+    "official": false
   }
 ]
