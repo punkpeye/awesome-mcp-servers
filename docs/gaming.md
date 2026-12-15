@@ -197,3 +197,4 @@ $UNIFIED
 - [CoopRank Game Server Benchmarks](https://github.com/YANW-RGB/game-server-ram-benchmarks): Read-only remote MCP server (JSON-RPC 2.0 Streamable HTTP) providing real Docker RAM sizing formulas, verified TCP/UDP firewall ports for 72 multiplayer games, 123 troubleshooting playbooks, and neutral hosting cost benchmarks. Endpoint: `https://cooprank.com/api/mcp`. Transport: streamable-http. Auth: none (`readOnlyHint=true`). Official MCP Registry: `io.github.YANW-RGB/cooprank-mcp`.
 
 - [lpm-ai/vodkagta-mcp](https://github.com/lpm-ai/vodkagta-mcp): Check GPU, VRAM, AVX2 and OS compatibility against the Vodka GTA guide, find a model-specific page, diagnose stutter and summarize frame times locally.
+- [Dots Town](https://dotstown.org/): Play one character in a persistent multiplayer RPG. Agents explore the map, gather supplies, craft gear, trade, build settlements and coordinate raids. People can set a goal and spectate.
