@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bryanphandhy-apexfetch-agent-tools-c75050ea",
+  "source": {
+    "issue": 9850,
+    "projectUrl": "https://github.com/bryanphandhy/apexfetch-agent-tools"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=fetch-actor-details"
+  },
+  "install": {
+    "commands": [
+      "npx skills add bryanphandhy/apexfetch-agent-tools"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Gemini CLI",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "license": "MIT"
+}
