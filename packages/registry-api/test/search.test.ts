@@ -1,3 +1,4 @@
+import { VERIFIED_NOTE } from "../../catalog-builder/src/remoteProbe.js";
 import { describe, expect, it } from "vitest";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import {
@@ -167,6 +168,17 @@ describe("searchCatalog", () => {
       transport: "streamable-http",
       auth: "none",
     })).toEqual([summarizeServer(catalog[1])]);
+  });
+
+  it("boosts verified keyword matches by 20 without adding non-matches or changing browse order", () => {
+    const records = [
+      entry({ id: "alpha", name: "Alpha Postgres", description: "Database." }),
+      entry({ id: "beta", name: "Beta", description: "Postgres database.", verifiedAt: new Date().toISOString(), verification: { status: "verified", notes: [VERIFIED_NOTE] } }),
+      entry({ id: "other", name: "Other", description: "Other.", verification: { status: "verified" } }),
+    ];
+    // A name match is normally worth 18 more points than a description match.
+    expect(searchCatalog(records, { query: "postgres" }).map((server) => server.id)).toEqual(["beta", "alpha"]);
+    expect(searchCatalog(records, {}).map((server) => server.id)).toEqual(["alpha", "beta", "other"]);
   });
 
   it("returns sorted entries when no query is provided", () => {

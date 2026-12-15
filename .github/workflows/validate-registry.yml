@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - ".github/workflows/validate-registry.yml"
+      - ".github/scripts/probe-*.mjs"
+      - ".github/workflows/remote-mcp-probe.yml"
+      - ".github/workflows/deploy-registry-api.yml"
+      - "data/*probe*.json"
       - "packages/**"
       - "schemas/**"
       - "package.json"
@@ -21,12 +25,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Reject tracked plaintext probe data
+        run: test -z "$(git ls-files -- ':(glob)data/*probe*.json')"
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: npm
       - run: npm ci
       - run: npm run catalog:build
+      - run: node --test .github/scripts/probe-remote-mcp.test.mjs
       - run: npm test
       - run: npm run typecheck
       - run: npm run build

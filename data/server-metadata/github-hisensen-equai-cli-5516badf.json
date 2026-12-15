@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hisensen-equai-cli-5516badf",
+  "source": {
+    "projectUrl": "https://github.com/Hisensen/equai-cli"
+  },
+  "install": {
+    "commands": [
+      "npx -y equai-cli@latest mcp"
+    ],
+    "env": [
+      "EQUAI_API_KEY"
+    ],
+    "confidence": "medium"
+  }
+}
