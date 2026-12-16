@@ -1,0 +1,27 @@
+{
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "OpenClaw",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "id": "github-nsangwan-clearsheet-mcp-5e681c48",
+  "license": "unknown",
+  "transport": [
+    "streamable-http"
+  ],
+  "links": {
+    "endpoint": "https://clearsheet.pistacks.com/mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "source": {
+    "issue": 10033,
+    "projectUrl": "https://github.com/nsangwan/clearsheet-mcp"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
