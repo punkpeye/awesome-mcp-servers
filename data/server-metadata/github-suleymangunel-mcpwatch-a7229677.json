@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-suleymangunel-mcpwatch-a7229677",
+  "source": {
+    "issue": 10056,
+    "projectUrl": "https://github.com/suleymangunel/MCPWatch"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex"
+  ],
+  "license": "MIT"
+}
