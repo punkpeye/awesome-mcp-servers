@@ -5,7 +5,7 @@
     "issue": 9657,
     "projectUrl": "https://github.com/alkeke45-cpu/lens-extract-x402"
   },
-  "description": "Remote Streamable-HTTP MCP server aggregating 60 pay-per-call data tools (crypto prices/OHLC, DeFi yields/TVL, Morpho vault audit, token/wallet checks, gas and BTC fees, plus web extraction, weather, geo, FX, stocks and utilities) at $0.001-$0.10 in USDC on Base via x402. No signup or API keys; tools/list is free and unpaid calls return the exact price challenge. Connect: https://lens-extract-x402.alkeke45.workers.dev/mcp",
+  "description": "Remote Streamable-HTTP MCP server aggregating 66 pay-per-call data tools (crypto prices/OHLC, DeFi yields/TVL, Morpho vault audit, token/wallet checks, gas and BTC fees, plus web extraction, weather, geo, FX, stocks, utilities, text translation, image OCR, audio transcription, text-to-speech, embeddings and document-to-markdown) at $0.001-$0.10 in USDC on Base via x402. No signup or API keys; tools/list is free and unpaid calls return the exact price challenge. Connect: https://lens-extract-x402.alkeke45.workers.dev/mcp",
   "links": {
     "docs": "https://lens-extract-x402.alkeke45.workers.dev/openapi.json"
   },
@@ -17,7 +17,7 @@
     "notes": []
   },
   "tools": {
-    "count": 60,
+    "count": 66,
     "names": [],
     "source": "self_reported"
   },
