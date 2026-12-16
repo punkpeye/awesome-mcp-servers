@@ -5,7 +5,7 @@
     "issue": 7237,
     "projectUrl": "https://github.com/madebyzan/knovum"
   },
-  "description": "Local-first desktop knowledge workspace for macOS and Windows. The MCP server runs inside the app on loopback, so a paired agent can search a user's own notes, documents and recordings with no API key.",
+  "description": "Local-first desktop knowledge workspace for macOS and Windows. The MCP server runs inside the app on loopback, so an approved agent can search a user's own notes, documents and recordings with no API key. Shipped in v0.6.0 on 11 December 2026 and current in v0.6.1.",
   "category": "Knowledge Management & Memory",
   "links": {
     "repo": "https://github.com/madebyzan/knovum",
@@ -15,7 +15,7 @@
   "install": {
     "commands": [
       "brew tap madebyzan/knovum && brew install --cask knovum",
-      "https://github.com/madebyzan/knovum/releases/download/v0.5.0/Knovum_0.5.0_x64-setup.exe"
+      "https://github.com/madebyzan/knovum/releases/download/v0.6.1/Knovum_0.6.1_x64-setup.exe"
     ],
     "confidence": "high"
   },
@@ -23,30 +23,32 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "bearer",
+    "type": "oauth",
     "notes": [
-      "Tokens are minted in Settings under Local gateway, prefixed knv_gw_, shown once and stored only as a SHA-256 digest.",
-      "Client pairing uses an eight-character code that expires in 180 seconds and locks after five failed attempts.",
+      "A client that supports MCP OAuth only needs the endpoint. Discovery, dynamic client registration and PKCE S256 run against the loopback listener, and Knovum raises a native approval dialog where the user names the client, picks an access level and chooses which Spaces it may reach.",
+      "Clients that only accept a static header use a per-client bearer token created in Settings under Local Access, prefixed knv_gw_, shown once and stored only as a SHA-256 digest. Tokens can be rotated.",
       "The listener binds 127.0.0.1, rejects foreign Origin and Host headers, rate limits per client and keeps a rolling audit log of the last 500 operations.",
-      "Access level decides the tool surface: 8 tools at read-only, capture_content from Capture, invoke_space_action at read-write."
+      "Access level decides the tool surface. Read-only is the default, Capture may add content, Read & write may run mutating actions, and deletes stay behind a separate explicit opt-in. Disabling a client also revokes its OAuth token family.",
+      "Release builds send one anonymous app-start event per installation per UTC day by default, switchable in Settings under About. It carries a random installation ID, app version, platform and event name, never library content."
     ]
   },
   "clients": [
-    "Any MCP client that speaks Streamable HTTP and can send an Authorization header"
+    "Any MCP client that speaks Streamable HTTP, using MCP OAuth or a static Authorization header"
   ],
   "tools": {
-    "count": 10,
+    "count": 11,
     "names": [
       "list_spaces",
-      "list_space_resources",
-      "search_knowledge",
+      "list_nodes",
+      "search_nodes",
       "read_node",
       "read_node_chunks",
-      "match_knowledge",
-      "list_space_actions",
-      "query_space_action",
-      "capture_content",
-      "invoke_space_action"
+      "get_structure",
+      "get_node_asset",
+      "list_actions",
+      "query_action",
+      "run_action",
+      "get_run"
     ],
     "source": "self_reported"
   },
