@@ -1,0 +1,21 @@
+{
+  "clients": [
+    "Claude Code and clients that support local MCP over stdio."
+  ],
+  "id": "github-flaviomartil-duetforge-6ee2ee70",
+  "license": "MIT",
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "unknown The default provider uses an authenticated browser session. Local HTTP operations use a separate owner bearer token."
+    ]
+  },
+  "source": {
+    "issue": 10002,
+    "projectUrl": "https://github.com/flaviomartil/duetforge"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
