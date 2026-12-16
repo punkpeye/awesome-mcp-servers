@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "postcapy-com-docs-mcp-0252f4d6",
+  "source": {
+    "issue": 10226,
+    "projectUrl": "https://postcapy.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://postcapy.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "unknown"
+}
