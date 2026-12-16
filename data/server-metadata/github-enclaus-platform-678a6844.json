@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-enclaus-platform-678a6844",
+  "source": {
+    "issue": 10064,
+    "projectUrl": "https://github.com/enclaus/platform"
+  },
+  "links": {
+    "endpoint": "https://enclaus.dev/docs/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx"
+    ],
+    "env": [
+      "ENCLAUS_PRIVATE_KEY",
+      "ENCLAUS_RPC_URL",
+      "ENCLAUS_PARTNER_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
