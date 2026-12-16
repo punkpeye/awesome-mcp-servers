@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-company-identity-resolver-4ba86fbf",
+  "source": {
+    "issue": 10147,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-company-identity-resolver"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-company-identity-resolver"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
