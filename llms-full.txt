@@ -11517,6 +11517,21 @@ Today avalanche danger ratings by zone and elevation, avalanche problems and bot
 - Auth: none
 - Streamable HTTP endpoint: https://avalanche-forecast-danger-rating-mcp.lipmichal.workers.dev/mcp
 
+### b2b-intel-mcp
+
+Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.
+
+- URL: https://github.com/tuonili/b2b-intel
+- Language: Python
+- Provider: tuonili
+- Official: yes
+- Tags: b2b-intel, sec-edgar, gov-tenders, market-intelligence, stdio
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+
 ### Bank of America Jobs API
 
 Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.

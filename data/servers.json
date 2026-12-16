@@ -16620,6 +16620,31 @@
     "repository": "https://github.com/faahim/postbag"
   },
   {
+    "name": "b2b-intel-mcp",
+    "url": "https://github.com/tuonili/b2b-intel",
+    "description": "Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "tuonili",
+    "tags": [
+      "b2b-intel",
+      "sec-edgar",
+      "gov-tenders",
+      "market-intelligence",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/tuonili/b2b-intel",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Zambo",
     "url": "https://zambo.dev",
     "description": "The verifiable work layer for AI: 153 tools behind one remote MCP endpoint, continuity across AIs, and a verifiable AER-1 receipt for every job.",
