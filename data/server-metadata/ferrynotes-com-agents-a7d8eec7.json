@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ferrynotes-com-agents-a7d8eec7",
+  "source": {
+    "issue": 10054,
+    "projectUrl": "https://ferrynotes.com/agents"
+  },
+  "links": {
+    "endpoint": "https://ferrynotes.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Claude Desktop"
+  ],
+  "license": "Proprietary"
+}
