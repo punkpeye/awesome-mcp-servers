@@ -160,7 +160,6 @@ Servers connecting to data warehouses, data query engines, analytics platforms, 
 - [SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp): Enhance your regression analysis in Stata with LLM integration for macOS, soon expanding to Windows.
 - [andriichumak/gooddata-mcp](https://github.com/andriichumak/gooddata-mcp): Facilitates semantic search, visualization generation, and email report scheduling for GoodData using MCP.
 - [Eliovp-BV/mcp-vllm-benchmark](https://github.com/Eliovp-BV/mcp-vllm-benchmark): A proof-of-concept MCP server for interactively benchmarking vLLM models.
-- [kbsooo/jupythunder](https://github.com/kbsooo/jupythunder): Middleware facilitating natural language interactions between Claude LLM and Jupyter Notebook for seamless data analysis workflows.
 - [mpizza/mcp_mlb_statsapi](https://github.com/mpizza/mcp_mlb_statsapi): Efficiently access and process MLB data using a Multi-Channel Pipeline server integrated with the MLB Stats API.
 - [automators-com/datamaker-mcp](https://github.com/automators-com/datamaker-mcp): Facilitates seamless integration between DataMaker and MCP for synthetic data generation and management.
 - [damonxue/mcp-ossinsight](https://github.com/damonxue/mcp-ossinsight): Provides comprehensive data analysis and insights into GitHub repositories, developers, and organizations using OSSInsight.io.
@@ -218,7 +217,6 @@ Servers connecting to data warehouses, data query engines, analytics platforms, 
 - [Trending Now Region Review | HTF Agentic](https://apify.com/apifmcpfactory/trending-now-region-review): Review current Google Trends topics by country and compare matching titles across regions. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/trending-now-region-review.html). Actor execution may be charged.
 - [mackenly/mcp-fathom-analytics](https://github.com/mackenly/mcp-fathom-analytics): Access Fathom Analytics data through an AI assistant using an unofficial MCP server implementation.
 - [nermalcat69/zerops-mcp](https://github.com/nermalcat69/zerops-mcp): Facilitates seamless GitHub repository management and file operations through an MCP server interface.
-- [explorium-ai/mcp-explorium](https://github.com/explorium-ai/mcp-explorium): Facilitates interaction with the Explorium API through an MCP server setup.
 - [quintonwall/mcp-airbyte-list-sources](https://github.com/quintonwall/mcp-airbyte-list-sources): Facilitates monitoring of Airbyte connections through an MCP server integrated with Claude Desktop.
 - [ranveer0323/stock-analysis-mcp](https://github.com/ranveer0323/stock-analysis-mcp): Provides real-time and historical stock market data from Alpha Vantage API for MCP clients.
 - [imlewc/metabase-server](https://github.com/imlewc/metabase-server): Facilitates AI-driven interaction with Metabase by providing a TypeScript-based MCP server for querying and managing dashboards, questions, and databases.
