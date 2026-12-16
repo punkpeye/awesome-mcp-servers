@@ -1,0 +1,24 @@
+{
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "n8n"
+  ],
+  "id": "github-f117s117-browserless-web-intel-mcp-b1e700e5",
+  "license": "MIT",
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "source": {
+    "issue": 10013,
+    "projectUrl": "https://github.com/F117S117/browserless-web-intel-mcp"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
