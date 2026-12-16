@@ -1,0 +1,51 @@
+{
+  "id": "github-flux-systems-dev-flux-45ab1019",
+  "links": {
+    "repo": "https://github.com/flux-systems-dev/flux/tree/main/sdk/mcp",
+    "docs": "https://github.com/flux-systems-dev/flux/blob/main/sdk/mcp/README.md",
+    "homepage": "https://tryflux.dev"
+  },
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No auth required for offline Temporal history JSON analysis or local fluxd; optional FLUX_API_KEY Bearer token for authenticated fluxd or Flux Cloud."
+    ]
+  },
+  "source": {
+    "projectUrl": "https://github.com/flux-systems-dev/flux/tree/main/sdk/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y flux-mcp"
+    ],
+    "env": [
+      "FLUX_HTTP_URL",
+      "FLUX_NAMESPACE",
+      "FLUX_API_KEY"
+    ],
+    "confidence": "high"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "transport": [
+    "stdio"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "flux_status",
+      "flux_list_workflows",
+      "flux_inspect_workflow",
+      "flux_start_workflow",
+      "flux_control_workflow",
+      "flux_analyze_temporal_history"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT OR Apache-2.0",
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Zed"
+  ]
+}
