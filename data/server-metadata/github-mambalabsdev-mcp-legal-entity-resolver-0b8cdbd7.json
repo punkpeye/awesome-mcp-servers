@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-legal-entity-resolver-0b8cdbd7",
+  "source": {
+    "issue": 10235,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-legal-entity-resolver"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-legal-entity-resolver"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
