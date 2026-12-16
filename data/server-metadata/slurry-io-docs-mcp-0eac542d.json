@@ -1,0 +1,27 @@
+{
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "Codex"
+  ],
+  "id": "slurry-io-docs-mcp-0eac542d",
+  "license": "Proprietary (hosted service)",
+  "transport": [
+    "streamable-http"
+  ],
+  "links": {
+    "endpoint": "https://api.slurry.io/mcp"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "source": {
+    "issue": 10007,
+    "projectUrl": "https://slurry.io/docs/mcp"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
