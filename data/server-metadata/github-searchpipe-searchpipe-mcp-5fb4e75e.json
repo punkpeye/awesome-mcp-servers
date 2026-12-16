@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-searchpipe-searchpipe-mcp-5fb4e75e",
+  "source": {
+    "issue": 10090,
+    "projectUrl": "https://github.com/SearchPipe/searchpipe-mcp"
+  },
+  "links": {
+    "endpoint": "https://searchpipe.tech/mcp/"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SEARCHPIPE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
