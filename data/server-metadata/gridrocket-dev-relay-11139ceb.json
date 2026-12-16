@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gridrocket-dev-relay-11139ceb",
+  "source": {
+    "projectUrl": "https://gridrocket.dev/relay"
+  },
+  "links": {
+    "docs": "https://gridrocket.dev/docs/relay-connector",
+    "homepage": "https://gridrocket.dev/relay",
+    "endpoint": "https://gridrocket.dev/mcp/relay"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http gridrocket-relay https://gridrocket.dev/mcp/relay"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Supports OAuth 2.1 (PKCE + Dynamic Client Registration) or a GridRocket Relay Bearer tool token (Authorization: Bearer <tool token>)."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "any Streamable HTTP MCP client"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "list_relays",
+      "compiler_info",
+      "create_upload",
+      "compile",
+      "get_job",
+      "cancel_job"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (hosted service)"
+}
