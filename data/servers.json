@@ -16911,6 +16911,34 @@
     "pricing": "paid"
   },
   {
+    "name": "mcp-guard",
+    "url": "https://github.com/aidless/mcp-guard",
+    "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "security",
+      "mcp",
+      "scanner",
+      "prompt-injection"
+    ],
+    "official": false,
+    "repository": "https://github.com/aidless/mcp-guard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "mcp-guard-scan"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",

@@ -2776,6 +2776,19 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Official: yes
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
+
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -2826,19 +2839,6 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
-
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Official: yes
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
@@ -15125,6 +15125,22 @@ Python library that adds permission tiers, fail-closed human approval gates and 
 - Official: no
 - Tags: security, audit-log, permissions, human-in-the-loop, python
 - Category: Security and Identity
+
+### mcp-guard
+
+Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.
+
+- URL: https://github.com/aidless/mcp-guard
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: security, mcp, scanner, prompt-injection
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip mcp-guard-scan
 
 ### mcp-slim
 
