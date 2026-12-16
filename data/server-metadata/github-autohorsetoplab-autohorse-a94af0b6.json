@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-autohorsetoplab-autohorse-a94af0b6",
+  "source": {
+    "issue": 10272,
+    "projectUrl": "https://github.com/autohorsetoplab/autohorse"
+  },
+  "links": {
+    "endpoint": "https://autohorse.top/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude.ai",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
