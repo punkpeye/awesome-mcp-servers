@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-femidaali537-afk-x402-earnings-api-5599d005",
+  "source": {
+    "issue": 10237,
+    "projectUrl": "https://github.com/femidaali537-afk/x402-earnings-api"
+  },
+  "links": {
+    "endpoint": "https://x402-earnings-api-cx2o.onrender.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
