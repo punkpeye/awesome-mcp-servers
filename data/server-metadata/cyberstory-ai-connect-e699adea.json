@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cyberstory-ai-connect-e699adea",
+  "source": {
+    "projectUrl": "https://cyberstory.ai/connect"
+  },
+  "links": {
+    "docs": "https://cyberstory.ai/connect",
+    "homepage": "https://cyberstory.ai",
+    "endpoint": "https://cyberstory.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --scope user --transport http cyberstory-ai https://cyberstory.ai/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with a CyberStory AI account."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
