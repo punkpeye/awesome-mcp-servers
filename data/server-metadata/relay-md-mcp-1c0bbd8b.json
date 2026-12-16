@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "relay-md-mcp-1c0bbd8b",
+  "source": {
+    "issue": 10023,
+    "projectUrl": "https://relay.md/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.relay.md/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "unknown"
+}
