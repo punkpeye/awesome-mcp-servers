@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "source": {
+    "issue": 10030,
+    "projectUrl": "https://github.com/233333hi/arb-radar-oss"
+  },
+  "id": "github-233333hi-arb-radar-oss-14777e39"
+}
