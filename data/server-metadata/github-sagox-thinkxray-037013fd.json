@@ -1,0 +1,12 @@
+{
+  "id": "github-sagox-thinkxray-037013fd",
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "source": {
+    "issue": 9988,
+    "projectUrl": "https://github.com/sagox/thinkxray"
+  }
+}
