@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "occavia-com-wedding-planner-claude-553be974",
+  "source": {
+    "issue": 10066,
+    "projectUrl": "https://www.occavia.com/wedding-planner/claude?utm_source=github-tensorblock&utm_medium=directory&utm_campaign=mcp"
+  },
+  "links": {
+    "endpoint": "https://www.occavia.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service (docs CC BY 4.0)"
+}
