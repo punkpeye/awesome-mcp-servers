@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oriancy-us-tax-2026-62fe152e",
+  "source": {
+    "issue": 10107,
+    "projectUrl": "https://github.com/oriancy/us-tax-2026"
+  },
+  "install": {
+    "commands": [
+      "npx -y @oriancy/us-tax-2026@1.0.3 --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
