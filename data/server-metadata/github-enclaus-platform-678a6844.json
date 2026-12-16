@@ -1,0 +1,25 @@
+{
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "id": "github-enclaus-platform-678a6844",
+  "license": "MIT",
+  "links": {},
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "source": {
+    "issue": 10064,
+    "projectUrl": "https://github.com/enclaus/platform"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
