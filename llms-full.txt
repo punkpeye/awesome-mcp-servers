@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15573,6 +15573,21 @@ MCP server that checks an agent action and returns ALLOW, REVIEW or BLOCK before
 - Auth: oauth, api-key
 - Install: npx @vulnify/mcp
 - Streamable HTTP endpoint: https://mcp.vulnify.io/mcp
+
+### web-intel-cli
+
+Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits.
+
+- URL: https://github.com/tuonili/web-intel-cli
+- Language: Python
+- Provider: tuonili
+- Official: yes
+- Tags: web-intel, security-headers, dns, rdap, llms-txt
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Wiz MCP Server
 

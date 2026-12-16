@@ -19486,6 +19486,31 @@
     ]
   },
   {
+    "name": "web-intel-cli",
+    "url": "https://github.com/tuonili/web-intel-cli",
+    "description": "Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "tuonili",
+    "tags": [
+      "web-intel",
+      "security-headers",
+      "dns",
+      "rdap",
+      "llms-txt"
+    ],
+    "official": true,
+    "repository": "https://github.com/tuonili/web-intel-cli",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tavily MCP Server",
     "url": "https://github.com/tavily-ai/tavily-mcp",
     "description": "AI-native search and content extraction for research agents.",
