@@ -1,0 +1,27 @@
+{
+  "id": "github-deviationlab-deviantly-mcp-febb0936",
+  "links": {
+    "endpoint": "https://mcp.deviantly.ai/connect"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "transport": [
+    "streamable-http"
+  ],
+  "source": {
+    "issue": 10083,
+    "projectUrl": "https://github.com/deviationlab/deviantly-mcp"
+  },
+  "license": "MIT (setup guides and skills repo; the hosted service is proprietary)",
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ]
+}
