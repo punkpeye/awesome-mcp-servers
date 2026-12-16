@@ -1,0 +1,44 @@
+{
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Antigravity"
+  ],
+  "id": "github-deeflect-memka-c1465f6d",
+  "tools": {
+    "count": 5,
+    "names": [
+      "mem_search",
+      "mem_read",
+      "mem_write",
+      "mem_edit",
+      "mem_context"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "install": {
+    "commands": [
+      "cargo install memka"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "links": {
+    "homepage": "https://memka.dev",
+    "docs": "https://memka.dev/docs/"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "source": {
+    "projectUrl": "https://github.com/deeflect/memka"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
