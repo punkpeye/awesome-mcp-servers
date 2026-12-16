@@ -1,0 +1,25 @@
+{
+  "id": "trading-ai-t7k1-onrender-com-services-1c6f5de2",
+  "links": {
+    "endpoint": "https://trading-ai-t7k1.onrender.com/mcp"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "transport": [
+    "streamable-http"
+  ],
+  "source": {
+    "issue": 9966,
+    "projectUrl": "https://trading-ai-t7k1.onrender.com/services"
+  },
+  "license": "Hosted commercial service, private source",
+  "clients": [
+    "MCP clients for public discovery",
+    "x402 MCP clients for paid calls"
+  ]
+}
