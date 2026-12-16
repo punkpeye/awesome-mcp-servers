@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-emirhannavdar-agentmemory-79e0f3b4",
+  "source": {
+    "issue": 10132,
+    "projectUrl": "https://github.com/emirhannavdar/AgentMemory"
+  },
+  "install": {
+    "commands": [
+      "agentmemory-mcp --worktree /path/to/git/worktree"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
