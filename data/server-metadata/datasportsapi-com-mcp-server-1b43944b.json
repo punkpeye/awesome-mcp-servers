@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "datasportsapi-com-mcp-server-1b43944b",
+  "source": {
+    "issue": 10267,
+    "projectUrl": "https://datasportsapi.com/mcp-server/"
+  },
+  "links": {
+    "endpoint": "https://datasportsapi.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "Claude Code)",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service (Official MCP Registry: com.datasportsapi/sports-data)"
+}
