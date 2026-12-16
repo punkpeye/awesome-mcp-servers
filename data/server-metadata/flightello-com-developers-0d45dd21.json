@@ -1,0 +1,26 @@
+{
+  "id": "flightello-com-developers-0d45dd21",
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "license": "Hosted service (source not public)",
+  "links": {
+    "endpoint": "https://flightello.com/mcp"
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "source": {
+    "issue": 9982,
+    "projectUrl": "https://flightello.com/developers"
+  }
+}
