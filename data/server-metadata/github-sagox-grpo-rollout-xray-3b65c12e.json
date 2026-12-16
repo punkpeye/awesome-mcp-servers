@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sagox-grpo-rollout-xray-3b65c12e",
+  "source": {
+    "issue": 10260,
+    "projectUrl": "https://github.com/sagox/grpo-rollout-xray"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "```json { \"mcpServers\": { \"grpo-rollout-xray\": { \"command\": \"grpo-rollout-xray\", \"args\": [\"mcp\"] } } } ```"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}
