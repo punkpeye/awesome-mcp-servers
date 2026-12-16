@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nsangwan-clearinvoice-eu-54225469",
+  "source": {
+    "issue": 10034,
+    "projectUrl": "https://github.com/nsangwan/clearinvoice-eu"
+  },
+  "links": {
+    "endpoint": "https://clearinvoice.pistacks.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "unknown"
+}
