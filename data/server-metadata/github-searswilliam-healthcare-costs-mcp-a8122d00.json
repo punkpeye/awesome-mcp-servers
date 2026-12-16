@@ -1,0 +1,26 @@
+{
+  "id": "github-searswilliam-healthcare-costs-mcp-a8122d00",
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://searswilliam.com/mcp"
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "source": {
+    "issue": 9958,
+    "projectUrl": "https://github.com/searswilliam/healthcare-costs-mcp"
+  }
+}
