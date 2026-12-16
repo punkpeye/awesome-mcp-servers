@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "joineryui-com-docs-6eb502ea",
+  "source": {
+    "issue": 10191,
+    "projectUrl": "https://joineryui.com/docs"
+  },
+  "links": {
+    "endpoint": "https://joineryui.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "Hosted service; the free registry items it documents are MIT (https://github.com/elias-bidouille/joinery-ui-free)"
+}
