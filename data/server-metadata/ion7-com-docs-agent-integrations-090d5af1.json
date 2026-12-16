@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ion7-com-docs-agent-integrations-090d5af1",
+  "source": {
+    "projectUrl": "https://ion7.com/docs/agent-integrations"
+  },
+  "links": {
+    "docs": "https://ion7.com/docs/agent-integrations",
+    "homepage": "https://ion7.com",
+    "endpoint": "https://ion7.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with an ion7 account."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
