@@ -1,0 +1,32 @@
+{
+  "clients": [
+    "Tested with the MCP JavaScript SDK client over stdio."
+  ],
+  "id": "github-stax-app-stax-skill-427220b4",
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "npm ci --ignore-scripts",
+      "node server.js"
+    ],
+    "env": [
+      "STAX_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "source": {
+    "issue": 10052,
+    "projectUrl": "https://github.com/Stax-app/stax-skill"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
