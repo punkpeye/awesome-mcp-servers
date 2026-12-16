@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-beatapi-claude-opus-5-6-mcp-c207de1a",
+  "source": {
+    "issue": 10103,
+    "projectUrl": "https://github.com/BeatAPI/claude-opus-5-6-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @beatapi/claude-opus-5-6-mcp",
+      "npm ci && npm run build"
+    ],
+    "env": [
+      "BEATAPI_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
