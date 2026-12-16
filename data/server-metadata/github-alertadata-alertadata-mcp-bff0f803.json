@@ -1,0 +1,24 @@
+{
+  "id": "github-alertadata-alertadata-mcp-bff0f803",
+  "links": {
+    "endpoint": "https://alertadata.com/mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "transport": [
+    "streamable-http"
+  ],
+  "source": {
+    "issue": 9995,
+    "projectUrl": "https://github.com/alertadata/alertadata-mcp"
+  },
+  "license": "MIT",
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ]
+}
