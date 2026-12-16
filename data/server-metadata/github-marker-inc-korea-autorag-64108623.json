@@ -1,0 +1,39 @@
+{
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "Cline",
+    "goose",
+    "Hermes",
+    "OpenCode",
+    "Pi"
+  ],
+  "id": "github-marker-inc-korea-autorag-64108623",
+  "license": "Apache-2.0",
+  "install": {
+    "commands": [
+      "npx -y @autorag/librarian",
+      "autorag-mcp --http"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "links": {
+    "endpoint": "https://relay.dazziapp.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "source": {
+    "issue": 10075,
+    "projectUrl": "https://github.com/Marker-Inc-Korea/AutoRAG"
+  },
+  "$schema": "../../schemas/server-metadata.schema.json"
+}
