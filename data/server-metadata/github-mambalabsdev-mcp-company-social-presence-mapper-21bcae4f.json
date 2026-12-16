@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-company-social-presence-mapper-21bcae4f",
+  "source": {
+    "issue": 10187,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-company-social-presence-mapper"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
