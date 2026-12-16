@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mangagen-io-mangagen-mcp-e07f5000",
+  "source": {
+    "issue": 10071,
+    "projectUrl": "https://github.com/mangagen-io/mangagen-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.mangagen.io/api/creator/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "unknown (hosted service)"
+}
