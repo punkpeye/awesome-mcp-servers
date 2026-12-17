@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "0x-cloud-db7c2fbb",
+  "source": {
+    "issue": 10153,
+    "projectUrl": "https://0x.cloud"
+  },
+  "links": {
+    "endpoint": "https://0x.cloud/v1/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "OX_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Gemini CLI",
+    "Codex",
+    "Cline"
+  ],
+  "license": "Proprietary (hosted service)"
+}
