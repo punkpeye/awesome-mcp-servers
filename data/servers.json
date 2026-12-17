@@ -7409,7 +7409,7 @@
   {
     "name": "while.sh",
     "url": "https://while.sh/en/docs/get-started/connect-your-agent/",
-    "description": "Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up.",
+    "description": "Your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules.",
     "category": "cloud-and-infrastructure",
     "language": "TypeScript",
     "provider": "Nextmap",

@@ -971,7 +971,7 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `vercel` `deploy` `frontend`
 - **[Webprompter.ai MCP](https://webprompter.ai)** `Official` `TypeScript` — Deploy static sites and connect custom domains from coding agents over hosted MCP.  
   `hosting` `static-sites` `deploy` `domains` `remote`
-- **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up. ([source](https://github.com/while-sh/while))  
+- **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — Your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. ([source](https://github.com/while-sh/while))  
   `paas` `deployment` `hosting` `postgres` `remote`
 - **[Zabbix MCP Server (initMAX)](https://github.com/initMAX/zabbix-mcp-server)** `Python` — Self-hosted server for the complete Zabbix API: hosts, triggers, problems, graphs, forecasts and PDF reports.  
   `monitoring` `zabbix` `observability` `self-hosted`
