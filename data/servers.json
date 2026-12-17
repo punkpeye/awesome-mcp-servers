@@ -36076,5 +36076,195 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "CyberStory AI",
+    "url": "https://cyberstory.ai/connect",
+    "description": "Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "storytelling",
+      "interactive-fiction",
+      "creative-writing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cyberstory.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "TuneSizzle",
+    "url": "https://tunesizzle.com/connect",
+    "description": "Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "music-generation",
+      "audio",
+      "music-video",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tunesizzle.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "RPG AI Selfie",
+    "url": "https://rpgaiselfie.com/connect",
+    "description": "Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "rpg",
+      "image-generation",
+      "avatars",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rpgaiselfie.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket",
+    "url": "https://gridrocket.dev/connect",
+    "description": "Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "cloud-hosting",
+      "ai-agents",
+      "provisioning",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket Relay",
+    "url": "https://gridrocket.dev/relay",
+    "description": "Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "delphi",
+      "pascal",
+      "compiler",
+      "remote",
+      "build-tools"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp/relay"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "ion7",
+    "url": "https://ion7.com/connect",
+    "description": "Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "app-builder",
+      "pascal",
+      "php",
+      "deployment",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ion7.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Pulado Arcade Studio",
+    "url": "https://www.pulado.com/connect",
+    "description": "Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "game-development",
+      "html5",
+      "arcade",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.pulado.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]

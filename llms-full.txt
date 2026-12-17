@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1501 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1508 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1299,6 +1299,22 @@ Local evidence and verification ledger for coding agents (Codex, Claude Code) wi
 - Auth: none
 - Install: npx github:grainulation/grainulator#v2.3.0
 
+### GridRocket Relay
+
+Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.
+
+- URL: https://gridrocket.dev/relay
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: delphi, pascal, compiler, remote, build-tools
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://gridrocket.dev/mcp/relay
+
 ### Hermes Labs Evidence Review
 
 Read a sample AI agent evaluation, check a failure brief for missing evidence, and scope the next review.
@@ -1349,6 +1365,22 @@ Manage translation keys, translate strings, and sync localization files with Int
 - Official: yes
 - Tags: localization, translation, i18n, developer-tools
 - Category: Developer Tools and Code Intelligence
+
+### ion7
+
+Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.
+
+- URL: https://ion7.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: app-builder, pascal, php, deployment, remote
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://ion7.com/mcp
 
 ### ipvolt Proxy Toolkit
 
@@ -1946,6 +1978,22 @@ Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsAp
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://mcp.proweblook.com/mcp
+
+### Pulado Arcade Studio
+
+Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.
+
+- URL: https://www.pulado.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: game-development, html5, arcade, remote, oauth
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://www.pulado.com/mcp
 
 ### REA
 
@@ -5741,6 +5789,22 @@ Find live cloud GPU offers, estimate model VRAM needs, and launch, stop, or dele
 - Category: Cloud and Infrastructure
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://gpu.nz/mcp
+
+### GridRocket
+
+Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.
+
+- URL: https://gridrocket.dev/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: cloud-hosting, ai-agents, provisioning, remote, oauth
+- Category: Cloud and Infrastructure
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://gridrocket.dev/mcp
 
 ### InfraRabbit
 
@@ -9630,6 +9694,22 @@ Kick off CrewAI crew deployments and check their status from MCP clients.
 - Tags: agents, multi-agent, orchestration
 - Category: AI, Agents, and Memory
 
+### CyberStory AI
+
+Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.
+
+- URL: https://cyberstory.ai/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: storytelling, interactive-fiction, creative-writing, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://cyberstory.ai/mcp
+
 ### Dagon Inference
 
 List abliterated open-weight LLMs and their prices, create an account key, check credits, buy credits with USDC on Solana, and run chat completions that return a signed receipt id.
@@ -10783,6 +10863,22 @@ Hosted MCP server for AI virtual staging, room restyling, decluttering, furnitur
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.roomlab.app/mcp
 
+### RPG AI Selfie
+
+Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.
+
+- URL: https://rpgaiselfie.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: rpg, image-generation, avatars, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://rpgaiselfie.com/mcp
+
 ### RunAPI MCP Server
 
 Discover model inputs and create AI image, video, music, speech, and other model API tasks.
@@ -11089,6 +11185,22 @@ Local-first archive with semantic and exact search over exported ChatGPT, Claude
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### TuneSizzle
+
+Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.
+
+- URL: https://tunesizzle.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: music-generation, audio, music-video, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://tunesizzle.com/mcp
 
 ### UberLLM
 
