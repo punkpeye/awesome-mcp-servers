@@ -25,5 +25,22 @@
     "Cursor",
     "VS Code (any MCP client that can launch a stdio server)"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "description": "Helps coding assistants pick the right PQBlocks package for post-quantum development, with its install line, import and a tested quickstart. Runs locally with no API key and no network calls.",
+  "links": {
+    "docs": "https://pqblocks.github.io/ai/mcp/"
+  },
+  "community": {
+    "maintainedBy": [
+      "@MrGovindDubey"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claimed by @MrGovindDubey in #9976; this claim is separate from independent TensorBlock verification."
+    ]
+  }
 }
