@@ -2,6 +2,7 @@
 
 Servers focused on generating or manipulating images, processing video, audio transcription, text-to-speech, or document conversion.
 
+- [AutoClip](https://github.com/zhouxiaoka/autoclip): Local-first open-source AI video clipping engine and MCP server that turns long videos, podcasts, and live stream replays into ready-to-post vertical shorts with speaker framing, captions, 36 templates, and AI Style Cloner. Install: `uvx autoclip-mcp`.
 - [ClipVault MCP Server](https://clipvaultsave.com/mcp): Resolve public video links from 31 platforms into direct media URLs via MCP. Free tier available.
 - [Mirli (io.github.HamSanders/mirli)](https://github.com/mirli-ai/soundbox): Local, open-source AI sound studio with 49 MCP tools. An agent can generate sound effects, music, songs, text-to-speech and cloned voices with open-weight models on the user's own machine, and gets back WAV file paths. stdio, no account or API key, MIT.
 - [gflow (gflow-cli) — Google Flow MCP Server (io.github.ffroliva/gflow-cli)](https://github.com/ffroliva/gflow-cli): Open-source CLI and MCP server for automating Google Flow (Veo 3.1 and Omni video, Nano Banana Pro / Nano Banana 2 and Imagen image generation, upscaling, characters, and multi-scene movies) using your own Google account. Transport: stdio (`gflow mcp run`) and Streamable HTTP (`gflow serve`). Install: `uv tool install gflow-cli`. License: MIT. Docs: https://ffroliva.github.io/gflow-cli/.
