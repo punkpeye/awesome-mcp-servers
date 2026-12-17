@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cherryblossomhq-skills-ac8c9887",
+  "source": {
+    "issue": 10338,
+    "projectUrl": "https://github.com/cherryblossomhq/skills"
+  },
+  "links": {
+    "endpoint": "https://www.trycherryblossom.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "any MCP client with remote servers"
+  ],
+  "license": "MIT for the plugin and its config; the server is hosted by Cherry Blossom"
+}
