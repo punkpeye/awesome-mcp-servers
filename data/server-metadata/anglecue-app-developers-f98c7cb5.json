@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "anglecue-app-developers-f98c7cb5",
+  "source": {
+    "issue": 10155,
+    "projectUrl": "https://anglecue.app/developers"
+  },
+  "links": {
+    "endpoint": "https://anglecue.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary (hosted remote MCP service; free web tools available without login at https://anglecue.app)"
+}
