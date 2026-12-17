@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-primesoul-web-blender-gemini-chat-mcp-abfcf8ef",
+  "source": {
+    "issue": 10058,
+    "projectUrl": "https://github.com/primesoul-web/blender-gemini-chat-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/primesoul-web/blender-gemini-chat-mcp#readme"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and pairing code for remote HTTPS connections; Local Only mode uses a Bearer token."
+    ]
+  },
+  "clients": [
+    "Gemini Web",
+    "Claude",
+    "ChatGPT",
+    "VS Code",
+    "Streamable HTTP MCP clients"
+  ],
+  "tools": {
+    "count": 114,
+    "names": [],
+    "source": "self_reported"
+  },
+  "license": "GPL-3.0",
+  "community": {
+    "maintainedBy": [
+      "@primesoul-web"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claimed by @primesoul-web in #10058; this claim is separate from independent TensorBlock verification."
+    ]
+  }
+}
