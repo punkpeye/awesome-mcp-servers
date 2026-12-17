@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-suzhe-ai-ai-pricing-mcp-7e69c2b0",
+  "source": {
+    "issue": 10429,
+    "projectUrl": "https://github.com/suzhe-ai/ai-pricing-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Antigravity",
+    "MCP Inspector"
+  ],
+  "license": "MIT"
+}
