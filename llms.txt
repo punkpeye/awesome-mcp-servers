@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1546 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1547 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1343,6 +1343,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Konverter Pro](https://konverter-pro.de/llms.txt): Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key. (Python, official)
 - [Kooperativa.io](https://github.com/kooperativa-team/kooperativa-mcp): People and company data from Kooperativa.io: enrich and search profiles, hiring signals, job changes, headcount by seniority and webhook monitors. (TypeScript, official)
 - [Kuotia](https://kuotia.com/servidor-mcp/): Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed. (Other, official)
+- [Kusi Travel — Peru Guides](https://kusi.travel/developers/): Read-only Peru travel guides (Machu Picchu tickets, circuits and rules, Inca Trail permits, itineraries, 37 places) with update dates and official sources; hosted Streamable HTTP, no key or sign-up. (Other, official)
 - [Landed MCP](https://github.com/landedjobs/landed-mcp): Search AI and tech jobs ranked against a role brief, read a job's application form fields, and fetch free interview prep through a hosted MCP endpoint. (TypeScript, official)
 - [Lasso](https://getlasso.co/mcp): Find unpaid Amazon links, dry-run higher-rate hops, and report clicks for one site. (Python, official)
 - [Latino Events (events.lat)](https://events.lat/llms.txt): Hosted MCP server that searches concerts, festivals and cultural events across Mexico, Brazil, Argentina, Colombia, Chile and Peru, returning venue, dates and the official ticket link, and saves events for signed-in users. (TypeScript, official)

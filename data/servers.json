@@ -37319,5 +37319,31 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Kusi Travel — Peru Guides",
+    "url": "https://kusi.travel/developers/",
+    "description": "Read-only Peru travel guides (Machu Picchu tickets, circuits and rules, Inca Trail permits, itineraries, 37 places) with update dates and official sources; hosted Streamable HTTP, no key or sign-up.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Kusi",
+    "tags": [
+      "travel",
+      "peru",
+      "machu-picchu",
+      "guides",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://kusi.travel/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1546 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1547 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18715,6 +18715,21 @@ Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and ye
 - Transport: streamable-http
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://kuotia.com/mcp
+
+### Kusi Travel — Peru Guides
+
+Read-only Peru travel guides (Machu Picchu tickets, circuits and rules, Inca Trail permits, itineraries, 37 places) with update dates and official sources; hosted Streamable HTTP, no key or sign-up.
+
+- URL: https://kusi.travel/developers/
+- Language: Other
+- Provider: Kusi
+- Official: yes
+- Tags: travel, peru, machu-picchu, guides, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://kusi.travel/mcp
 
 ### Landed MCP
 
