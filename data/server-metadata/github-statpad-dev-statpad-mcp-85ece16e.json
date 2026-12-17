@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-statpad-dev-statpad-mcp-85ece16e",
+  "source": {
+    "issue": 10140,
+    "projectUrl": "https://github.com/statpad-dev/statpad-mcp"
+  },
+  "description": "Statpad provides schedules, live scores, game situations, play-by-play and player box scores through six read-only MCP tools. `list_leagues` shows the leagues available to the account. `get_plays` can return changes since an earlier call. Coverage now lists 17 leagues, including the Champions League, Europa League, Liga MX and MLS. MLB spring training and the NWSL start in February 2027. The WNBA returns in May 2027. Run locally over stdio or connect to https://mcp.statpad.dev/mcp over Streamable HTTP. Free...",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "API key via STATPAD_API_KEY for local stdio. Hosted clients can use Statpad sign-in or a bearer API key."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Claude",
+    "ChatGPT",
+    "other stdio clients"
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10140. Source: The project README above lists the current leagues, setup options and tools."
+    ]
+  }
+}
