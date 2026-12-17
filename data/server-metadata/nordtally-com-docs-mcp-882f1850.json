@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nordtally-com-docs-mcp-882f1850",
+  "source": {
+    "issue": 10164,
+    "projectUrl": "https://nordtally.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.nordtally.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any MCP client that supports Streamable HTTP"
+  ]
+}
