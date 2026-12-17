@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1550 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1551 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1547,6 +1547,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [GrooveSheet](https://www.groovesheet.net/developers/docs): Search GrooveSheet's library of AI transcriptions for songs and get sheet music, MIDI, isolated stems, PDF and Guitar Pro links. (Other, official)
 - [Hàbil](https://github.com/bartomeuagusti-prog/habil-api): Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines. (JavaScript, official)
 - [Headshot Photo Check](https://www.profilfoto-ki.de/mcp/): Checks the technical quality of a profile or job-application photo (resolution, crop, format; brightness, contrast, sharpness when pixels are analysed) and returns a score and prioritised tips. (TypeScript, official)
+- [Hey Fonts](https://www.heyfonts.com/docs/): Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work. (PHP, official)
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill): Search live flight prices, compare departure dates, resolve airports, and get booking links. (Python, official)
 - [Indaga AI](https://indaga.ai/connect): Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. (Python, official)
 - [Ingredient Convert MCP](https://github.com/theluckystrike/ingredient-convert-mcp): Cooking ingredient unit converter (cups, tablespoons, teaspoons, ml, grams, ounces) using a measured density table plus recipe scaling. (TypeScript)

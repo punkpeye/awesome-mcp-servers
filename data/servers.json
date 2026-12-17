@@ -37444,5 +37444,32 @@
     "endpoints": {
       "streamableHttp": "https://monitor.monis.dpdns.org/mcp"
     }
+  },
+  {
+    "name": "Hey Fonts",
+    "url": "https://www.heyfonts.com/docs/",
+    "description": "Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work.",
+    "category": "utilities-and-examples",
+    "language": "PHP",
+    "provider": "Hey Fonts",
+    "tags": [
+      "fonts",
+      "typography",
+      "font-license",
+      "design"
+    ],
+    "official": true,
+    "repository": "https://github.com/cristiangguasch/heyfonts-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.heyfonts.com/mcp"
+    }
   }
 ]
