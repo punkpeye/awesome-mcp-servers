@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cristiangguasch-heyfonts-mcp-92344ae9",
+  "source": {
+    "issue": 10279,
+    "projectUrl": "https://github.com/cristiangguasch/heyfonts-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.heyfonts.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
