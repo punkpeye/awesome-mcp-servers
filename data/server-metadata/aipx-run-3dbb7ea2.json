@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aipx-run-3dbb7ea2",
+  "source": {
+    "issue": 10494,
+    "projectUrl": "https://aipx.run/"
+  },
+  "links": {
+    "endpoint": "https://dash.aipx.run/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude.ai",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "any client with remote MCP + OAuth"
+  ],
+  "license": "Proprietary hosted service (free plan available)"
+}
