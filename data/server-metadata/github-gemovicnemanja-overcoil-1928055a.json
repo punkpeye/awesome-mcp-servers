@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gemovicnemanja-overcoil-1928055a",
+  "source": {
+    "issue": 10506,
+    "projectUrl": "https://github.com/GemovicNemanja/overcoil"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Install the Mac app: brew install --cask gemovicnemanja/tap/overcoil (Apple silicon, macOS 15 or later), then open Overcoil. Its setup connects Claude Code or Codex by adding `overcoil mcp --client claude-code` or `overcoil mcp..."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "FSL-1.1-ALv2 (source available)"
+}
