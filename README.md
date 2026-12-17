@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1543-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1544-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (167)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
-- [Communication and Productivity](#communication-and-productivity) (212)
+- [Communication and Productivity](#communication-and-productivity) (213)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1228,6 +1228,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `time-tracking` `billing` `freelance` `reports`
 - **[MCPEmails](https://mcpemails.com/docs)** `Official` `TypeScript` — Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, Fastmail or any IMAP/SMTP mailbox to AI clients to read, search, send, draft, organize and schedule email; mail is fetched live and never stored. ([source](https://github.com/Albretsen/MCPEmails))  
   `email` `imap` `outlook` `gmail` `remote`
+- **[Memos](https://memos.day/docs/integrations/mcp/)** `Official` `TypeScript` — Personal notebook for quick thoughts, photos, and voice notes with an official MCP server for searching, reading, and saving memos from AI assistants.  
+  `notes` `pkm` `voice-notes` `knowledge-base` `stdio`
 - **[Microsoft Teams MCP Server](https://github.com/InditexTech/mcp-teams-server)** `TypeScript` — Interact with Microsoft Teams channels, messages, and meetings.  
   `teams` `chat` `microsoft`
 - **[Minimo](https://www.minimo.it/mcp)** `Official` `TypeScript` — Hosted MCP server to run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of a Minimo workspace from Claude, ChatGPT or Cursor. ([source](https://github.com/thebareminimo/minimo-mcp))  

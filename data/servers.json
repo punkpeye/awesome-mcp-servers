@@ -37248,5 +37248,28 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Memos",
+    "url": "https://memos.day/docs/integrations/mcp/",
+    "description": "Personal notebook for quick thoughts, photos, and voice notes with an official MCP server for searching, reading, and saving memos from AI assistants.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Foundria",
+    "tags": [
+      "notes",
+      "pkm",
+      "voice-notes",
+      "knowledge-base",
+      "stdio"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]

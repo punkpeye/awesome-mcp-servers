@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1543 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1544 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7993,6 +7993,20 @@ Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, F
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcpemails.com/api/mcp
+
+### Memos
+
+Personal notebook for quick thoughts, photos, and voice notes with an official MCP server for searching, reading, and saving memos from AI assistants.
+
+- URL: https://memos.day/docs/integrations/mcp/
+- Language: TypeScript
+- Provider: Foundria
+- Official: yes
+- Tags: notes, pkm, voice-notes, knowledge-base, stdio
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: stdio
+- Auth: api-key
 
 ### Microsoft Teams MCP Server
 
