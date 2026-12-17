@@ -17774,6 +17774,32 @@
     ]
   },
   {
+    "name": "Sipiteno agent pre-checks",
+    "url": "https://sipiteno.com/x402-catalog",
+    "description": "Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Sipiteno",
+    "tags": [
+      "x402",
+      "payments",
+      "verification",
+      "compliance",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sipiteno.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ScentVerdict",
     "url": "https://scentverdict.com/connect",
     "description": "Look up fragrances with verdicts, similarity scores, scent profiles, drydowns and local prices; free hosted read-only server, no authentication.",
