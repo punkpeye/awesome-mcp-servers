@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lumina-app-me-en-ai-012c8073",
+  "source": {
+    "issue": 10139,
+    "projectUrl": "https://lumina-app.me/en/ai"
+  },
+  "links": {
+    "endpoint": "https://lumina-app.me/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Le Chat (Mistral)",
+    "any client with remote MCP + OAuth"
+  ],
+  "license": "Proprietary hosted service (no public source)"
+}
