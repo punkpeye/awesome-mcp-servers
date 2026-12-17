@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-leonvarga-dev-contextcat-stories-mcp-159dbc16",
+  "source": {
+    "issue": 10441,
+    "projectUrl": "https://github.com/leonvarga-dev/contextcat-stories-mcp"
+  },
+  "install": {
+    "commands": [
+      "node bin/contextcat-stories-mcp.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any MCP stdio client"
+  ],
+  "license": "MIT"
+}
