@@ -6,7 +6,8 @@
     "projectUrl": "https://github.com/Zibhelina/etude"
   },
   "links": {
-    "docs": "https://etude.study/docs/mcp"
+    "docs": "https://etude.study/docs/mcp",
+    "homepage": "https://etude.study"
   },
   "install": {
     "commands": [
@@ -65,7 +66,15 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #9874. Source: Official MCP documentation: https://etude.study/docs/mcp (this URL is documentation only, not an HTTP/SSE MCP endpoint). Server implementation:..."
+      "Metadata updated from issue #9874. Source: Official MCP documentation: https://etude.study/docs/mcp (this URL is documentation only, not an HTTP/SSE MCP endpoint). Server implementation:...",
+      "Maintainer profile claimed by @Zibhelina in #9875; this claim is separate from independent TensorBlock verification."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Zibhelina"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
