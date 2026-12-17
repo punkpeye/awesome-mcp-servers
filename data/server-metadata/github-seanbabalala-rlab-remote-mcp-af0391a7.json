@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-seanbabalala-rlab-remote-mcp-af0391a7",
+  "source": {
+    "issue": 10328,
+    "projectUrl": "https://github.com/seanbabalala/rlab-remote-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.sente.in/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SENTE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
