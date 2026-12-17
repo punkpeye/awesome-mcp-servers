@@ -10,7 +10,6 @@
       "npx add-mcp 'https://korea-data-mcp.mcpize.run'"
     ],
     "env": [
-      "YOUR_MCPIZE_API_KEY",
       "DATA_GO_KR_API_KEY"
     ],
     "confidence": "medium"
@@ -22,7 +21,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Remote Streamable HTTP uses a MCPize Bearer API key. Local stdio uses DATA_GO_KR_API_KEY for Korean public data."
     ]
   },
   "clients": [
@@ -33,5 +32,8 @@
     "Cline",
     "Codex CLI"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://korea-data-mcp.mcpize.run"
+  }
 }
