@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-puckmastercase-ui-yili-paipan-core-e739a256",
   "source": {
-    "issue": 9941,
+    "issue": 10167,
     "projectUrl": "https://github.com/puckmastercase-ui/yili-paipan-core"
   },
   "install": {
@@ -19,5 +19,24 @@
     "type": "none",
     "notes": []
   },
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://www.yilibazi.com/en/method.html"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "bazi_paipan",
+      "bazi_ambiguity",
+      "bazi_solar_terms",
+      "bazi_verify"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10167. Source: Published on npm (yilibazi-core@0.2.1), Official MCP Registry (io.github.puckmastercase-ui/yilibazi-core), and repository README/server.json at https://github.com/puckmastercase-ui/yili-paipan-core."
+    ]
+  }
 }
