@@ -37168,5 +37168,33 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "ClockCC",
+    "url": "https://clockcc.com/mcp-docs",
+    "description": "Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "ClockCC",
+    "tags": [
+      "time",
+      "world-clock",
+      "timezone",
+      "holidays",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/stagbar-vape/clockcc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clockcc.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
