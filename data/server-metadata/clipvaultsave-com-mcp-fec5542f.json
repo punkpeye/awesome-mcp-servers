@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clipvaultsave-com-mcp-fec5542f",
+  "source": {
+    "issue": 9882,
+    "projectUrl": "https://clipvaultsave.com/mcp"
+  },
+  "description": "Resolve public video links from 33 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
+  "links": {
+    "homepage": "https://clipvaultsave.com/mcp",
+    "docs": "https://clipvaultsave.com/api",
+    "endpoint": "https://clipvaultsave.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Free tier requires no login or authentication and permits 20 successful resolves/day per IP; an optional Bearer API key provides higher limits."
+    ]
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "medium"
+  },
+  "tools": {
+    "count": 2,
+    "names": [
+      "resolve_video_link",
+      "get_usage"
+    ],
+    "source": "self_reported"
+  },
+  "community": {
+    "maintainedBy": [
+      "@clipvaultsave"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claimed by @clipvaultsave in #9882; this claim is separate from independent TensorBlock verification."
+    ]
+  }
+}
