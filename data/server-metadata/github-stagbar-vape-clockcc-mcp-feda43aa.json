@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-stagbar-vape-clockcc-mcp-feda43aa",
+  "source": {
+    "issue": 10094,
+    "projectUrl": "https://github.com/stagbar-vape/clockcc-mcp"
+  },
+  "links": {
+    "endpoint": "https://clockcc.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "and any MCP client supporting remote Streamable HTTP servers"
+  ],
+  "license": "MIT"
+}
