@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fetchx-ai-729d242b",
+  "source": {
+    "issue": 10330,
+    "projectUrl": "https://fetchx.ai"
+  },
+  "links": {
+    "endpoint": "https://mcp.fetchx.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "other MCP clients that support Streamable HTTP and OAuth"
+  ],
+  "license": "Proprietary (hosted service)"
+}
