@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zebrix-group-pulsix-sequence-mcp-11f2563d",
+  "source": {
+    "issue": 10335,
+    "projectUrl": "https://github.com/Zebrix-Group/pulsix-sequence-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.pulsixsequence.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Streamable HTTP clients with OAuth 2.1",
+    "PKCE and dynamic registration"
+  ],
+  "license": "Proprietary hosted service"
+}
