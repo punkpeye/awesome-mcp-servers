@@ -15746,6 +15746,40 @@
     "repository": "https://github.com/pinecone-io/pinecone-mcp"
   },
   {
+    "name": "okdata",
+    "url": "https://okdata.online/mcp/?src=gh-list-mcphq",
+    "description": "Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "okdata",
+    "tags": [
+      "social-media",
+      "tiktok",
+      "xiaohongshu",
+      "douyin",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/okdataapi/okdata",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.okdata.online/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@okdata/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "Pink Agentic AI Payments",
     "url": "https://pinkwallet.com/agentic/developers/",
     "description": "Approval layer for AI agent payments: per-agent budgets and rules return allow (single-use credential), ask a human, or block before money moves, over remote Streamable HTTP with OAuth 2.1; public sandbox with test money only.",
