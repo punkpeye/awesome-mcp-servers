@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hyungseok2051-korea-data-mcp-367ac314",
+  "source": {
+    "issue": 10381,
+    "projectUrl": "https://github.com/hyungseok2051/korea-data-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx add-mcp 'https://korea-data-mcp.mcpize.run'"
+    ],
+    "env": [
+      "DATA_GO_KR_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Remote Streamable HTTP uses a MCPize Bearer API key. Local stdio uses DATA_GO_KR_API_KEY for Korean public data."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex CLI"
+  ],
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://korea-data-mcp.mcpize.run"
+  }
+}
