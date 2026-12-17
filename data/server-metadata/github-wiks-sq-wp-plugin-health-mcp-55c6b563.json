@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wiks-sq-wp-plugin-health-mcp-55c6b563",
+  "source": {
+    "issue": 10376,
+    "projectUrl": "https://github.com/wiks-sq/wp-plugin-health-mcp"
+  },
+  "links": {
+    "endpoint": "https://wpplugins.marginnotes.me/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Cline (any client with streamable HTTP support)"
+  ],
+  "license": "MIT"
+}
