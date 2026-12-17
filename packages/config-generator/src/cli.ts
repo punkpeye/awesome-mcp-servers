@@ -23,7 +23,7 @@ if (!isClientName(clientArg)) {
 }
 
 const catalog = JSON.parse(readFileSync("data/catalog.json", "utf8")) as CatalogEntry[];
-const entry = catalog.find((candidate) => candidate.id === serverId);
+const entry = catalog.find((candidate) => candidate.id === serverId || candidate.previousIds?.includes(serverId));
 
 if (!entry) {
   console.error(`Server not found: ${serverId}`);

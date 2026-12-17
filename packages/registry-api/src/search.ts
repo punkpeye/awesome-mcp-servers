@@ -120,6 +120,9 @@ export const findServer = (
     return exactMatch;
   }
 
+  const migrated = catalog.find((entry) => entry.previousIds?.includes(requestedKey));
+  if (migrated) return migrated;
+
   const aliasMatches = catalog.filter((entry) => serverLookupKeys(entry).has(requestedKey));
 
   return aliasMatches.length === 1 ? aliasMatches[0] : null;

@@ -14,7 +14,13 @@
       "required": ["projectUrl"],
       "properties": {
         "issue": { "type": "integer", "minimum": 1 },
-        "projectUrl": { "type": "string", "format": "uri", "minLength": 1 }
+        "projectUrl": { "type": "string", "format": "uri", "minLength": 1 },
+        "previousProjectUrls": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "format": "uri", "pattern": "^https?://" }
+        }
       },
       "additionalProperties": false
     },

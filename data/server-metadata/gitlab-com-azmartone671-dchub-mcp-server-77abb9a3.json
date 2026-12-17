@@ -1,9 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-azmartone67-dchub-mcp-server-881c79c5",
+  "id": "gitlab-com-azmartone671-dchub-mcp-server-77abb9a3",
   "source": {
     "issue": 3484,
-    "projectUrl": "https://github.com/azmartone67/dchub-mcp-server"
+    "projectUrl": "https://gitlab.com/azmartone671/dchub-mcp-server",
+    "previousProjectUrls": ["https://github.com/azmartone67/dchub-mcp-server"]
+  },
+  "links": {
+    "repo": "https://gitlab.com/azmartone671/dchub-mcp-server",
+    "endpoint": "https://dchub.cloud/mcp"
   },
   "verification": {
     "status": "self_reported",

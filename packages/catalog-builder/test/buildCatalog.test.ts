@@ -13,6 +13,35 @@ const require = createRequire(import.meta.url);
 const addFormats = require("ajv-formats") as FormatsPlugin;
 
 describe("buildCatalogFromMarkdown", () => {
+  it("keeps a single claimed listing across multiple reviewed repository moves", () => {
+    const current = "https://gitlab.com/team/server";
+    const previousProjectUrls = ["https://github.com/team/old", "https://github.com/team/server"];
+    const metadata = new Map([[slugFromUrl(current), {
+      source: { projectUrl: current, previousProjectUrls },
+      community: { claimed: true, maintainedBy: ["@team"] },
+    }]]);
+    const markdown = `## Demo\n- [Server](${current}): A moved MCP server.`;
+    const { entries } = buildCatalogFromMarkdown(markdown, new Map(), metadata);
+    expect(entries).toHaveLength(1);
+    expect(entries[0]).toMatchObject({
+      id: slugFromUrl(current), previousIds: previousProjectUrls.map(slugFromUrl),
+      community: { claimed: true, maintainedBy: ["@team"] },
+    });
+  });
+
+  it("rejects self redirects, live IDs, duplicate owners and leftover sidecars", () => {
+    const a = "https://example.com/a";
+    const b = "https://example.com/b";
+    const old = "https://example.com/old";
+    const markdown = `## Demo\n- [A](${a}): First server.\n- [B](${b}): Second server.`;
+    const build = (moves: string[][]) => buildCatalogFromMarkdown(markdown, new Map(),
+      new Map(moves.map(([url, previous]) => [slugFromUrl(url), previous
+        ? { source: { projectUrl: url, previousProjectUrls: [previous] } } : {}])));
+    for (const moves of [[[a, a]], [[a, b]], [[a, old], [b, old]], [[a, old], [old]]]) {
+      expect(() => build(moves)).toThrow(/profile migration/);
+    }
+  });
+
   it("builds README entries and flags missing docs mirrors", () => {
     const readme = [
       "## 🔎 Search",

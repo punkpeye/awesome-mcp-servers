@@ -8,6 +8,19 @@ Hosted API:
 https://mcp-index.tensorblock.co
 ```
 
+## Repository moves
+
+For a repository rename, transfer or host change, update the category link and
+move the metadata file to the new ID in the same PR. Preserve its claim and
+maintainers, set `id` and `source.projectUrl` to the new values, and append the
+exact old listing URL to `source.previousProjectUrls` (create the sidecar if
+needed). Keep all earlier URLs there too. Link the original project's migration
+notice and, for a claimed profile, the maintainer's request or approval.
+
+The catalog exposes those retired IDs as `previousIds` on the single current
+profile. Existing profile, badge and install-config links resolve to that
+profile. A migration does not itself confer verification.
+
 ## Endpoints
 
 Create a free key at [MCP API Keys](https://www.tensorblock.co/mcp/api-keys)

@@ -201,6 +201,8 @@ test("builds an improve-metadata sidecar while preserving existing metadata", ()
 test("finds catalog entries and builds actionable comments and PR body", () => {
   const submission = parseImproveMetadataIssue(issueBody);
   const entry = findCatalogEntry([catalogEntry], catalogEntry.id);
+  const moved = { ...catalogEntry, previousIds: ["previous-12345678"] };
+  assert.equal(findCatalogEntry([moved], "previous-12345678"), moved);
   const sidecar = buildImproveMetadataSidecar({
     issue: { number: 812 },
     submission,

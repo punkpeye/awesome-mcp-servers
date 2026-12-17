@@ -97,6 +97,26 @@ export function buildCatalogFromMarkdown(
     ));
   }
 
+  // Resolve all moves directly to live profiles; a retired ID must have exactly one owner.
+  const live = new Map(entries.map(entry => [entry.id, entry]));
+  const retired = new Set<string>();
+  for (const [id, metadata] of metadataById) {
+    const urls = metadata.source?.previousProjectUrls;
+    if (urls === undefined) continue;
+    const target = live.get(id);
+    // Some callers build one category with the full set of sidecars.
+    if (!target) continue;
+    if (!Array.isArray(urls) || !urls.length) throw new Error(`Invalid profile migration: ${id}`);
+    target.previousIds = urls.map(url => {
+      if (typeof url !== "string" || !/^https?:\/\//.test(url)) throw new Error(`Invalid previous project URL for ${id}`);
+      const oldId = slugFromUrl(url);
+      if (live.has(oldId) || retired.has(oldId) || metadataById.has(oldId)) {
+        throw new Error(`Conflicting profile migration: ${oldId} -> ${id}. Move the old metadata and retire the old listing.`);
+      }
+      retired.add(oldId);
+      return oldId;
+    });
+  }
   return { entries, errors };
 }
 

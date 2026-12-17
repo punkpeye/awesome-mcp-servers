@@ -16,7 +16,7 @@ import {
   searchCatalog,
 } from "./search.js";
 import { renderServerProfilePage } from "./profilePage.js";
-import { webProfileTemplate } from "./webProfile.js";
+import { canonicalWebProfileUrl, webProfileTemplate } from "./webProfile.js";
 import { renderBadgeSvg, renderMissingServerBadgeSvg } from "./badge.js";
 import { hashRegistryKey, loadUsageObservation, type UsageObservation, type UsageRoute } from "./usageObservation.js";
 import { loadWebsiteAccess, type WebsiteAccess } from "./websiteAccess.js";
@@ -149,8 +149,8 @@ const handleRequest = async (
         sendError(response, refusal.status, refusal.message);
         return;
       }
-      const profiles = state.catalog.map(({ id, name, category, description, links, transport, auth, install, source }) => ({
-        id, name, category, description, transport,
+      const profiles = state.catalog.map(({ id, previousIds, name, category, description, links, transport, auth, install, source }) => ({
+        id, previousIds, name, category, description, transport,
         links: { primary: links.primary, repo: links.repo, homepage: links.homepage, docs: links.docs },
         auth: { type: auth.type },
         install: { confidence: install.confidence },
@@ -176,6 +176,11 @@ const handleRequest = async (
         return;
       }
 
+      if (entry.previousIds?.includes(segments[1])) {
+        response.writeHead(308, { Location: canonicalWebProfileUrl(entry.id) });
+        response.end();
+        return;
+      }
       sendHtml(response, 200, renderServerProfilePage(entry));
       return;
     }

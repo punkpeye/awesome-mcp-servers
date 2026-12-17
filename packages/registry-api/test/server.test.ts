@@ -171,7 +171,7 @@ describe("registry API server", () => {
     const headers = { authorization: `Bearer ${secret}` };
     expect((await fetch(await startServer(catalog) + path, { headers })).status).toBe(404);
     const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret });
-    const entry = catalogEntry({ source: { lastUpdatedAt: "2026-12-11" } });
+    const entry = catalogEntry({ previousIds: ["original-12345678"], source: { lastUpdatedAt: "2026-12-11" } });
     const base = await startServer([entry], undefined, undefined, undefined, false, website);
     for (const bad of [undefined, { authorization }, { authorization: `Bearer tbw_${"x".repeat(43)}` }]) {
       expect((await fetch(base + path, { headers: bad })).status).toBe(401);
@@ -180,7 +180,7 @@ describe("registry API server", () => {
     expect(response.status).toBe(200);
     expect(response.headers.get("cache-control")).toBe("private, no-store");
     expect(await response.json()).toEqual([{
-      id: entry.id, name: entry.name, category: entry.category, description: entry.description,
+      id: entry.id, previousIds: entry.previousIds, name: entry.name, category: entry.category, description: entry.description,
       transport: entry.transport, lastUpdatedAt: "2026-12-11", auth: { type: "api-key" },
       install: { confidence: "high" },
       links: { primary: entry.links.primary, repo: entry.links.repo, homepage: null, docs: null },
@@ -492,6 +492,21 @@ describe("registry API server", () => {
     expect(body).toContain("TensorBlock");
     expect(body).toContain("MCP Indexed");
     expect(body).toContain("Postgres MCP is indexed on TensorBlock MCP Index");
+  });
+
+  it("resolves retired IDs before name aliases for profiles, badges and install configs", async () => {
+    const old = "original-12345678";
+    const moved = catalogEntry({ previousIds: [old], community: { ...catalog[0].community, claimed: true } });
+    const base = await startServer([moved, catalogEntry({ id: "unrelated", name: old })]);
+    const redirect = await fetch(`${base}/servers/${old}`, { redirect: "manual" });
+    expect(redirect.status).toBe(308);
+    expect(redirect.headers.get("location")).toBe(`https://www.tensorblock.co/mcp/servers/${moved.id}`);
+    for (const suffix of ["", "/badge.svg", "/install-config?client=cursor"]) {
+      const get = (id: string) => fetch(`${base}/v1/servers/${id}${suffix}`);
+      const response = await get(old);
+      expect(response.status).toBe(200);
+      expect(await response.text()).toEqual(await (await get(moved.id)).text());
+    }
   });
 
   it("serves a branded SVG badge through a unique repo slug alias", async () => {

@@ -71,6 +71,11 @@ const catalog: CatalogEntry[] = [
 ];
 
 describe("registry MCP server helpers", () => {
+  it("resolves a previous profile ID to the current entry", () => {
+    const moved = createEntry({ previousIds: ["old-12345678"] });
+    expect(getServerProfile([moved], "old-12345678")).toBe(moved);
+  });
+
   it("returns shopify-analytics first when searching for shopify stripe", () => {
     expect(searchServers(catalog, "shopify stripe")[0]?.id).toBe(
       "shopify-analytics"

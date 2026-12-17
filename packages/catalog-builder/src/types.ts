@@ -10,6 +10,7 @@ export interface CatalogSourceMetadata {
 
 export interface CatalogEntry {
   id: string;
+  previousIds?: string[];
   name: string;
   description: string;
   category: string;
@@ -70,6 +71,7 @@ export interface CatalogMetadataOverride {
   source?: {
     issue?: number;
     projectUrl?: string;
+    previousProjectUrls?: string[];
   };
   description?: string;
   category?: string;

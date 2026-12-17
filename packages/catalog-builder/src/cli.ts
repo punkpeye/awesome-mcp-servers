@@ -19,13 +19,21 @@ const sourceMetadataByLocation = readGitLineMetadata([
   "README.md",
   ...Array.from(docsByPath.keys()),
 ]);
+const metadata = readMetadataSidecars();
 const result = buildCatalogFromMarkdown(
   readme,
   docsByPath,
-  readMetadataSidecars(),
+  metadata,
   sourceMetadataByLocation,
   readRemoteProbeSnapshot(),
 );
+
+const ids = new Set(result.entries.map(entry => entry.id));
+for (const [id, sidecar] of metadata) {
+  if (sidecar.source?.previousProjectUrls && !ids.has(id)) {
+    throw new Error(`Missing profile migration target: ${id}`);
+  }
+}
 
 // Railway rebuilds from the upload. Reject a missing, stale or mismatched
 // probe on that second build even if its build context omitted the input file.

@@ -39,7 +39,7 @@ export const searchServers = (
 export const getServerProfile = (
   catalog: CatalogEntry[],
   serverId: string
-): CatalogEntry | undefined => catalog.find((entry) => entry.id === serverId);
+): CatalogEntry | undefined => catalog.find((entry) => entry.id === serverId || entry.previousIds?.includes(serverId));
 
 export const catalogPath = (): string =>
   resolve(dirname(fileURLToPath(import.meta.url)), "../../../data/catalog.json");

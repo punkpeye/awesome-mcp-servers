@@ -151,7 +151,7 @@ export function buildImproveMetadataSidecar({ issue, submission, entry, existing
 }
 
 export function findCatalogEntry(catalog, serverId) {
-  return catalog.find((entry) => entry.id === serverId) ?? null;
+  return catalog.find((entry) => entry.id === serverId || entry.previousIds?.includes(serverId)) ?? null;
 }
 
 export function buildIssueComment({ issue, submission, pullRequest, errors }) {

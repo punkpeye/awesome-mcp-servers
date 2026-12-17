@@ -116,6 +116,8 @@ test("builds a claimed profile metadata sidecar while preserving existing metada
 test("finds catalog entries and builds actionable comments", () => {
   const entry = findCatalogEntry([catalogEntry], catalogEntry.id);
   assert.equal(entry, catalogEntry);
+  const moved = { ...catalogEntry, previousIds: ["previous-12345678"] };
+  assert.equal(findCatalogEntry([moved], "previous-12345678"), moved);
 
   const comment = buildIssueComment({
     issue: { number: 761 },
