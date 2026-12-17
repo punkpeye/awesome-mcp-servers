@@ -36266,5 +36266,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "TraderMarketCap",
+    "url": "https://tradermarketcap.com/llms.txt",
+    "description": "Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "TraderMarketCap",
+    "tags": [
+      "crypto",
+      "prices",
+      "market-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tradermarketcap/tradermarketcap-open",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://tradermarketcap.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]

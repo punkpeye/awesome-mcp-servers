@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1508 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1509 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1440,6 +1440,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Thred MCP](https://www.npmjs.com/package/thred-mcp): Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports. (TypeScript, official)
 - [Toll](https://t0ll.xyz): Safety checks an AI agent calls before it buys, signs or pays on Robinhood Chain: rug, bundle, dev and LP checks, ALLOW/WARN/BLOCK for transactions, EIP-712 and x402 payments, and ERC-8004 agent checks. (TypeScript, official)
 - [Toolbox POD](https://toolboxpod.com/docs/mcp): Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (TypeScript, official)
+- [TraderMarketCap](https://tradermarketcap.com/llms.txt): Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (JavaScript, official)
 - [TraderSpy](https://github.com/target1m/traderspy-mcp): Read-only crypto futures market data: AI signals, top-trader positions on Hyperliquid, Binance, Bybit and OKX, indicators, funding, open interest, a screener and backtests. No order or withdrawal tools. (Other, official)
 - [TraderWAI](https://github.com/leonardo-mazzitelli/traderwai-mcp): Hosted MCP server that lets AI clients read live charts, backtest rule-based strategies and place risk-sized orders on the user's own MetaTrader, cTrader, TradeLocker, Match-Trader, Binance or Bybit account; free plan. (JavaScript, official)
 - [Trading Signals MCP](https://github.com/gdietsch/trading-signals-mcp): Pay-per-call market data for AI agents: ES futures event-risk gate, SEC insider buys, and AI trade briefs. (TypeScript)
