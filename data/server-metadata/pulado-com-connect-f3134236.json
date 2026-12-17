@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pulado-com-connect-f3134236",
+  "source": {
+    "projectUrl": "https://www.pulado.com/connect"
+  },
+  "links": {
+    "docs": "https://www.pulado.com/connect",
+    "homepage": "https://www.pulado.com",
+    "endpoint": "https://www.pulado.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with a Pulado account (creating and playing up to 3 games is free)."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "tools": {
+    "count": 35,
+    "source": "self_reported"
+  },
+  "license": "Proprietary (hosted service)"
+}
