@@ -1,4 +1,5 @@
 {
+  "$schema": "../../schemas/server-metadata.schema.json",
   "clients": [
     "Claude Code",
     "Claude Desktop",
@@ -6,13 +7,32 @@
   ],
   "id": "github-suleymangunel-mcpwatch-a7229677",
   "license": "MIT",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Signed requests by default (MCPW-HMAC, the token is never sent); a plain Bearer token is accepted only while Direct HTTP is switched on in the watch settings."
+    ]
   },
   "source": {
     "issue": 10056,
     "projectUrl": "https://github.com/suleymangunel/MCPWatch"
   },
-  "$schema": "../../schemas/server-metadata.schema.json"
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @suleymangunel in #10088 under the community profile-claim process.",
+      "The MCP server runs on the ESP32-S3 watch itself (JSON-RPC 2.0 over HTTP, POST /mcp, no server-initiated stream). Claude Desktop and Claude Code normally reach it through the bundled stdio bridge script; there is no package to install."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@suleymangunel"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
