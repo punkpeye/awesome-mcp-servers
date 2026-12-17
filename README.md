@@ -4810,6 +4810,8 @@ MCP servers for job search and career platforms.
 
 - [ak10082247-max/canaryguard-402](https://github.com/ak10082247-max/canaryguard-402) [![ak10082247-max/canaryguard-402 MCP server](https://glama.ai/mcp/servers/ak10082247-max/canaryguard-402/badges/score.svg)](https://glama.ai/mcp/servers/ak10082247-max/canaryguard-402) 📇 ☁️ 🏠 🍎 🪟 🐧 - Deterministic prompt-injection detector, concealed Unicode scrubber, and honeypot wallet defense MCP server for AI agents.
 - [AIME-TECH-UK-LIMITED/signafaide-sdk](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) [![AIME-TECH-UK-LIMITED/signafaide-sdk MCP server](https://glama.ai/mcp/servers/AIME-TECH-UK-LIMITED/signafaide-sdk/badges/score.svg)](https://glama.ai/mcp/servers/AIME-TECH-UK-LIMITED/signafaide-sdk) 🎖️ 📇 🏠 - Audit evidence for AI agent tool calls: each one signed, co-signed by an independent witness and publicly timestamped, so an auditor can verify it offline. For EU AI Act record-keeping, ISO/IEC 42001 and SOC 2. Local by default; nothing is sent until a person opts in. `npx -y signafaide-mcp`
+- [richard420yo/mcp-seatbelt](https://github.com/richard420yo/mcp-seatbelt) [![richard420yo/mcp-seatbelt MCP server](https://glama.ai/mcp/servers/richard420yo/mcp-seatbelt/badges/score.svg)](https://glama.ai/mcp/servers/richard420yo/mcp-seatbelt) 🐍 🏠 - Deterministic per-call and per-window bounds for MCP tool execution; invalid or over-limit calls hold with NEEDS_MORE_INFORMATION instead of guessing, with chronology receipts. Decoded Space (Python).
+
 ### 🌐 <a name="social-media"></a>Social Media
 
 Integration with social media platforms to allow posting, analytics, and interaction management. Enables AI-driven automation for social presence.
