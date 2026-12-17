@@ -35947,5 +35947,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Backspin",
+    "url": "https://github.com/854Labs/backspin-mcp",
+    "description": "Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Backspin",
+    "tags": [
+      "jobs",
+      "ats",
+      "recruiting",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/854Labs/backspin-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.backspin.io/mcp/oauth"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]

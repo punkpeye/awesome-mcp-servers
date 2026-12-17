@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1496-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1497-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (71)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (319)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (320)
 - [Utilities and Examples](#utilities-and-examples) (81)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2385,6 +2385,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `listicles` `content-marketing` `editorial` `remote`
 - **[AyHire](https://ayhire.com/agents.md)** `Official` `Other` — Hosted OAuth MCP server to find, judge and shortlist engineers for a role from their public GitHub work, with links to the evidence for each pick.  
   `recruiting` `hiring` `github` `oauth` `remote`
+- **[Backspin](https://github.com/854Labs/backspin-mcp)** `Official` `Other` — Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.  
+  `jobs` `ats` `recruiting` `oauth` `remote`
 - **[BankBridge](https://bankbridge.money)** `Official` `TypeScript` — Hosted MCP server that gives an agent read-only access to your own bank, credit card, and brokerage accounts: balances, transactions, spending summaries, recurring charges, cashflow, and investment holdings.  
   `banking` `personal-finance` `read-only` `remote`
 - **[Barcode Price History](https://apify.com/apifmcpfactory/retail-catalog-change-evidence)** `Other` — Compare dated barcode price observations from Open Prices by retailer, date and currency.  

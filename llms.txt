@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1496 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1497 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1171,6 +1171,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Award Travel Finder](https://github.com/AwardTravelFinder/mcp): Search award flight availability and points pricing across 27 airlines and 23 loyalty programs from any MCP client. (Other, official)
 - [AY Listicle](https://www.aylistcle.com/mcp): Remote MCP server to find best-of listicles with open spots, request editorial inclusion, propose swaps and answer requests, with a preview before credits are spent. (Other, official)
 - [AyHire](https://ayhire.com/agents.md): Hosted OAuth MCP server to find, judge and shortlist engineers for a role from their public GitHub work, with links to the evidence for each pick. (Other, official)
+- [Backspin](https://github.com/854Labs/backspin-mcp): Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists. (Other, official)
 - [BankBridge](https://bankbridge.money): Hosted MCP server that gives an agent read-only access to your own bank, credit card, and brokerage accounts: balances, transactions, spending summaries, recurring charges, cashflow, and investment holdings. (TypeScript, official)
 - [Barcode Price History](https://apify.com/apifmcpfactory/retail-catalog-change-evidence): Compare dated barcode price observations from Open Prices by retailer, date and currency. (Other)
 - [BeliefState](https://beliefstate.ai/agent-quickstart.md): Hosted MCP server for dated, source-linked investor theses, catalysts, risks and revisions, with free company coverage and paid research calls through x402. (TypeScript, official)
