@@ -2384,6 +2384,8 @@ MCP servers for e-commerce platforms and online store management.
 - [ilyautov/chestny-znak-mcp-ru](https://github.com/ilyautov/chestny-znak-mcp-ru) [![ilyautov/chestny-znak-mcp-ru MCP server](https://glama.ai/mcp/servers/ilyautov/chestny-znak-mcp-ru/badges/score.svg)](https://glama.ai/mcp/servers/ilyautov/chestny-znak-mcp-ru) 🐍 🏠 🍎 🪟 🐧 - Chestny ZNAK (Russian mandatory product marking, GIS MT and SUZ) API: marking codes, emission orders, circulation documents and code checks.
 - [dearlordylord/voila-sdk](https://github.com/dearlordylord/voila-sdk) [![dearlordylord/voila-sdk MCP server](https://glama.ai/mcp/servers/dearlordylord/voila-sdk/badges/score.svg)](https://glama.ai/mcp/servers/dearlordylord/voila-sdk) 📇 ☁️ 🏠 🍎 🪟 🐧 - Personal Voila grocery automation: search products, check discounts, list delivery slots, read cart and order history and update cart quantities.
 
+- [5himq/base-mcp-jp](https://github.com/5himq/base-mcp-jp) [![5himq/base-mcp-jp MCP server](https://glama.ai/mcp/servers/5himq/base-mcp-jp/badges/score.svg)](https://glama.ai/mcp/servers/5himq/base-mcp-jp) 📇 🏠 🍎 🪟 🐧 - Japanese MCP server for BASE shops: all 37 official API endpoints as 138 tools for items, stock, orders and sales reports, with gated writes, dry-run by default and masked personal data. 29 of 37 endpoints verified against the real API.
+
 ### 🌳 <a name="environment-and-nature"></a>Environment & Nature
 
 Provides access to environmental data and nature-related tools, services and information.
