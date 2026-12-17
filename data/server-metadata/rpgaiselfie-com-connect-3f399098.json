@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "rpgaiselfie-com-connect-3f399098",
+  "source": {
+    "projectUrl": "https://rpgaiselfie.com/connect"
+  },
+  "links": {
+    "docs": "https://rpgaiselfie.com/connect",
+    "homepage": "https://rpgaiselfie.com",
+    "endpoint": "https://rpgaiselfie.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with an RPG AI Selfie account."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
