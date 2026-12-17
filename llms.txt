@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1541 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1542 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -637,6 +637,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Process Street MCP Server](https://github.com/process-street/process-street-mcp): Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records. (Other, official)
 - [publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp): Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed. (Python)
 - [Publora](https://github.com/publora/mcp-server): Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals. (JavaScript, official)
+- [Pulsix Home](https://pulsixhome.ai/docs): Search homeowner-approved appliance records, warranties, maintenance history and electricity usage, and draft updates for owner review. (Python, official)
 - [PushNotif](https://github.com/AarsyDesign/pushnotif-mcp): Hosted remote and stdio MCP server with 24 tools for Web Push (VAPID), Android (FCM), iOS (APNs), In-App Popups, Social Proof Toasts, and Transactional Email OTP. (JavaScript, official)
 - [QRSteward](https://qrsteward.com/docs): Hosted MCP server for printed dynamic QR codes: bulk creation, editable destinations, replaceable hosted PDFs, campaigns and scan reports. (TypeScript, official)
 - [Quarry — Fiction Writing & Worldbuilding](https://thestoryshack.com/writer-mcp/): Review saved manuscripts and research, create and link worldbuilding entries, and build branching interactive stories in Quarry. (JavaScript, official)

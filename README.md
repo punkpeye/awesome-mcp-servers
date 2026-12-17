@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1541-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1542-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (166)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
-- [Communication and Productivity](#communication-and-productivity) (211)
+- [Communication and Productivity](#communication-and-productivity) (212)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1312,6 +1312,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `seo` `content` `wordpress` `ghost` `cms`
 - **[Publora](https://github.com/publora/mcp-server)** `Official` `JavaScript` — Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.  
   `social-media` `scheduling` `publishing` `remote` `oauth`
+- **[Pulsix Home](https://pulsixhome.ai/docs)** `Official` `Python` — Search homeowner-approved appliance records, warranties, maintenance history and electricity usage, and draft updates for owner review. ([source](https://github.com/Zebrix-Group/pulsix-home-mcp))  
+  `home-maintenance` `energy` `documents` `remote`
 - **[PushNotif](https://github.com/AarsyDesign/pushnotif-mcp)** `Official` `JavaScript` — Hosted remote and stdio MCP server with 24 tools for Web Push (VAPID), Android (FCM), iOS (APNs), In-App Popups, Social Proof Toasts, and Transactional Email OTP.  
   `notifications` `push-notifications` `email` `web-push` `remote`
 - **[QRSteward](https://qrsteward.com/docs)** `Official` `TypeScript` — Hosted MCP server for printed dynamic QR codes: bulk creation, editable destinations, replaceable hosted PDFs, campaigns and scan reports. ([source](https://github.com/qrsteward/qr-code-mcp-server))  

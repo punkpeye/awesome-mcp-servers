@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1541 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1542 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8593,6 +8593,22 @@ Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.publora.com/mcp
+
+### Pulsix Home
+
+Search homeowner-approved appliance records, warranties, maintenance history and electricity usage, and draft updates for owner review.
+
+- URL: https://pulsixhome.ai/docs
+- Language: Python
+- Provider: Zebrix Group Inc
+- Official: yes
+- Tags: home-maintenance, energy, documents, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/Zebrix-Group/pulsix-home-mcp
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://pulsixhome.ai/mcp
 
 ### PushNotif
 

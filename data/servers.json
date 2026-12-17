@@ -37196,5 +37196,31 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Pulsix Home",
+    "url": "https://pulsixhome.ai/docs",
+    "description": "Search homeowner-approved appliance records, warranties, maintenance history and electricity usage, and draft updates for owner review.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Zebrix Group Inc",
+    "tags": [
+      "home-maintenance",
+      "energy",
+      "documents",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Zebrix-Group/pulsix-home-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pulsixhome.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
