@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-davanzokeoma-universal-actor-factory-f96dd1a4",
+  "source": {
+    "issue": 10264,
+    "projectUrl": "https://github.com/DavanzoKeoma/universal-actor-factory"
+  },
+  "install": {
+    "commands": [
+      "npx universal-actor-factory-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "MIT"
+}
