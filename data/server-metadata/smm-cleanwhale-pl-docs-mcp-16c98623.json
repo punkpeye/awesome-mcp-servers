@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "smm-cleanwhale-pl-docs-mcp-16c98623",
+  "source": {
+    "issue": 10501,
+    "projectUrl": "https://smm.cleanwhale.pl/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://smm.cleanwhale.pl/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Clients with MCP Streamable HTTP and custom headers."
+  ],
+  "license": "Hosted service with proprietary server implementation."
+}
