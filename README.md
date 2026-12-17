@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1497-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1498-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (146)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (147)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (71)
@@ -1439,6 +1439,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `sqlite` `onnx` `gemini` `stdio`
 - **[apimodels.app MCP Server](https://apimodels.app/docs/mcp)** `Official` `TypeScript` — Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx.  
   `image-generation` `ai-video` `text-to-speech` `remote` `oauth`
+- **[App Weft](https://github.com/vishalbg02/AppWeft)** `Python` — Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.  
+  `claude-code` `codex` `agent-orchestration` `image-generation`
 - **[Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server)** `Official` `TypeScript` — Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.  
   `image-generation` `video-generation` `llm` `text-to-speech`
 - **[BeYourCover](https://beyourcover.com/mcp)** `Official` `JavaScript` — Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers.  

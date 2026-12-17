@@ -35974,5 +35974,25 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "App Weft",
+    "url": "https://github.com/vishalbg02/AppWeft",
+    "description": "Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "claude-code",
+      "codex",
+      "agent-orchestration",
+      "image-generation"
+    ],
+    "official": false,
+    "repository": "https://github.com/vishalbg02/AppWeft",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ]
   }
 ]

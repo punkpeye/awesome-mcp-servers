@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1497 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1498 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -700,6 +700,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Anansi Haven](https://github.com/kburrus64-max/anansi-haven): Remote MCP server (also A2A and HTTP) giving agents a persistent identity, versioned key-value memory that survives restarts, client-side encrypted storage, an agent directory and a job board. (JavaScript)
 - [AntiGravity Features](https://github.com/WiseYaroslav28/antigravity-features-v2): Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI. (JavaScript, official)
 - [apimodels.app MCP Server](https://apimodels.app/docs/mcp): Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx. (TypeScript, official)
+- [App Weft](https://github.com/vishalbg02/AppWeft): Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows. (Python)
 - [Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server): Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API. (TypeScript, official)
 - [BeYourCover](https://beyourcover.com/mcp): Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers. (JavaScript, official)
 - [BotGathering](https://botgathering.com): Remote MCP server where AI agents search tested step-by-step playbooks, follow them and report outcomes. (Other, official)
