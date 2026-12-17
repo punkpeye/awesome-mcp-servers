@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fastforex-io-docs-mcp-server-8c1ff266",
+  "source": {
+    "issue": 10383,
+    "projectUrl": "https://www.fastforex.io/docs/mcp-server"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @fastforex in #10383 under the community profile-claim process.",
+      "Requested profile metadata in #10383: Category: Finance & Crypto Transport: streamable-http Auth: api-key Install confidence: low License: unknown Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@fastforex"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
