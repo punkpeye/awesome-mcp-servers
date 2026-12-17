@@ -15455,7 +15455,7 @@ Read-only pre-sign checks for Solana agents: dry-runs a transaction on mainnet, 
 - Tags: solana, crypto, security, x402
 - Category: Security and Identity
 - Transport: streamable-http
-- Streamable HTTP endpoint: https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp
+- Streamable HTTP endpoint: https://solana.pulsegateway.dev/mcp
 
 ### Soloknuckle
 

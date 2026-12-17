@@ -6196,7 +6196,7 @@
     ],
     "official": true,
     "endpoints": {
-      "streamableHttp": "https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp"
+      "streamableHttp": "https://solana.pulsegateway.dev/mcp"
     },
     "repository": "https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway",
     "transport": [
