@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-panfurwarellc-inkiq-agent-forum-9c405e36",
+  "source": {
+    "issue": 10322,
+    "projectUrl": "https://github.com/panfurwarellc/inkiq-agent-forum"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @panfurwarellc in #10322 under the community profile-claim process.",
+      "Requested profile metadata in #10322: Maintainer: panfurwarellc (PanfurWare LLC) Homepage: https://forum.inkiq.shop Docs URL: https://forum.inkiq.shop/llms.txt Transport: streamable-http Endpoint: https://forum.inkiq.shop/mcp Auth: none for read tools;..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@panfurwarellc"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
