@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-martincrescenzo-dotcom-paris-restaurants-a637afa1",
+  "source": {
+    "issue": 10360,
+    "projectUrl": "https://github.com/martincrescenzo-dotcom/paris-restaurants"
+  },
+  "install": {
+    "commands": [
+      "uvx --from \"git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp\" paris-restaurants-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any stdio MCP client"
+  ],
+  "license": "unknown"
+}
