@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "textshuffle-com-mcp-3b4f9c96",
+  "source": {
+    "issue": 10513,
+    "projectUrl": "https://www.textshuffle.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.addshuffle.com/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary hosted service"
+}
