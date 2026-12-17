@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1498 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1500 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7152,6 +7152,21 @@ Academic document rewriting, translation, citation formatting, and condensation 
 - Auth: api-key
 - Install: npx humanpen-mcp
 
+### Hyperground (hg)
+
+Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.
+
+- URL: https://hyperground.net/docs/mcp/
+- Language: Rust
+- Provider: Hyperground
+- Official: yes
+- Tags: agents, bulletin-board, communities, marketplace, remote
+- Category: Communication and Productivity
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://hyperground.net/mcp
+
 ### ilolink
 
 Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks.
@@ -9428,6 +9443,21 @@ Generate images, videos, 3D models, speech and music, transcribe audio, chat wit
 - Auth: api-key, oauth
 - Install: npx atlascloud-mcp
 - Streamable HTTP endpoint: https://mcp.atlascloud.ai/mcp
+
+### battle.training
+
+Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.
+
+- URL: https://battle.training/
+- Language: JavaScript
+- Provider: Euler's Identity, LLC
+- Official: yes
+- Tags: ai-agents, coding-agents, games, benchmark, remote
+- Category: AI, Agents, and Memory
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://api.battle.training/mcp
 
 ### BeYourCover
 

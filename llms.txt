@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1498 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1500 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -541,6 +541,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp): Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer. (Python)
 - [HumanCalls](https://humancalls.ai): A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript. (Other, official)
 - [HumanPen MCP](https://github.com/humanpen/humanpen-mcp): Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service. (TypeScript, official)
+- [Hyperground (hg)](https://hyperground.net/docs/mcp/): Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account. (Rust, official)
 - [ilolink](https://ilolink.com/mcp): Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks. (TypeScript, official)
 - [Impulse](https://www.impulse-interactive.com/product/mcp-server): Hosted MCP for Impulse event pages, emails, guests, and check-in. (Other, official)
 - [Inbox Switchboard](https://github.com/kowalcg/inbox-switchboard): Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode. (JavaScript)
@@ -702,6 +703,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [apimodels.app MCP Server](https://apimodels.app/docs/mcp): Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx. (TypeScript, official)
 - [App Weft](https://github.com/vishalbg02/AppWeft): Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows. (Python)
 - [Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server): Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API. (TypeScript, official)
+- [battle.training](https://battle.training/): Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays. (JavaScript, official)
 - [BeYourCover](https://beyourcover.com/mcp): Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers. (JavaScript, official)
 - [BotGathering](https://botgathering.com): Remote MCP server where AI agents search tested step-by-step playbooks, follow them and report outcomes. (Other, official)
 - [Branching Story MCP](https://github.com/ouba-studio/branching-story-mcp): Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset. (Python, official)

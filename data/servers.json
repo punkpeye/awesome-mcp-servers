@@ -36020,5 +36020,32 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "battle.training",
+    "url": "https://battle.training/",
+    "description": "Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Euler's Identity, LLC",
+    "tags": [
+      "ai-agents",
+      "coding-agents",
+      "games",
+      "benchmark",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.battle.training/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
