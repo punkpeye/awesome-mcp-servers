@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dreamarkinc-remembrance-skills-5b26f3b6",
+  "source": {
+    "issue": 10174,
+    "projectUrl": "https://github.com/DreamArkInc/remembrance-skills"
+  },
+  "links": {
+    "endpoint": "https://remembrance.dev/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ]
+}
