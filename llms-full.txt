@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1544 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1545 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6853,6 +6853,20 @@ Two-way SMS bridge for coding agents: the agent texts you when it finishes or is
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.campfiresms.com/mcp
+
+### Can
+
+Local-first infinite canvas for macOS and web with an official MCP server for creating boards, reading selected cards, editing notes, and building mind maps and flowcharts.
+
+- URL: https://can.zeeland.studio/mcp
+- Language: TypeScript
+- Provider: Foundria
+- Official: yes
+- Tags: canvas, mind-map, notes, local-first, stdio
+- Category: Communication and Productivity
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Carbon
 

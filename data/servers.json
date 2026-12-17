@@ -37271,5 +37271,28 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "Can",
+    "url": "https://can.zeeland.studio/mcp",
+    "description": "Local-first infinite canvas for macOS and web with an official MCP server for creating boards, reading selected cards, editing notes, and building mind maps and flowcharts.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Foundria",
+    "tags": [
+      "canvas",
+      "mind-map",
+      "notes",
+      "local-first",
+      "stdio"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
