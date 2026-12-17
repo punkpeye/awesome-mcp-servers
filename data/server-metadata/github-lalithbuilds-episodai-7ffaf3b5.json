@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lalithbuilds-episodai-7ffaf3b5",
+  "source": {
+    "issue": 9096,
+    "projectUrl": "https://github.com/lalithbuilds/episodai"
+  },
+  "links": {
+    "homepage": "https://lalithbuilds.github.io/episodai/"
+  },
+  "install": {
+    "commands": [
+      "uvx --from episodai episodai-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT",
+  "community": {
+    "maintainedBy": [
+      "@lalithbuilds"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claimed by @lalithbuilds in #9096; this claim is separate from independent TensorBlock verification."
+    ]
+  }
+}
