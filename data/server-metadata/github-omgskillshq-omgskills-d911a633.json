@@ -1,0 +1,59 @@
+{
+  "id": "github-omgskillshq-omgskills-d911a633",
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "license": "MIT",
+  "links": {
+    "repo": "https://github.com/omgskillshq/omgskills",
+    "docs": "https://omgskills.com/developers/",
+    "homepage": "https://omgskills.com",
+    "endpoint": "https://omgskills.com/mcp"
+  },
+  "tools": {
+    "count": 9,
+    "names": [
+      "search_skills",
+      "get_skill",
+      "get_skills",
+      "list_trending",
+      "list_gold_basket",
+      "list_by_author",
+      "related_skills",
+      "get_install_plan",
+      "get_skill_content"
+    ],
+    "source": "self_reported"
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by the project owner. Maintainer declared in https://github.com/omgskillshq/omgskills/blob/main/glama.json. The MIT license covers the MCP server in mcp/."
+    ]
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "community": {
+    "maintainedBy": [
+      "@jonslimak"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "description": "Search an open library of 3,700+ agent skills (SKILL.md) for Claude Code and Codex, and get commit-pinned install plans that check each SKILL.md against the catalog hash. Hosted, read-only, no sign-in.",
+  "source": {
+    "projectUrl": "https://github.com/omgskillshq/omgskills"
+  }
+}
