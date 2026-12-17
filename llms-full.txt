@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1539 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1540 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13989,6 +13989,23 @@ NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.puckapi.com/mcp
+
+### Pulsix Intelligence
+
+Research US property ownership, sales, permits, assessments and hazard exposure using dated public records.
+
+- URL: https://pulsixintelligence.ai/docs/mcp
+- Language: Python
+- Provider: Zebrix Group Inc
+- Official: yes
+- Tags: real-estate, property-data, public-records, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/Zebrix-Group/pulsix-intelligence-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://mcp.pulsixai.io/mcp
 
 ### Pulsix Sequence
 
