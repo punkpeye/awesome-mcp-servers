@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alex09x-prod-code-4848bdd7",
+  "source": {
+    "issue": 10096,
+    "projectUrl": "https://github.com/alex09x/prod-code"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "The local client uses stdio. The SSH setup uses your existing SSH credentials to reach the build host."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "MIT OR Apache-2.0"
+}
