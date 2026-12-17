@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1492-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,9 +51,9 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (70)
+- [Security and Identity](#security-and-identity) (71)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
-- [Utilities and Examples](#utilities-and-examples) (79)
+- [Utilities and Examples](#utilities-and-examples) (80)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
 <a id="official-and-reference"></a>
@@ -3030,6 +3030,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `cooking` `unit-converter` `recipes` `baking`
 - **[Inkspira](https://inkspira.de/tattoo-generator/)** `Official` `JavaScript` — Plan a tattoo with style and placement options, prefilled generator links, actual-size 3 cm and 5 cm print samples, and a photo placement preview. ([source](https://github.com/TJLDC/inkspira-mcp))  
   `tattoo` `design` `printables` `remote`
+- **[Korean Romanize](https://korean-romanize.pages.dev/home)** `Other` — Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.  
+  `korean` `romanization` `hangul` `translation` `remote`
 - **[LFG Atlas](https://lfgatlas.pages.dev/developers/)** `Official` `Other` — Find LFG groups for 110 games, official game news, live player counts and what's hot.  
   `gaming` `lfg` `news` `remote`
 - **[Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp)** `Official` `Other` — Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.  

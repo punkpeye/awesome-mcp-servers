@@ -16911,6 +16911,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Korean Romanize",
+    "url": "https://korean-romanize.pages.dev/home",
+    "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "korean",
+      "romanization",
+      "hangul",
+      "translation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://korean-romanize.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
