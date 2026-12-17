@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-brandfetch-brandfetch-mcp-server-100fec33",
+  "source": {
+    "issue": 10145,
+    "projectUrl": "https://github.com/Brandfetch/brandfetch-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.brandfetch.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Kiro",
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "MIT"
+}
