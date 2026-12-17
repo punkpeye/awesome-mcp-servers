@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sagox-readme-visual-skill-5dbdd87f",
+  "source": {
+    "issue": 10346,
+    "projectUrl": "https://github.com/sagox/readme-visual-skill"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "```json { \"mcpServers\": { \"readme-visual-skill\": { \"command\": \"readme-visual-skill\", \"args\": [\"mcp\"] } } } ```"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}
