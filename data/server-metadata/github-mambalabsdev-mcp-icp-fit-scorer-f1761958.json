@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-icp-fit-scorer-f1761958",
+  "source": {
+    "issue": 10182,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-icp-fit-scorer"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-icp-fit-scorer"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
