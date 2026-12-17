@@ -37090,5 +37090,32 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "Jobs Every Hour",
+    "url": "https://github.com/Simba0315/jobseveryhour-mcp",
+    "description": "Free hosted server to search about 850,000 open jobs read directly from employers' career pages, filtered by keywords, location and remote, and to fetch full job details with the employer's apply link.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Jobs Every Hour",
+    "tags": [
+      "jobs",
+      "job-search",
+      "recruiting",
+      "careers",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://jobseveryhour.com/mcp"
+    },
+    "repository": "https://github.com/Simba0315/jobseveryhour-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]

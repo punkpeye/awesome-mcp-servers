@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1537-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1538-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (325)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (326)
 - [Utilities and Examples](#utilities-and-examples) (81)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2699,6 +2699,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `japan` `osaka` `fieldwork` `footfall-counts` `archive-research`
 - **[Jet Cab AMS](https://www.jetcabams.nl/llms.txt)** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.  
   `travel` `taxi` `booking` `remote`
+- **[Jobs Every Hour](https://github.com/Simba0315/jobseveryhour-mcp)** `Official` `JavaScript` — Free hosted server to search about 850,000 open jobs read directly from employers' career pages, filtered by keywords, location and remote, and to fetch full job details with the employer's apply link.  
+  `jobs` `job-search` `recruiting` `careers` `remote`
 - **[JobsPipe](https://github.com/jobspipe/mcp)** `Official` `Other` — Search live job postings from 30+ ATS feeds and job boards in one normalized schema, filter by location, salary, seniority, skills and visa stance, and save searches as alerts.  
   `jobs` `hiring` `job-postings` `remote` `oauth`
 - **[Judaica Finder](https://judaicafinder.com/mcp)** `JavaScript` — Remote read-only server for searching Judaica and Jewish gifts on AliExpress with prices for the delivery country and labels for what a listing cannot prove, plus search and full text of the site's buying guides. ([source](https://github.com/skazi1976/judaica-finder))  
