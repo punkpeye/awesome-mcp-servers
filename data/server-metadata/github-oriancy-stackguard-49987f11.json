@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oriancy-stackguard-49987f11",
+  "source": {
+    "issue": 10105,
+    "projectUrl": "https://github.com/oriancy/stackguard"
+  },
+  "install": {
+    "commands": [
+      "npx -y @oriancy/stackguard@0.3.4 --mcp"
+    ],
+    "env": [
+      "STACKGUARD_LICENSE_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
