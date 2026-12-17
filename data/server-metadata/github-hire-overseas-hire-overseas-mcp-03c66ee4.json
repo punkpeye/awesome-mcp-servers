@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hire-overseas-hire-overseas-mcp-03c66ee4",
+  "source": {
+    "issue": 10309,
+    "projectUrl": "https://github.com/Hire-Overseas/hire-overseas-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.hireoverseas.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI",
+    "VS Code",
+    "Codex",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}
