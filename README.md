@@ -782,6 +782,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `documents` `docs` `productivity` `remote` `api-key`
 - **[Audo](https://audo.ai/docs/mcp)** `Official` `TypeScript` — Audio and video creation and editing tools for AI agents: speech generation, voice cloning and changing, cleanup, transcription, and captions. ([source](https://github.com/audo-ai/audo-mcp))  
   `audio` `video` `transcription` `editing`
+- **[FlashSlides MCP](https://flashslides.com/developers)** `Official` `JavaScript` — Remote Streamable HTTP MCP server (`https://flashslides.com/mcp`) for generating and exporting editable PowerPoint (PPTX), PDF, and Word slide decks from topics, URLs, or YouTube transcripts.
+  `presentations` `powerpoint` `pptx` `documents` `remote` `api-key`
 - **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi)** `Official` `TypeScript` — Publish HTML pages, Markdown, static sites, files, JSON and key-value data to free temporary HTTPS links with no signup or API key; content expires after a set TTL.  
   `hosting` `html` `markdown` `file-sharing` `remote`
 - **[Bridgerator](https://bridgerator.com)** `JavaScript` — Lets ChatGPT, Claude and other AI apps read and edit files, search folders and run PowerShell on your own Windows PC through an outbound-only relay, limited to folders you allow. ([source](https://github.com/s-lexer/Bridgerator))  
