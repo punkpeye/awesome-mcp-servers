@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-flatlogic-cadground-ce7a1d10",
+  "source": {
+    "issue": 10256,
+    "projectUrl": "https://github.com/flatlogic/cadground"
+  },
+  "install": {
+    "commands": [
+      "npx cadground@latest",
+      "npx --yes cadground@latest mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "GPL-3.0-only"
+}
