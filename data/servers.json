@@ -19044,6 +19044,7 @@
     "official": true,
     "repository": "https://github.com/usenetstate/statsnet-mcp"
   },
+  {"name": "Card Weather", "url": "https://cardweather.com/developers.html", "description": "Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes.", "category": "finance-commerce-and-business-apps", "language": "Other", "provider": "Zveno", "tags": ["crypto", "cards", "fintech", "remote"], "official": true, "repository": "https://github.com/hello-zveno/card-weather-mcp", "pricing": "free", "transport": ["streamable-http"], "endpoints": {"streamableHttp": "https://mcp.cardweather.com"}, "auth": ["none"]},
   {
     "name": "Stripe MCP Server",
     "url": "https://github.com/stripe/agent-toolkit",
