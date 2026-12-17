@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1538-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1539-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (211)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (213)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (214)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (326)
@@ -2068,6 +2068,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `geospatial` `location-intelligence` `demographics` `remote` `oauth`
 - **[PuckAPI](https://puckapi.com)** `Official` `JavaScript` — NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and junior leagues, standings and sportsbook odds history. ([source](https://github.com/PuckAPI/mcp))  
   `nhl` `hockey` `sports` `play-by-play` `remote`
+- **[Pulsix Sequence](https://pulsixsequence.ai/mcp)** `Official` `Python` — Trace HVAC service history to building documents, compare electricity intervals and draft maintenance proposals for review. ([source](https://github.com/Zebrix-Group/pulsix-sequence-mcp))  
+  `building-automation` `facilities-management` `energy` `remote`
 - **[QuestionPunk](https://www.questionpunk.com/features/mcp-server)** `Official` `TypeScript` — Create, edit and publish surveys and AI-moderated interviews, then read responses and reports through a hosted MCP server.  
   `surveys` `research` `interviews` `remote`
 - **[RankBrain AI](https://access.rankbrain.app/mcphq)** `Official` `TypeScript` — Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.  
