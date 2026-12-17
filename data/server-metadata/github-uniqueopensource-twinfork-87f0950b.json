@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-uniqueopensource-twinfork-87f0950b",
+  "source": {
+    "issue": 10358,
+    "projectUrl": "https://github.com/uniqueopensource/TwinFork"
+  },
+  "install": {
+    "commands": [
+      "docker run --rm -i ghcr.io/uniqueopensource/twinfork:0.1.0 mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients with local stdio support"
+  ],
+  "license": "MIT"
+}
