@@ -37345,5 +37345,104 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "AgentRoute",
+    "url": "https://route.monis.dpdns.org",
+    "description": "Non-custodial multi-chain DEX swap and cross-chain bridge routing MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, and Solana.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Moni Suite",
+    "tags": [
+      "defi",
+      "swaps",
+      "bridges",
+      "solana",
+      "evm"
+    ],
+    "official": false,
+    "repository": "https://github.com/adityawirawan002/agentroute",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "moni-agentroute-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://route.monis.dpdns.org/mcp"
+    }
+  },
+  {
+    "name": "SOLQUANT-402",
+    "url": "https://x402.monis.dpdns.org",
+    "description": "Dual-chain Base and Solana USDC x402 quantitative intelligence MCP server for token safety verdicts, smart-money flow, perps hedging, and PM-AMM pricing.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Moni Suite",
+    "tags": [
+      "x402",
+      "solana",
+      "base",
+      "defi",
+      "quant"
+    ],
+    "official": false,
+    "repository": "https://github.com/adityawirawan002/solquant-402",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "solquant-402-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402.monis.dpdns.org/mcp"
+    }
+  },
+  {
+    "name": "Moni Watch Cloud",
+    "url": "https://monitor.monis.dpdns.org",
+    "description": "Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Moni Suite",
+    "tags": [
+      "devops",
+      "webhooks",
+      "monitoring",
+      "http",
+      "dns"
+    ],
+    "official": false,
+    "repository": "https://github.com/adityawirawan002/moni-watch-action",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "moni-watch-cli"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://monitor.monis.dpdns.org/mcp"
+    }
   }
 ]

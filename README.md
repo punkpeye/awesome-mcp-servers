@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1547-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1550-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (163)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (164)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (167)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (327)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (329)
 - [Utilities and Examples](#utilities-and-examples) (82)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -340,6 +340,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `mobile` `ios` `android` `faq` `remote`
 - **[Moltline Studio](https://github.com/GarphenGate/moltline-mcp)** `Official` `Python` — 22 hosted MCP servers: code review, MCP config audits, SKILL.md linting and OR-Tools solvers; 110 tools need no API key.  
   `code-review` `mcp-governance` `skill-md` `remote`
+- **[Moni Watch Cloud](https://monitor.monis.dpdns.org)** `JavaScript` — Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff. ([source](https://github.com/adityawirawan002/moni-watch-action))  
+  `devops` `webhooks` `monitoring` `http` `dns`
 - **[n8n Preflight](https://github.com/haechiwood/mcp-n8n-preflight)** `Python` — Offline, read-only lint for exported n8n workflow JSON files: run-time failure patterns, secrets and credential IDs left in before sharing, and n8n Creator Hub template checks.  
   `n8n` `lint` `workflow-automation` `secrets`
 - **[NAIF Gravity](https://naifgravity.com)** `Official` `Other` — Hosted MCP diagnostics for API authentication, webhooks, and AI-agent integration failures, with bounded repair workflows based on sanitized evidence; free triage and optional paid repairs.  
@@ -2423,6 +2425,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `interviews` `jobs` `hiring` `read-only` `remote`
 - **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)** `Official` `TypeScript` — Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing.  
   `payments` `agent-payments` `local-stdio` `macos`
+- **[AgentRoute](https://route.monis.dpdns.org)** `JavaScript` — Non-custodial multi-chain DEX swap and cross-chain bridge routing MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, and Solana. ([source](https://github.com/adityawirawan002/agentroute))  
+  `defi` `swaps` `bridges` `solana` `evm`
 - **[AgentServices](https://github.com/vbkotecha/agentservices-api)** `Python` — Paid API platform for AI agents — crypto prices, DeFi yields, market indicators, dispute resolution, and on-chain analytics via x402 micropayments.  
   `crypto` `defi` `x402` `mcp` `agents`
 - **[agosint](https://agosint.shveik.dev)** `Official` `Go` — Company and domain due diligence for AI agents: legal entity from official registers, LEI, EU VAT, sanctions lists (OFAC, EU, UK) and domain checks, every answer signed. Pay per call in stablecoins with x402 or MPP, no account.  
@@ -2945,6 +2949,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `prediction-markets` `polymarket` `hyperliquid` `trading` `remote`
 - **[SoChain](https://sochain.com/docs)** `Official` `Other` — Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fee estimates. Lookups work without an API key; a key raises the limits.  
   `bitcoin` `litecoin` `dogecoin` `zcash` `blockchain`
+- **[SOLQUANT-402](https://x402.monis.dpdns.org)** `JavaScript` — Dual-chain Base and Solana USDC x402 quantitative intelligence MCP server for token safety verdicts, smart-money flow, perps hedging, and PM-AMM pricing. ([source](https://github.com/adityawirawan002/solquant-402))  
+  `x402` `solana` `base` `defi` `quant`
 - **[SONAR KYB](https://github.com/Ivanolegvak/getsonar-mcp)** `Official` `Python` — KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding.  
   `kyb` `due-diligence` `sanctions` `company-data` `remote`
 - **[Sovereign Tariff Fleet](https://tariff.fastmesh.dev/mcp)** `Python` — Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts. ([source](https://github.com/pjrpjr/sovereign-tariff-fleet))  
