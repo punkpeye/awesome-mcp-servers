@@ -20712,6 +20712,36 @@
     ]
   },
   {
+    "name": "NetAPI",
+    "url": "https://netapi.com/help/mcp/",
+    "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "NetAPI",
+    "tags": [
+      "domains",
+      "threat-intelligence",
+      "osint",
+      "dns",
+      "reverse-ip"
+    ],
+    "official": true,
+    "repository": "https://github.com/coderockers/netapi-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.netapi.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Wellness Project",
     "url": "https://github.com/turnnoblindeye/wellness-project-mcp",
     "description": "Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.",
