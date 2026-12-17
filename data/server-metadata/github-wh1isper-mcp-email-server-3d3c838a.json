@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wh1isper-mcp-email-server-3d3c838a",
+  "source": {
+    "projectUrl": "https://github.com/Wh1isper/mcp-email-server"
+  },
+  "links": {
+    "docs": "https://mcp-email-server.wh1isper.top/"
+  },
+  "install": {
+    "commands": ["uvx mcp-email-server@latest stdio"]
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "The local stdio connection needs no MCP authentication. Configure email accounts and their credentials separately with `uvx mcp-email-server@latest ui`."
+    ]
+  },
+  "license": "BSD-3-Clause"
+}
