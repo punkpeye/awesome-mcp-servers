@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-terry71666-163-mail-codex-66c7f02d",
+  "source": {
+    "issue": 10498,
+    "projectUrl": "https://github.com/terry71666/163-mail-codex"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Codex (Windows x64)"
+  ]
+}
