@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1512 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1513 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -134,6 +134,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Kubernetes MCP Server](https://github.com/Flux159/mcp-server-kubernetes): Operate Kubernetes clusters with kubectl-style MCP tools. (TypeScript)
 - [Laravel Logs MCP](https://github.com/prajwal89/laravel-logs-mcp): Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP. (PHP)
 - [Latchkey](https://latchkey.dev/documentation/connect-your-ai-agent): Official hosted MCP server for Latchkey's self-healing GitHub Actions runners: failure bundles with root cause and logs, run status, workflow dispatch, and one-off commands on fresh ephemeral runners. (Other, official)
+- [Layer Guard](https://github.com/ztxtech/layer-guard): Checks a new file's path against project category rules before writing, suggests an allowed folder, and issues ten-minute receipts; enforcement requires a host that runs the pre-write hook. (Python, official)
 - [Linear MCP Server](https://linear.app/docs/mcp): Create and manage Linear issues, projects, and team workflows. (TypeScript, official)
 - [link-check-lite](https://github.com/tidybytetools/link-check-lite): Checks a list of web links and reports each status code, final URL and redirect chain. (Python)
 - [llms.txt Checker](https://apify.com/apifmcpfactory/llms-txt-checker): Audit llms.txt, AI crawler rules and sitemap presence; get a score and concrete fixes. (Other)

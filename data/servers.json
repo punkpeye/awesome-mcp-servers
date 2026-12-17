@@ -36377,5 +36377,29 @@
       "none"
     ],
     "verified": "2026-12-17"
+  },
+  {
+    "name": "Layer Guard",
+    "url": "https://github.com/ztxtech/layer-guard",
+    "description": "Checks a new file's path against project category rules before writing, suggests an allowed folder, and issues ten-minute receipts; enforcement requires a host that runs the pre-write hook.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "ztxtech",
+    "tags": [
+      "coding-agents",
+      "file-placement",
+      "guardrails",
+      "local"
+    ],
+    "official": true,
+    "repository": "https://github.com/ztxtech/layer-guard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
