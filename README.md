@@ -457,7 +457,7 @@ Data Platforms for data integration, transformation and pipeline orchestration.
 
 ### 💻 <a name="developer-tools"></a>Developer Tools
 
-- [TnT - LocalizationPro](https://github.com/Baldarello/localization-pro) - Translation management MCP for AI agents: projects, locales, git-like branches, commits, public marketplace. Remote: https://localizationpro-api.tnl.one/api/v1/mcp
+- [Baldarello/localization-pro](https://github.com/Baldarello/localization-pro) 📇 ☁️ - TnT: translation management MCP for AI agents (projects, locales, git-like branches, commits, public marketplace). Remote: https://localizationpro-api.tnl.one/api/v1/mcp [![Glama score](https://glama.ai/mcp/connectors/io.github.drakonkat/tnt-localizationpro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drakonkat/tnt-localizationpro)
 Tools and integrations that enhance the development workflow and environment management.
 
 - [21st-dev/Magic-MCP](https://github.com/21st-dev/magic-mcp) - Create crafted UI components inspired by the best 21st.dev design engineers.
