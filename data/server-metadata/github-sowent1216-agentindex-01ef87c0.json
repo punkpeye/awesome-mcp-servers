@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sowent1216-agentindex-01ef87c0",
+  "source": {
+    "issue": 10283,
+    "projectUrl": "https://github.com/sowent1216/agentindex"
+  },
+  "links": {
+    "endpoint": "https://agentindex.singingcob512.chatgpt.site/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT (tested via connected app)"
+  ],
+  "license": "Unknown"
+}
