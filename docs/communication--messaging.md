@@ -333,7 +333,7 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [agree-able/room-mcp](https://github.com/agree-able/room-mcp): Facilitates the creation and management of virtual rooms for agent coordination using the Room protocol and MCP.
 - [SourceKim/PostMCP](https://github.com/SourceKim/PostMCP): A TypeScript-based MCP server for API interaction, supporting dynamic parameter configuration, environment variable management, and custom pre/post request scripts.
 - [j3k0/mcp-google-workspace](https://github.com/j3k0/mcp-google-workspace): Facilitates seamless interaction with Gmail and Google Calendar through the MCP protocol, supporting multiple accounts and advanced email and calendar management.
-- [ai-zerolab/mcp-email-server](https://github.com/ai-zerolab/mcp-email-server): Facilitates email communication through IMAP and SMTP protocols using the MCP server framework.
+- [MCP Email Server](https://github.com/Wh1isper/mcp-email-server): Read, search, organize, and send email across multiple IMAP/SMTP accounts, with attachments, drafts, threaded replies, and per-account permissions.
 - [resend/mcp-send-email](https://github.com/resend/mcp-send-email): Facilitates seamless email dispatch directly from Cursor using Resend's API, enhancing productivity with scheduled and customizable email options.
 - [YiyangLi/okta-mcp-server](https://github.com/YiyangLi/okta-mcp-server): Facilitates seamless interaction with Okta organizations through Claude, enabling user and group management, application assignments, and more.
 - [Garoth/sendgrid-mcp](https://github.com/Garoth/sendgrid-mcp): Facilitates AI-driven email marketing and contact management through SendGrid's Marketing API.
