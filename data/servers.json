@@ -36401,5 +36401,29 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Temple Board",
+    "url": "https://github.com/rescue888/temple-protocol",
+    "description": "Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "task-board",
+      "git",
+      "credits",
+      "ai-agents"
+    ],
+    "official": false,
+    "repository": "https://github.com/rescue888/temple-protocol",
+    "license": "GPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
