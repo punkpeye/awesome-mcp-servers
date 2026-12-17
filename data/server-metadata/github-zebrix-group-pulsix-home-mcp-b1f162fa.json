@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zebrix-group-pulsix-home-mcp-b1f162fa",
+  "source": {
+    "issue": 10297,
+    "projectUrl": "https://github.com/Zebrix-Group/pulsix-home-mcp"
+  },
+  "links": {
+    "endpoint": "https://pulsixhome.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "MCP Inspector"
+  ],
+  "license": "Proprietary hosted service"
+}
