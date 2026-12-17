@@ -1481,6 +1481,7 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [croc100/Litescope](https://github.com/croc100/Litescope) [![Litescope MCP server](https://glama.ai/mcp/servers/croc100/Litescope/badges/score.svg)](https://glama.ai/mcp/servers/croc100/Litescope) 🏎️ 🏠 ☁️ - Operations toolchain for SQLite, Cloudflare D1 and Turso: inspect, diff, migrate, monitor, back up and repair databases. Read-only by default.
 
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine) [![gulmezeren2-byte/erp-report-engine MCP server](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine/badges/score.svg)](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine) 🐍 🏠 - Read-only access to ERP SQL databases (Logo Tiger, Netsis, Mikro) through canonical entities like orders, with a guard that blocks side-effecting statements.
+- [madireis/awesome-schema-md](https://github.com/madireis/awesome-schema-md) [![madireis/awesome-schema-md MCP server](https://glama.ai/mcp/servers/madireis/awesome-schema-md/badges/score.svg)](https://glama.ai/mcp/servers/madireis/awesome-schema-md) 📇 🏠 🍎 🪟 🐧 - Zero-dependency server serving 24 production PostgreSQL 16+ SCHEMA.md blueprints (50 tables, 80 indexes) with concurrency invariants and zero-downtime migration rules.
 ### 📊 <a name="data-platforms"></a>Data Platforms
 
 Data Platforms for data integration, transformation and pipeline orchestration.
