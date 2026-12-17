@@ -35899,5 +35899,28 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "FinContext MCP",
+    "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+    "description": "Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "finance",
+      "accounting",
+      "cash-flow",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/alterfo/fincontext-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
   }
 ]

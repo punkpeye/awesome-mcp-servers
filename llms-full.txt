@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1492 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1495 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17244,6 +17244,21 @@ Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamen
 - Auth: oauth
 - Streamable HTTP endpoint: https://enterprise.fincept.in/mcp
 
+### FinContext MCP
+
+Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.
+
+- URL: https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/
+- Language: JavaScript
+- Provider: Community
+- Official: no
+- Tags: finance, accounting, cash-flow, banking
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alterfo/fincontext-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp
+
 ### Finder Jobs
 
 Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France, Belgium, Switzerland, Sweden and Indonesia. Free, read-only, no auth.
@@ -20554,6 +20569,22 @@ Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON tr
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://computefirst.net/mcp
+
+### cv.cm
+
+Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.
+
+- URL: https://cv.cm/en/api/
+- Language: TypeScript
+- Provider: cv.cm
+- Official: yes
+- Tags: datasets, rankings, browser-tools, search, remote
+- Category: Utilities and Examples
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://cv.cm/mcp
 
 ### DankMachine
 
