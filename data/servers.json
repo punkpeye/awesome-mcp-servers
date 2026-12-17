@@ -37294,5 +37294,30 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Cublet",
+    "url": "https://cublet.cc/mcp-disk-cleaner/",
+    "description": "Standalone MIT-licensed Rust MCP server for diagnosing macOS disk usage, System Data growth, APFS purgeable space, and safely reclaiming verified rebuildable caches.",
+    "category": "filesystems-and-documents",
+    "language": "Rust",
+    "provider": "Undertone0809",
+    "tags": [
+      "macos",
+      "disk-cleaner",
+      "apfs",
+      "cache",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/Undertone0809/Cublet",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
