@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tmlr-group-spatial-harness-5d9d3fb9",
+  "source": {
+    "issue": 9943,
+    "projectUrl": "https://github.com/tmlr-group/Spatial-Harness/tree/main/spatial_harness/examples/mcp_server"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "license": "Apache-2.0",
+  "community": {
+    "maintainedBy": [
+      "@Aboriginer"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claimed by @Aboriginer in #9943; this claim is separate from independent TensorBlock verification."
+    ]
+  }
+}
