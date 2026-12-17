@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-narkco-kang-dutybom-cli-2deee3a5",
+  "source": {
+    "issue": 10258,
+    "projectUrl": "https://github.com/narkco-kang/dutybom-cli"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?actors=dutybom/section232-bom-mcp"
+  },
+  "install": {
+    "commands": [
+      "python3 cli/dutybom_cli.py section232 --sku SPKR-01 --wco-hs6 851822 --steel-g 45 --aluminum-g 110 --copper-g 25 --non-metal-g 720 --packaging-g 400 --customs-value-usd 48 --rate-pct 25",
+      "python3 cli/dutybom_cli.py eu-uhf --csv samples/sample_eu_orders.csv --period-days 7"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Codex",
+    "n8n",
+    "custom MCP clients"
+  ],
+  "license": "MIT"
+}
