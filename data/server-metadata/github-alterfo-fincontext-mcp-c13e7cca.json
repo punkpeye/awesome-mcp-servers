@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alterfo-fincontext-mcp-c13e7cca",
+  "source": {
+    "issue": 10490,
+    "projectUrl": "https://github.com/alterfo/fincontext-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "other MCP streamable-HTTP clients"
+  ],
+  "license": "proprietary, source public for audit"
+}
