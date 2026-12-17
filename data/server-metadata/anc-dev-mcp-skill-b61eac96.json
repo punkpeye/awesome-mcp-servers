@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "anc-dev-mcp-skill-b61eac96",
+  "source": {
+    "issue": 10486,
+    "projectUrl": "https://anc.dev/mcp-skill"
+  },
+  "links": {
+    "endpoint": "https://anc.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT (code); the spec text is CC BY 4.0"
+}
