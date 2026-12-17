@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zebrix-group-pulsix-intelligence-mcp-77d5ce69",
+  "source": {
+    "issue": 10315,
+    "projectUrl": "https://github.com/Zebrix-Group/pulsix-intelligence-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.pulsixai.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "ChatGPT (curated connector)",
+    "MCP clients supporting Streamable HTTP"
+  ],
+  "license": "Proprietary hosted service"
+}
