@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gridrocket-dev-connect-ede3abe1",
+  "source": {
+    "projectUrl": "https://gridrocket.dev/connect"
+  },
+  "links": {
+    "docs": "https://gridrocket.dev/connect",
+    "homepage": "https://gridrocket.dev",
+    "endpoint": "https://gridrocket.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --scope user --transport http gridrocket https://gridrocket.dev/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with a GridRocket account."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
