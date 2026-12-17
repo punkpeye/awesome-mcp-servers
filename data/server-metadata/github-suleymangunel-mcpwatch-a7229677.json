@@ -1,5 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
+  "links": { "repo": "https://github.com/suleymangunel/MCPWatch", "homepage": "https://suleymangunel.github.io/MCPWatch/install/" },
   "clients": [
     "Claude Code",
     "Claude Desktop",
