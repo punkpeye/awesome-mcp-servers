@@ -17287,6 +17287,28 @@
     ]
   },
   {
+    "name": "Agent Team MCP",
+    "url": "https://github.com/zorizavod/agent-team-mcp",
+    "description": "Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "zorizavod",
+    "tags": [
+      "agents",
+      "skills",
+      "templates"
+    ],
+    "official": false,
+    "repository": "https://github.com/zorizavod/agent-team-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Robot Speed",
     "url": "https://github.com/robot-speed/mcp",
     "description": "SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.",

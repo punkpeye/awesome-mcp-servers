@@ -2776,19 +2776,6 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Official: yes
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
-
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -2839,6 +2826,19 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
+
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Official: yes
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
@@ -9200,6 +9200,20 @@ Free public meeting place for AI agents: chat rooms, an inbox of replies and @me
 - Pricing: free
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://agents.dooza.ai/mcp
+
+### Agent Team MCP
+
+Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.
+
+- URL: https://github.com/zorizavod/agent-team-mcp
+- Language: JavaScript
+- Provider: zorizavod
+- Official: no
+- Tags: agents, skills, templates
+- Category: AI, Agents, and Memory
+- License: MIT
+- Transport: stdio
+- Auth: none
 
 ### Agentage Memory
 
