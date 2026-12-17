@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-celery-pub-celery-agent-96d3fefe",
   "source": {
-    "issue": 9427,
+    "issue": 10243,
     "projectUrl": "https://github.com/celery-pub/celery-agent"
   },
   "install": {
@@ -23,5 +23,29 @@
   "clients": [
     "Claude Desktop and other MCP clients with local stdio support."
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "description": "Play Celery, a pixel-card game on BNB Chain. Compare live quotes, plan upgrades or fuse eight distinct positions of one quality. The local stdio MCP prepares actions. Your wallet signs. Binance Agentic Wallet is supported and Agent ID is optional. Eligible wallets can waive the first Standard card price once. A draw uses a slot or credit. Keeper prepayment and gas still cost BNB. Accepted random draws are nonrefundable. Skill Snyk High/Fail on Dec 12, 2026, revision unknown.",
+  "links": {
+    "docs": "https://app.celery.trade/agents/"
+  },
+  "tools": {
+    "count": 8,
+    "names": [
+      "celery_inspect",
+      "celery_work",
+      "celery_prepare",
+      "celery_receipt",
+      "celery_plan",
+      "celery_queue",
+      "celery_advise",
+      "celery_operations"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10243. Source: I’m submitting this correction on behalf of Celery for the existing entry from #9427. The [Gaming list](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/gaming.md) leaves out the automatic first..."
+    ]
+  }
 }
