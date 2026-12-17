@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bingwalls-bingwalls-mcp-1b3de35c",
+  "source": {
+    "issue": 10466,
+    "projectUrl": "https://github.com/bingwalls/bingwalls-mcp"
+  },
+  "links": {
+    "endpoint": "https://bingwalls.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP Registry: io.github.bingwalls/bingwalls-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}
