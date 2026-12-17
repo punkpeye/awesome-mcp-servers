@@ -37222,5 +37222,31 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "computer-use-mini",
+    "url": "https://github.com/joenayer/computer-use-mini",
+    "repository": "https://github.com/joenayer/computer-use-mini",
+    "description": "Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Rust",
+    "provider": "joenayer",
+    "tags": [
+      "browser-automation",
+      "computer-use",
+      "chrome-extension",
+      "desktop-automation",
+      "rust"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
