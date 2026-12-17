@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zaoseq-zaoseq-compute-skill-e23464fd",
+  "source": {
+    "issue": 10419,
+    "projectUrl": "https://github.com/ZaoSeq/ZaoSeq-Compute-Skill"
+  },
+  "links": {
+    "endpoint": "https://console.zaoseq.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "ZAOSEQ_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "claude.ai",
+    "Claude Code",
+    "ChatGPT developer mode",
+    "Codex"
+  ],
+  "license": "MIT"
+}
