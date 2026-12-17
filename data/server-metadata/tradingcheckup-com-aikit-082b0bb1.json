@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tradingcheckup-com-aikit-082b0bb1",
+  "source": {
+    "issue": 10311,
+    "projectUrl": "https://tradingcheckup.com/aikit/"
+  },
+  "links": {
+    "endpoint": "https://api.tradingcheckup.com/aikit/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any streamable-http MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
