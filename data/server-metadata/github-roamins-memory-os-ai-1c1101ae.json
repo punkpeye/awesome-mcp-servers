@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-roamins-memory-os-ai-1c1101ae",
+  "source": {
+    "issue": 10369,
+    "projectUrl": "https://github.com/RoaminS/Memory-os-ai"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Claude Desktop",
+    "Gemini CLI",
+    "Antigravity",
+    "Devin",
+    "Windsurf",
+    "Grok CLI",
+    "Zed"
+  ],
+  "license": "LGPL-3.0-or-later AND MIT"
+}
