@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-asyabodrova-droid-olkot-ec52a2eb",
+  "source": {
+    "issue": 10326,
+    "projectUrl": "https://github.com/asyabodrova-droid/olkot"
+  },
+  "links": {
+    "endpoint": "https://olkot.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP Python SDK 1.30.0 via Streamable HTTP and stdio"
+  ],
+  "license": "No license declared in the public adapter repository. The hosted service is free to use."
+}
