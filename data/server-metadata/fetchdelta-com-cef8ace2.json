@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fetchdelta-com-cef8ace2",
+  "source": {
+    "issue": 10247,
+    "projectUrl": "https://fetchdelta.com"
+  },
+  "links": {
+    "endpoint": "https://fetchdelta.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex CLI",
+    "FetchDelta MCP client"
+  ],
+  "license": "Proprietary (hosted server)"
+}
