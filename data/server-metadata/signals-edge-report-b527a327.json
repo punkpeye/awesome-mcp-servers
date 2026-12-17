@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "signals-edge-report-b527a327",
+  "source": {
+    "issue": 10270,
+    "projectUrl": "https://signals.edge.report"
+  },
+  "links": {
+    "endpoint": "https://signals.edge.report/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP config: {\"mcpServers\":{\"edge-signals\":{\"url\":\"https://signals.edge.report/mcp\"}}}"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "Claude Desktop",
+    "other Streamable HTTP MCP clients"
+  ],
+  "license": "unknown"
+}
