@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "appscend-ai-mcp-1180a65a",
+  "source": {
+    "issue": 10481,
+    "projectUrl": "https://appscend.ai/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.appscend.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx appscend agents",
+      "npx appscend"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "ChatGPT"
+  ],
+  "license": "Proprietary hosted service (plugin and skills: MIT, github.com/appscend-ai/appscend-plugin)"
+}
