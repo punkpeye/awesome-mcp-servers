@@ -321,7 +321,7 @@
 - [selvage-lab/selvage](https://github.com/selvage-lab/selvage) 🐍 🏠 - AST 기반 스마트 컨텍스트 추출 기능을 갖춘 LLM 기반 코드 리뷰 MCP 서버. Claude, GPT, Gemini 및 OpenRouter를 통한 20개 이상의 모델을 지원합니다.
 - [gofireflyio/firefly-mcp](https://github.com/gofireflyio/firefly-mcp) 🎖️ 📇 ☁️ - [Firefly](https://firefly.ai)를 사용하여 클라우드 리소스를 통합, 검색, 관리 및 코드화합니다.
 - [yWorks/mcp-typescribe](https://github.com/yWorks/mcp-typescribe) 📇 🏠 - 에이전트가 학습되지 않은 API로 작업할 수 있도록 타입스크립트 API 정보를 효율적으로 제공하는 MCP 서버
-- [wonseokchoi0709/spring-dev-mcp](https://github.com/wonseokchoi0709/spring-dev-mcp) ☕ 🏠 🍎 🪟 🐧 - 로컬 Spring Boot 디버깅용 무의존성 내장형 MCP 스타터 (Java 호출 위치 포함 N+1 SQL 탐지, 트랜잭션 활성 여부, 프로퍼티 최종 출처 추적).
+- [wonseokchoi0709/spring-dev-mcp](https://github.com/wonseokchoi0709/spring-dev-mcp) ☕ 🏠 🍎 🪟 🐧 - 로컬 Spring Boot 디버깅용 무의존성 내장형 MCP 스타터 (Java 호출 위치 포함 N+1 SQL 탐지, 트랜잭션 활성 여부, 프로퍼티 최종 출처 추적).[![spring-dev-mcp MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/wonseokchoi0709/spring-dev-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wonseokchoi0709/spring-dev-mcp)
 - [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) 📇 ☁️ 🏠 – Cursor AI 같은 코딩 에이전트를 강화하기 위해 설계된 프로그래밍 전용 작업 관리 시스템으로, 고급 작업 메모리, 자기 성찰, 의존성 관리 기능을 갖추고 있습니다. [ShrimpTaskManager](https://cjo4m06.github.io/mcp-shrimp-task-manager)
 - [axliupore/mcp-code-runner](https://github.com/axliupore/mcp-code-runner) 📇 🏠 - Docker를 통해 로컬로 코드를 실행하고 여러 프로그래밍 언어를 지원하는 MCP 서버입니다
 - [TencentEdgeOne/edgeone-pages-mcp](https://github.com/TencentEdgeOne/edgeone-pages-mcp) 📇 ☁️ - EdgeOne Pages에 HTML 콘텐츠를 배포하고 공개적으로 접근 가능한 URL을 얻기 위한 MCP 서비스입니다.
