@@ -36047,5 +36047,34 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "nophi.sh",
+    "url": "https://nophi.sh/en/ai-agents",
+    "description": "Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "nophi.sh",
+    "tags": [
+      "phishing",
+      "security-awareness",
+      "email-security",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/nophi-sh/nophish-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.nophi.sh/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
   }
 ]

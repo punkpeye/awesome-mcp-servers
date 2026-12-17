@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1500 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1501 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15230,6 +15230,22 @@ Hosted MCP server that checks Mexican RFCs (SAT, including the 69/69-B lists), C
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mexcheck.com/mcp
+
+### nophi.sh
+
+Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers.
+
+- URL: https://nophi.sh/en/ai-agents
+- Language: Python
+- Provider: nophi.sh
+- Official: yes
+- Tags: phishing, security-awareness, email-security, oauth, remote
+- Category: Security and Identity
+- Repository: https://github.com/nophi-sh/nophish-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth, api-key
+- Streamable HTTP endpoint: https://app.nophi.sh/mcp
 
 ### NPMScan
 
