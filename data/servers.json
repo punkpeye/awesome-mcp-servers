@@ -19104,7 +19104,32 @@
     "official": true,
     "repository": "https://github.com/usenetstate/statsnet-mcp"
   },
-  {"name": "Card Weather", "url": "https://cardweather.com/developers.html", "description": "Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes.", "category": "finance-commerce-and-business-apps", "language": "Other", "provider": "Zveno", "tags": ["crypto", "cards", "fintech", "remote"], "official": true, "repository": "https://github.com/hello-zveno/card-weather-mcp", "pricing": "free", "transport": ["streamable-http"], "endpoints": {"streamableHttp": "https://mcp.cardweather.com"}, "auth": ["none"]},
+  {
+    "name": "Card Weather",
+    "url": "https://cardweather.com/developers.html",
+    "description": "Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Zveno",
+    "tags": [
+      "crypto",
+      "cards",
+      "fintech",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/hello-zveno/card-weather-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.cardweather.com"
+    },
+    "auth": [
+      "none"
+    ]
+  },
   {
     "name": "Stripe MCP Server",
     "url": "https://github.com/stripe/agent-toolkit",
@@ -36485,6 +36510,585 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Page Finder and Extractor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-page-finder-extractor",
+    "description": "Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "page",
+      "finder",
+      "extractor",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-page-finder-extractor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-page-finder-extractor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Person Social Footprint Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-person-social-footprint-mapper",
+    "description": "Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "person",
+      "social",
+      "footprint",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-person-social-footprint-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-person-social-footprint-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Product Hunt Launches Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+    "description": "Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "product",
+      "hunt",
+      "launches",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-product-hunt-launches-feed"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Substack Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-substack-scraper",
+    "description": "Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "substack",
+      "scraper",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-substack-scraper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-substack-scraper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Wcag Accessibility Audit MCP",
+    "url": "https://github.com/mambalabsdev/mcp-wcag-accessibility-audit",
+    "description": "Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "wcag",
+      "accessibility",
+      "audit",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-wcag-accessibility-audit",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-wcag-accessibility-audit"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "LinkedIn Post Tracker and Comment Capture MCP",
+    "url": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture",
+    "description": "Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "linkedin",
+      "post",
+      "engager",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-linkedin-post-engager-capture"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Integration Marketplace Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper",
+    "description": "Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "integration",
+      "marketplace",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-integration-marketplace-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Company Social Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper",
+    "description": "Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "company",
+      "social",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-company-social-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Domain to LinkedIn URL Resolver MCP",
+    "url": "https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver",
+    "description": "Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "domain",
+      "linkedin",
+      "url",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-domain-to-linkedin-url-resolver"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "News Media Mention Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-news-media-mention-monitor",
+    "description": "Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "news",
+      "media",
+      "mention",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-news-media-mention-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-news-media-mention-monitor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Journalist Media List Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-journalist-media-list-builder",
+    "description": "Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "journalist",
+      "media",
+      "list",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-journalist-media-list-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-journalist-media-list-builder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Website Phrase Business Model Classifier MCP",
+    "url": "https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier",
+    "description": "Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "website",
+      "phrase",
+      "business",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-website-phrase-business-model-classifier"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Linkedin Jobs Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+    "description": "Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "linkedin",
+      "jobs",
+      "feed",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-linkedin-jobs-feed"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Shopify App Store Chrome Web Store Listings MCP",
+    "url": "https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
+    "description": "Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "shopify",
+      "app",
+      "store",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Brand Sponsor Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-brand-sponsor-finder",
+    "description": "Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "brand",
+      "sponsor",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-brand-sponsor-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-brand-sponsor-finder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "YouTube Channel Stats Extractor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor",
+    "description": "Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "youtube",
+      "channel",
+      "transcript",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-youtube-channel-transcript-extractor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Influencer Profile Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-profile-reader",
+    "description": "Creator handles or profile URLs in, one profile row out per creator.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "profile",
+      "reader",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-creator-profile-reader",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-profile-reader"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Local Business Lead Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-local-business-lead-builder",
+    "description": "Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "local",
+      "business",
+      "lead",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-local-business-lead-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-local-business-lead-builder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Person Linkedin URL Resolver MCP",
+    "url": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver",
+    "description": "Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "person",
+      "linkedin",
+      "url",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-person-linkedin-url-resolver"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Podcast Guest Host Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-podcast-guest-host-finder",
+    "description": "Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "podcast",
+      "guest",
+      "host",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-podcast-guest-host-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-podcast-guest-host-finder"
+    },
+    "auth": [
+      "api-key"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1514 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1537 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3023,6 +3023,22 @@ Remote MCP server that gives agents typed, tested functions for live websites su
 - Tags: web-data, websites, remote, agents
 - Category: Browsers, Search, and Web Automation
 
+### Brand Sponsor Finder MCP
+
+Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links.
+
+- URL: https://github.com/mambalabsdev/mcp-brand-sponsor-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: brand, sponsor, finder, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-brand-sponsor-finder
+
 ### Brave Search MCP Server
 
 Privacy-focused web and local search through the Brave Search API.
@@ -3264,6 +3280,22 @@ Read-only MCP server for the CodeTrendy startup discovery directory: search 682 
 - Auth: none
 - Streamable HTTP endpoint: https://codetrendy.com/api/mcp
 
+### Company Social Presence Mapper MCP
+
+Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON.
+
+- URL: https://github.com/mambalabsdev/mcp-company-social-presence-mapper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: company, social, presence, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-company-social-presence-mapper
+
 ### Compare the Cloud
 
 Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools.
@@ -3378,6 +3410,22 @@ AI search across the web, X (Twitter), Reddit, Hacker News, arXiv and Wikipedia,
 - Category: Browsers, Search, and Web Automation
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.desearch.ai/mcp
+
+### Domain to LinkedIn URL Resolver MCP
+
+Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets.
+
+- URL: https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: domain, linkedin, url, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-domain-to-linkedin-url-resolver
 
 ### easi.run
 
@@ -3717,6 +3765,54 @@ Hosted MCP servers on one Impact Relay API key: Search (web search, X search, an
 - Transport: streamable-http
 - Auth: api-key
 
+### Influencer Profile Scraper MCP
+
+Creator handles or profile URLs in, one profile row out per creator.
+
+- URL: https://github.com/mambalabsdev/mcp-creator-profile-reader
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: creator, profile, reader, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-creator-profile-reader
+
+### Integration Marketplace Presence Mapper MCP
+
+Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.
+
+- URL: https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: integration, marketplace, presence, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-integration-marketplace-presence-mapper
+
+### Journalist Media List Builder MCP
+
+Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof.
+
+- URL: https://github.com/mambalabsdev/mcp-journalist-media-list-builder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: journalist, media, list, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-journalist-media-list-builder
+
 ### Karma.Domains Expired Domains
 
 Hosted server to search expired, auction and backorder domains with SEO metrics, Wayback history and live WHOIS/DNS checks; OAuth or API key, Pro plan required.
@@ -3808,6 +3904,22 @@ Free hosted MCP that fetches one public page and checks it for one expected back
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.getlinkbunny.com/mcp
 
+### Linkedin Jobs Feed MCP
+
+Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.
+
+- URL: https://github.com/mambalabsdev/mcp-linkedin-jobs-feed
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: linkedin, jobs, feed, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-linkedin-jobs-feed
+
 ### LinkedIn Post Topic Review
 
 Review LinkedIn post leads with matching topics, original rank and direct source links.
@@ -3822,6 +3934,38 @@ Review LinkedIn post leads with matching topics, original rank and direct source
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review
+
+### LinkedIn Post Tracker and Comment Capture MCP
+
+Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date.
+
+- URL: https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: linkedin, post, engager, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-linkedin-post-engager-capture
+
+### Local Business Lead Builder MCP
+
+Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place.
+
+- URL: https://github.com/mambalabsdev/mcp-local-business-lead-builder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: local, business, lead, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-local-business-lead-builder
 
 ### looot
 
@@ -3986,6 +4130,22 @@ Find source-linked GDELT coverage and GOV.UK announcements with dates and covera
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence
 
+### News Media Mention Monitor MCP
+
+Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run.
+
+- URL: https://github.com/mambalabsdev/mcp-news-media-mention-monitor
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: news, media, mention, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-news-media-mention-monitor
+
 ### No Stairs Please
 
 Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.
@@ -3998,6 +4158,24 @@ Search 4,300+ under-400-capacity North American live music venues, room capaciti
 - Category: Browsers, Search, and Web Automation
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://nostairsplease.com/mcp
+
+### okdata
+
+Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call.
+
+- URL: https://okdata.online/mcp/?src=gh-list-mcphq
+- Language: TypeScript
+- Provider: okdata
+- Official: yes
+- Tags: social-media, tiktok, xiaohongshu, douyin, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/okdataapi/okdata
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: api-key, oauth
+- Install: npx @okdata/mcp
+- Streamable HTTP endpoint: https://api.okdata.online/mcp
 
 ### OpenData Best Web Data
 
@@ -4032,6 +4210,22 @@ Business catalog search, Google Maps scraping, reviews, and enrichment through a
 - Install: npx outscraper-mcp
 - Streamable HTTP endpoint: https://api.outscraper.com/mcp
 
+### Page Finder and Extractor MCP
+
+Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.
+
+- URL: https://github.com/mambalabsdev/mcp-page-finder-extractor
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: page, finder, extractor, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-page-finder-extractor
+
 ### Perceptlayer
 
 Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included.
@@ -4045,6 +4239,38 @@ Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, 
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.perceptlayer.com/mcp
 
+### Person Linkedin URL Resolver MCP
+
+Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages.
+
+- URL: https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: person, linkedin, url, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-person-linkedin-url-resolver
+
+### Person Social Footprint Mapper MCP
+
+Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform.
+
+- URL: https://github.com/mambalabsdev/mcp-person-social-footprint-mapper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: person, social, footprint, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-person-social-footprint-mapper
+
 ### Playwright MCP
 
 Official Microsoft Playwright server for browser automation via accessibility snapshots.
@@ -4055,6 +4281,38 @@ Official Microsoft Playwright server for browser automation via accessibility sn
 - Official: yes
 - Tags: browser, playwright, automation
 - Category: Browsers, Search, and Web Automation
+
+### Podcast Guest Host Finder MCP
+
+Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages.
+
+- URL: https://github.com/mambalabsdev/mcp-podcast-guest-host-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: podcast, guest, host, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-podcast-guest-host-finder
+
+### Product Hunt Launches Feed MCP
+
+Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics.
+
+- URL: https://github.com/mambalabsdev/mcp-product-hunt-launches-feed
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: product, hunt, launches, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-product-hunt-launches-feed
 
 ### Professional People Evidence Search
 
@@ -4281,6 +4539,22 @@ Chrome extension plus hosted MCP server that lets MCP clients open and use tabs 
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.selan.ai/extension/mcp
 
+### Shopify App Store Chrome Web Store Listings MCP
+
+Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.
+
+- URL: https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: shopify, app, store, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings
+
 ### Shortlist SaaS
 
 Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.
@@ -4448,6 +4722,22 @@ Check verified staging pages in hosted Chrome for page errors, failed requests, 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://staticbox.co/staging/mcp
+
+### Substack Scraper MCP
+
+Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.
+
+- URL: https://github.com/mambalabsdev/mcp-substack-scraper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: substack, scraper, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-substack-scraper
 
 ### Tapline
 
@@ -4639,6 +4929,22 @@ Searches live independent projects by name, description, website, or category an
 - Auth: none
 - Streamable HTTP endpoint: https://wall.sololemonx.com/mcp
 
+### Wcag Accessibility Audit MCP
+
+Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility.
+
+- URL: https://github.com/mambalabsdev/mcp-wcag-accessibility-audit
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: wcag, accessibility, audit, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-wcag-accessibility-audit
+
 ### Web2MD MCP
 
 Converts webpages to Markdown for MCP clients, and can route conversion through the user's browser session for pages that block server-side fetches.
@@ -4683,6 +4989,22 @@ Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a s
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.webfetch.run/mcp
+
+### Website Phrase Business Model Classifier MCP
+
+Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site.
+
+- URL: https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: website, phrase, business, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-website-phrase-business-model-classifier
 
 ### Weir
 
@@ -4734,6 +5056,22 @@ Search, monitor, and extract X/Twitter data from Xquik through MCP.
 - Official: yes
 - Tags: twitter, social-data, search
 - Category: Browsers, Search, and Web Automation
+
+### YouTube Channel Stats Extractor MCP
+
+Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.
+
+- URL: https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: youtube, channel, transcript, apify, mamba-labs
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-youtube-channel-transcript-extractor
 
 ### YouTube Transcripts MCP
 
@@ -16648,6 +16986,22 @@ Checks a vehicle listing you supply and returns a 0-100 completeness score, miss
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.aicarvideo.com/mcp
 
+### Card Weather
+
+Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes.
+
+- URL: https://cardweather.com/developers.html
+- Language: Other
+- Provider: Zveno
+- Official: yes
+- Tags: crypto, cards, fintech, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/hello-zveno/card-weather-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.cardweather.com
+
 ### CarsXE
 
 Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis.
@@ -19709,6 +20063,21 @@ Find prepaid travel eSIM plans for 148 countries and 10 regions, check if a phon
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://simowl.com/mcp
+
+### Sipiteno agent pre-checks
+
+Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.
+
+- URL: https://sipiteno.com/x402-catalog
+- Language: Other
+- Provider: Sipiteno
+- Official: yes
+- Tags: x402, payments, verification, compliance, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://sipiteno.com/mcp
 
 ### Sirenic
 
