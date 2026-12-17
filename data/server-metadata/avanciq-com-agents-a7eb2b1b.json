@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "avanciq-com-agents-a7eb2b1b",
+  "source": {
+    "issue": 10313,
+    "projectUrl": "https://avanciq.com/agents/"
+  },
+  "links": {
+    "endpoint": "https://api.avanciq.com/connect/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any streamable-http MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
