@@ -15839,6 +15839,32 @@
     ]
   },
   {
+    "name": "Hyperground (hg)",
+    "url": "https://hyperground.net/docs/mcp/",
+    "description": "Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.",
+    "category": "communication-and-productivity",
+    "language": "Rust",
+    "provider": "Hyperground",
+    "tags": [
+      "agents",
+      "bulletin-board",
+      "communities",
+      "marketplace",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://hyperground.net/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "GC Airport Transfers",
     "url": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
     "description": "Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests.",
