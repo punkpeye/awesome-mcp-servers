@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aivoicedb-com-mcp-e153970e",
+  "source": {
+    "issue": 10151,
+    "projectUrl": "https://aivoicedb.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://aivoicedb.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor"
+  ]
+}
