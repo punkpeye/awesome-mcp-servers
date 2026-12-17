@@ -19946,6 +19946,33 @@
     ]
   },
   {
+    "name": "cv.cm",
+    "url": "https://cv.cm/en/api/",
+    "description": "Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "cv.cm",
+    "tags": [
+      "datasets",
+      "rankings",
+      "browser-tools",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cv.cm/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "PlaceCall",
     "url": "https://github.com/voygr-tech/placecall",
     "description": "VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording.",
