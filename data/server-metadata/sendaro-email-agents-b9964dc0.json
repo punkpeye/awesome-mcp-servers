@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sendaro-email-agents-b9964dc0",
+  "source": {
+    "issue": 10163,
+    "projectUrl": "https://sendaro.email/agents"
+  },
+  "links": {
+    "endpoint": "https://sendaro.email/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SENDARO_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any MCP client that supports Streamable HTTP or stdio"
+  ],
+  "license": "MIT"
+}
