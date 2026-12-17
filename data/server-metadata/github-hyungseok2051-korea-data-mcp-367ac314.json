@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hyungseok2051-korea-data-mcp-367ac314",
+  "source": {
+    "issue": 10381,
+    "projectUrl": "https://github.com/hyungseok2051/korea-data-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx add-mcp 'https://korea-data-mcp.mcpize.run'"
+    ],
+    "env": [
+      "YOUR_MCPIZE_API_KEY",
+      "DATA_GO_KR_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex CLI"
+  ],
+  "license": "MIT"
+}
