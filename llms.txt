@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1509 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1512 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1090,6 +1090,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Caelo](https://caelo.sh): Free, local security scanner for AI-built apps: finds exposed API keys, Supabase service-role keys, browser-bundled secrets, open Firebase rules, and committed .env files. (TypeScript)
 - [CheckLeaked MCP](https://checkleaked.cc/developers): Searches breach data by email, username, phone, domain or hash, checks password exposure with k-anonymity, cracks hashes, runs IP and WHOIS lookups and manages breach monitoring. (TypeScript, official)
 - [Council of AI GSPC](https://github.com/CSOAI-ORG/councilof-ai): AI-governance measurement MCP server with free verification readers and x402-metered signed-evidence doors; remote endpoint at https://councilof.ai/mcp/. (TypeScript, official)
+- [CRAVigil](https://cravigil.zybric.com): EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage. (TypeScript, official)
 - [CrowdStrike MCP Server](https://github.com/CrowdStrike/falcon-mcp): Query CrowdStrike Falcon detections and endpoint security data. (Python, official)
 - [Darkmoon MCP Server](https://github.com/ASCIT31/darkmoon-mcp-server): Start autonomous AI pentest runs, poll status, list campaigns and read findings on a self-hosted Darkmoon Pro instance over stdio. (TypeScript, official)
 - [doc.cheap](https://doc.cheap/mcp): Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio. (TypeScript, official)
@@ -1235,6 +1236,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Dexra](https://github.com/dexra-dev/mcp): Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public. (JavaScript, official)
 - [DilutionScan](https://dilutionscan.com/ai-agents): Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing. (TypeScript, official)
 - [Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher): Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (TypeScript, official)
+- [DoraFolio](https://dorafolio.zybric.com): EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation. (TypeScript, official)
 - [Dropify](https://github.com/xozxro/dropify-mcp): Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set. (TypeScript, official)
 - [easyrender](https://easyrender.ai/mcp): Turn a product photo into a textured 3D model (GLB), with a free angle-sheet preview, then build with account credits. (TypeScript, official)
 - [Ecommerce Leads](https://getecommerceleads.com/docs/): Look up any ecommerce store by domain for estimated revenue, ad spend, traffic and buying signals; sign in to search 600k+ stores and reveal contacts. (PHP, official)
@@ -1252,6 +1254,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Eventtia](https://www.eventtia.com/mcp-server/): Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (Other, official)
 - [EzSeller](https://ezseller.smatdesigns.com): Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account. (TypeScript, official)
 - [FactLot](https://factlot.com): Commercial real estate calculators that return every step and a versioned formula ID, plus parcel and entity IDs and fact validation. Free hosted endpoint, no API key. (TypeScript, official)
+- [FacturRail](https://facturrail.zybric.com): Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics. (TypeScript, official)
 - [Fair Value Calculator](https://www.fairvalue-calculator.com/integrations): Remote MCP that gives Claude or ChatGPT fair value estimates from 26 valuation models, quality scores and screeners for 40,000+ listed stocks, plus the user's own watchlist and alerts. (PHP, official)
 - [Fairquery EDGAR](https://github.com/fairquery/edgar-company-facts-filings): SEC EDGAR filings and XBRL financial facts by ticker, CIK or company name, with five free tools that query sec.gov directly and an optional paid bulk export. (TypeScript, official)
 - [Feminiq Rides](https://www.feminiqrides.nl/llms.txt): Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request. (JavaScript, official)

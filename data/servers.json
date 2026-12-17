@@ -36294,5 +36294,88 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "CRAVigil",
+    "url": "https://cravigil.zybric.com",
+    "description": "EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-cra",
+      "sbom",
+      "cisa-kev",
+      "enisa-euvd",
+      "security"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cravigil.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "DoraFolio",
+    "url": "https://dorafolio.zybric.com",
+    "description": "EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-dora",
+      "xbrl-csv",
+      "gleif-lei",
+      "compliance",
+      "fintech"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dorafolio.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "FacturRail",
+    "url": "https://facturrail.zybric.com",
+    "description": "Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "en16931",
+      "xrechnung",
+      "zugferd",
+      "e-invoicing",
+      "woocommerce"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://facturrail.zybric.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-17"
   }
 ]

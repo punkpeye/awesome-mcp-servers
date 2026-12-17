@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1509 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1512 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15001,6 +15001,22 @@ AI-governance measurement MCP server with free verification readers and x402-met
 - Tags: governance, compliance, evidence, x402
 - Category: Security and Identity
 
+### CRAVigil
+
+EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage.
+
+- URL: https://cravigil.zybric.com
+- Language: TypeScript
+- Provider: Zybric
+- Official: yes
+- Tags: eu-cra, sbom, cisa-kev, enisa-euvd, security
+- Category: Security and Identity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth
+- Verified: 2026-12-17
+- Streamable HTTP endpoint: https://cravigil.zybric.com/mcp
+
 ### CrowdStrike MCP Server
 
 Query CrowdStrike Falcon detections and endpoint security data.
@@ -17097,6 +17113,22 @@ Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher
 
+### DoraFolio
+
+EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.
+
+- URL: https://dorafolio.zybric.com
+- Language: TypeScript
+- Provider: Zybric
+- Official: yes
+- Tags: eu-dora, xbrl-csv, gleif-lei, compliance, fintech
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth
+- Verified: 2026-12-17
+- Streamable HTTP endpoint: https://dorafolio.zybric.com/mcp
+
 ### Dropify
 
 Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.
@@ -17348,6 +17380,22 @@ Commercial real estate calculators that return every step and a versioned formul
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://api.factlot.com/mcp
+
+### FacturRail
+
+Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics.
+
+- URL: https://facturrail.zybric.com
+- Language: TypeScript
+- Provider: Zybric
+- Official: yes
+- Tags: en16931, xrechnung, zugferd, e-invoicing, woocommerce
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-17
+- Streamable HTTP endpoint: https://facturrail.zybric.com/mcp
 
 ### Fair Value Calculator
 
