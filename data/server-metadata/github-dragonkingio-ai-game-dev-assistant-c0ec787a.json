@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dragonkingio-ai-game-dev-assistant-c0ec787a",
+  "source": {
+    "issue": 10365,
+    "projectUrl": "https://github.com/DragonKingIO/ai-game-dev-assistant"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
