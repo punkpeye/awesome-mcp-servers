@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-joedouglas-lab-uspipeline-mcp-server-8b40dff0",
+  "source": {
+    "issue": 10492,
+    "projectUrl": "https://github.com/joedouglas-lab/uspipeline-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.uspipeline.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "other MCP Streamable HTTP clients"
+  ],
+  "license": "Proprietary (Attribution required; see https://uspipeline.ai/legal/data-license.html)"
+}
