@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tunesizzle-com-connect-05f20aff",
+  "source": {
+    "projectUrl": "https://tunesizzle.com/connect"
+  },
+  "links": {
+    "docs": "https://tunesizzle.com/connect",
+    "homepage": "https://tunesizzle.com",
+    "endpoint": "https://tunesizzle.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --scope user --transport http tunesizzle https://tunesizzle.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and Dynamic Client Registration (DCR); sign in with a TuneSizzle account (100 free signup credits)."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
