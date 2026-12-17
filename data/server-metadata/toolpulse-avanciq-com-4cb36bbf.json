@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "toolpulse-avanciq-com-4cb36bbf",
+  "source": {
+    "issue": 10317,
+    "projectUrl": "https://toolpulse.avanciq.com/"
+  },
+  "links": {
+    "endpoint": "https://toolpulse.avanciq.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any streamable-http MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
