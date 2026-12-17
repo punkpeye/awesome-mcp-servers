@@ -57,8 +57,6 @@ Servers specifically designed to interact with CMS platforms.
 - [amgadabdelhafez/dbx-mcp-server](https://github.com/amgadabdelhafez/dbx-mcp-server): Facilitates seamless interaction with Dropbox through MCP-compatible clients, offering robust file and account management tools.
 - [kapilduraphe/webflow-mcp-server](https://github.com/kapilduraphe/webflow-mcp-server): Facilitates interaction between Claude and Webflow's APIs, enabling site management and data retrieval.
 - [MFYDev/ghost-mcp](https://github.com/MFYDev/ghost-mcp): Interact with Ghost CMS using LLM interfaces like Claude, managing posts, users, and newsletters securely via a Model Context Protocol server.
-- [Cleversoft-IT/drupal-modules-mcp](https://github.com/Cleversoft-IT/drupal-modules-mcp): A TypeScript-based server for retrieving detailed Drupal module information from drupal.org, enhancing AI and tool integration with accurate module data.
-- [Cleversoft-IT/drupal-tools-mcp](https://github.com/Cleversoft-IT/drupal-tools-mcp): Enhances Drupal development workflows by providing a TypeScript-based MCP server for managing and summarizing text notes with seamless integration into existing tools.
 - [glendaviesnz/wp-mcp](https://github.com/glendaviesnz/wp-mcp): Facilitates interaction between WordPress tools and LLMs through a Model Context Protocol server.
 - [deus-h/claudeus-wp-mcp](https://github.com/deus-h/claudeus-wp-mcp): Claudeus WordPress MCP empowers WordPress management with AI-driven automation, enhancing content creation, SEO, and multi-site operations.
 - [stefans71/wordpress-mcp-server](https://github.com/stefans71/wordpress-mcp-server): Automate WordPress interactions using JSON-RPC 2.0 protocol with this MCP server.
