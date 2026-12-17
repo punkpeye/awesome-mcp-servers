@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sipiteno-com-bfc72690",
+  "source": {
+    "issue": 10249,
+    "projectUrl": "https://sipiteno.com"
+  },
+  "links": {
+    "endpoint": "https://sipiteno.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports Streamable HTTP"
+  ],
+  "license": "unknown"
+}
