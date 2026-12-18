@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pirateking44-angel-mail-9c24c84d",
+  "source": {
+    "issue": 10509,
+    "projectUrl": "https://github.com/PirateKing44/Angel-Mail"
+  },
+  "links": {
+    "endpoint": "https://app.angelmail.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Hermes"
+  ],
+  "license": "AGPL-3.0-only"
+}
