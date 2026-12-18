@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-orkosi-orkosi-mcp-4dc7a949",
+  "source": {
+    "issue": 10558,
+    "projectUrl": "https://github.com/Orkosi/orkosi-mcp"
+  },
+  "links": {
+    "endpoint": "https://orkosi.com/api/v1/public/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "Gemini CLI"
+  ],
+  "license": "MIT (the repository: client configuration and documentation; the service is hosted)"
+}
