@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nezhinskiy-figma-console-shared-6649f005",
+  "source": {
+    "issue": 10463,
+    "projectUrl": "https://github.com/Nezhinskiy/figma-console-shared"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:9240/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "any MCP client that speaks Streamable HTTP"
+  ],
+  "license": "MIT"
+}
