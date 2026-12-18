@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coverage-ai-llc-askdatacenter-fec8895f",
+  "source": {
+    "issue": 10450,
+    "projectUrl": "https://github.com/Coverage-AI-LLC/askdatacenter"
+  },
+  "links": {
+    "endpoint": "https://askdatacenter.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
