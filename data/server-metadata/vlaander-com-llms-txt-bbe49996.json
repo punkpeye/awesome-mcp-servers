@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vlaander-com-llms-txt-bbe49996",
+  "source": {
+    "issue": 10556,
+    "projectUrl": "https://www.vlaander.com/llms.txt"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (listed in the Claude connectors directory)",
+    "any Streamable HTTP client"
+  ],
+  "license": "Proprietary hosted service"
+}
