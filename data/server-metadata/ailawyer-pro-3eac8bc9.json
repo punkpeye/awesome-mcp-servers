@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ailawyer-pro-3eac8bc9",
+  "source": {
+    "issue": 10456,
+    "projectUrl": "https://ailawyer.pro/"
+  },
+  "links": {
+    "endpoint": "https://mcp.ailawyer.pro/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "Proprietary hosted service. The Claude plugin is MIT-licensed."
+}
