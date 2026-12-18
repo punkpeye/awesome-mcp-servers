@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-akor-pixel-vinted-sold-prices-api-38ec1f6f",
+  "source": {
+    "issue": 10471,
+    "projectUrl": "https://github.com/akor-pixel/vinted-sold-prices-api"
+  },
+  "links": {
+    "endpoint": "https://swanum.com/comps/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
