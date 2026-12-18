@@ -6,16 +6,16 @@
     "projectUrl": "https://github.com/dezzzit/noparrot-mcp"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "NOPARROT_API_TOKEN",
-      "NOPARROT_API_URL"
+    "commands": [
+      "uvx --from git+https://github.com/dezzzit/noparrot-mcp noparrot-mcp"
     ],
-    "confidence": "low"
+    "env": [
+      "NOPARROT_API_TOKEN"
+    ],
+    "confidence": "medium"
   },
   "transport": [
-    "stdio",
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "bearer",
