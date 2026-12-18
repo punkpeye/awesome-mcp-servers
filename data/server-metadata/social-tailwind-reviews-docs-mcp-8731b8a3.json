@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "social-tailwind-reviews-docs-mcp-8731b8a3",
+  "source": {
+    "issue": 10500,
+    "projectUrl": "https://social.tailwind.reviews/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://social.tailwind.reviews/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Clients with MCP Streamable HTTP and custom headers."
+  ],
+  "license": "Hosted service with proprietary server implementation."
+}
