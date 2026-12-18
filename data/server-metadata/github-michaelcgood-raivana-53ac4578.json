@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-michaelcgood-raivana-53ac4578",
+  "source": {
+    "issue": 10544,
+    "projectUrl": "https://github.com/michaelcgood/raivana"
+  },
+  "install": {
+    "commands": [
+      "uvx --from \"raivana[mcp]\" raivana mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any MCP client with stdio"
+  ],
+  "license": "Apache-2.0"
+}
