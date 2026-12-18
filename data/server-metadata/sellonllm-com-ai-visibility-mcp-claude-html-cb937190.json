@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sellonllm-com-ai-visibility-mcp-claude-html-cb937190",
+  "source": {
+    "issue": 10408,
+    "projectUrl": "https://www.sellonllm.com/ai-visibility-mcp-claude.html"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Desktop",
+    "Code)",
+    "ChatGPT (developer mode)",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "Hosted service (proprietary); docs MIT at https://github.com/vipulawl/mcp-ai-visibility"
+}
