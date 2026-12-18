@@ -13,6 +13,7 @@
     "confidence": "medium"
   },
   "transport": [
+    "stdio",
     "streamable-http"
   ],
   "auth": {
