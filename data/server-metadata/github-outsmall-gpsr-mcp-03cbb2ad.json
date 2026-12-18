@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-outsmall-gpsr-mcp-03cbb2ad",
+  "source": {
+    "issue": 10568,
+    "projectUrl": "https://github.com/outsmall/gpsr-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y gpsr-mcp@0.3.3",
+      "npx -y gpsr-mcp@0.3.3 --demo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
