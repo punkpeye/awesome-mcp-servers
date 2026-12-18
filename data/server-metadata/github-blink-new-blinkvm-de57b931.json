@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blink-new-blinkvm-de57b931",
+  "source": {
+    "issue": 10595,
+    "projectUrl": "https://github.com/blink-new/blinkvm/tree/main/sdk/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @blinkdotnew/blinkvm-mcp"
+    ],
+    "env": [
+      "BLINK_SANDBOX_API_KEY",
+      "BLINK_SANDBOX_URL"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "Apache-2.0"
+}
