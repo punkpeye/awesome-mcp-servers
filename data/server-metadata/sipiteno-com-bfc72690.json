@@ -18,5 +18,9 @@
   "clients": [
     "Any MCP client that supports Streamable HTTP"
   ],
-  "license": "unknown"
+  "license": "unknown",
+  "tools": {
+    "count": 624,
+    "source": "self_reported"
+  }
 }
