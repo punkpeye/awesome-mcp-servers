@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-brentmelsom1005-max-dryvn-pro-mcp-51e0ef52",
+  "source": {
+    "issue": 10549,
+    "projectUrl": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.dryvn.ca/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT"
+  ],
+  "license": "Proprietary hosted service"
+}
