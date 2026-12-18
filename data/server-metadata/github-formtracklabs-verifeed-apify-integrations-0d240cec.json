@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-formtracklabs-verifeed-apify-integrations-0d240cec",
+  "source": {
+    "issue": 10598,
+    "projectUrl": "https://github.com/formtracklabs/verifeed-apify-integrations"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=verifeed/verified-contact-extractor"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_API_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "license": "MIT"
+}
