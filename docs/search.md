@@ -667,3 +667,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [terry71666/163-mail-codex](https://github.com/terry71666/163-mail-codex): Search NetEase 163 Mail and read matching messages in batches from Codex without changing unread flags. Sending is optional and requires desktop confirmation.
 - [Tailwind Social](https://social.tailwind.reviews/docs/mcp): List accounts and prepare social posts for review with Tailwind Social.
 - [CleanWhale SMM+](https://smm.cleanwhale.pl/docs/mcp): Prepare local business posts and manage connected accounts with CleanWhale SMM+.
+- [Shuffle](https://www.textshuffle.com/mcp): Review scheduled posts, turn a video into captioned clips, and schedule approved social posts for automatic publishing across connected accounts.
