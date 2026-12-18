@@ -17025,6 +17025,33 @@
     ]
   },
   {
+    "name": "Importly",
+    "url": "https://www.importly.io/docs/integrations/mcp",
+    "description": "Turn any video or audio link into files, transcripts and metadata for your app.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Importly",
+    "tags": [
+      "video",
+      "audio",
+      "transcription",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.importly.io/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "verified": "2026-12-17"
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",

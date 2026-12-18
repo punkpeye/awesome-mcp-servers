@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1551 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1552 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -297,6 +297,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [HolicAudit website checks](https://audit.huutran.dev/mcp-server): Hosted MCP server with free SEO, AI-crawler visibility (robots.txt, llms.txt, JSON-LD) and passive security-header checks for any URL. (JavaScript, official)
 - [Hyperresearch](https://hyperresearch.ai/docs/mcp): Hyperresearch is an AI deep research API. One question in, an adversarially reviewed report out, cited claims checked against their sources. (Other, official)
 - [Impact Relay](https://impact-relay.com/docs/mcp): Hosted MCP servers on one Impact Relay API key: Search (web search, X search, and a multi-agent research tool that returns a cited report) and Creative Studio (image and video generation), each served over Streamable HTTP. (Other, official)
+- [Importly](https://www.importly.io/docs/integrations/mcp): Turn any video or audio link into files, transcripts and metadata for your app. (Other, official)
 - [Influencer Profile Scraper MCP](https://github.com/mambalabsdev/mcp-creator-profile-reader): Creator handles or profile URLs in, one profile row out per creator. (TypeScript, official)
 - [Integration Marketplace Presence Mapper MCP](https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper): Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp. (TypeScript, official)
 - [Journalist Media List Builder MCP](https://github.com/mambalabsdev/mcp-journalist-media-list-builder): Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof. (TypeScript, official)
