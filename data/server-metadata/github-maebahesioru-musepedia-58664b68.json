@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-maebahesioru-musepedia-58664b68",
+  "source": {
+    "issue": 10609,
+    "projectUrl": "https://github.com/maebahesioru/musepedia"
+  },
+  "links": {
+    "endpoint": "https://musepedia.hikamers.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any MCP client with remote Streamable HTTP support"
+  ],
+  "license": "MIT"
+}
