@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-maebahesioru-musetter-e89ab50e",
+  "source": {
+    "issue": 10608,
+    "projectUrl": "https://github.com/maebahesioru/musetter"
+  },
+  "links": {
+    "endpoint": "https://musetter.hikamers.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any MCP client with remote Streamable HTTP support"
+  ],
+  "license": "MIT"
+}
