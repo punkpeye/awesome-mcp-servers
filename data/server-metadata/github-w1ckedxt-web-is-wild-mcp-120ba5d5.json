@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-w1ckedxt-web-is-wild-mcp-120ba5d5",
+  "source": {
+    "issue": 10488,
+    "projectUrl": "https://github.com/w1ckedxt/web-is-wild-mcp"
+  },
+  "links": {
+    "endpoint": "https://webiswild.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Setup examples for Codex",
+    "Claude Code and VS Code are included in the repository."
+  ],
+  "license": "Unknown. The repository documents a free hosted service."
+}
