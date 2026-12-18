@@ -1,4 +1,5 @@
 {
+  "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-searchpipe-searchpipe-mcp-5fb4e75e",
   "links": {
     "endpoint": "https://searchpipe.tech/mcp/"
@@ -32,5 +33,18 @@
     "Codex",
     "VS Code"
   ],
-  "$schema": "../../schemas/server-metadata.schema.json"
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @engineer566 in #10606 under the community profile-claim process.",
+      "Requested profile metadata in #10606: Category: Search Transport: stdio, streamable-http Auth: api-key Install confidence: low License: MIT Verification: partial"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@engineer566"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
