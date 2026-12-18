@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dezzzit-noparrot-mcp-9664fd23",
+  "source": {
+    "issue": 10571,
+    "projectUrl": "https://github.com/dezzzit/noparrot-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/dezzzit/noparrot-mcp noparrot-mcp"
+    ],
+    "env": [
+      "NOPARROT_API_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "any stdio MCP client"
+  ],
+  "license": "Apache-2.0"
+}
