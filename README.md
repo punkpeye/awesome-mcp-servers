@@ -2384,6 +2384,7 @@ MCP servers for e-commerce platforms and online store management.
 - [ilyautov/chestny-znak-mcp-ru](https://github.com/ilyautov/chestny-znak-mcp-ru) [![ilyautov/chestny-znak-mcp-ru MCP server](https://glama.ai/mcp/servers/ilyautov/chestny-znak-mcp-ru/badges/score.svg)](https://glama.ai/mcp/servers/ilyautov/chestny-znak-mcp-ru) 🐍 🏠 🍎 🪟 🐧 - Chestny ZNAK (Russian mandatory product marking, GIS MT and SUZ) API: marking codes, emission orders, circulation documents and code checks.
 - [dearlordylord/voila-sdk](https://github.com/dearlordylord/voila-sdk) [![dearlordylord/voila-sdk MCP server](https://glama.ai/mcp/servers/dearlordylord/voila-sdk/badges/score.svg)](https://glama.ai/mcp/servers/dearlordylord/voila-sdk) 📇 ☁️ 🏠 🍎 🪟 🐧 - Personal Voila grocery automation: search products, check discounts, list delivery slots, read cart and order history and update cart quantities.
 
+- [thanvantuan/llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) [![thanvantuan/llms-txt-seo-auditor MCP server](https://glama.ai/mcp/servers/thanvantuan/llms-txt-seo-auditor/badges/score.svg)](https://glama.ai/mcp/servers/thanvantuan/llms-txt-seo-auditor) 📇 ☁️ 🏠 🍎 🪟 🐧 - Technical SEO & /llms.txt AI-search readiness auditor, Vietnam GDT e-invoice XML summarizer, and Shopee/TikTok ND 117 settlement CSV margin reconciler.
 ### 🌳 <a name="environment-and-nature"></a>Environment & Nature
 
 Provides access to environmental data and nature-related tools, services and information.
