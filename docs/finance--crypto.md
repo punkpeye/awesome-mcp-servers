@@ -1,6 +1,7 @@
 ## 💰 Finance & Crypto
 
 Servers dealing with financial data, stock markets, cryptocurrency exchanges/data, trading bots, banking APIs, accounting software, or blockchain interactions.
+- [X1 Wealth](https://github.com/x1wealth/x1-mcp): Your AI family office in Claude, ChatGPT, Codex and Muse: trusts, entities, documents, cited. Remote Streamable HTTP endpoint: `https://mcp.x1wealth.com/mcp` (OAuth sign-in, free X1 account works). Official MCP Registry: `com.x1wealth/x1`. Docs: https://mcp.x1wealth.com. Setup: https://x1wealth.com/connect.
 - [fastFOREX API](https://www.fastforex.io/docs/mcp-server): Real-time and Historical Currency, FX, Crypto, Gold and Metals Data. 29 tools. Trusted by 37,000+ developers. Streamable HTTP at `https://mcp.fastforex.io/mcp`. Free API Key at [https://www.fastforex.io](https://www.fastforex.io). Docs: https://www.fastforex.io/docs/mcp-server
 - [CrCurrency Crypto MCP](https://github.com/crcurrency/crcurrency-mcp) - Free, read-only live crypto prices, market data, conversions, price history, ICOs and funding rounds for thousands of cryptocurrencies through 11 tools. Streamable HTTP at `https://crcurrency.com/mcp`. No auth, no API key. Docs: https://crcurrency.com/crypto-mcp-server
 - [SOLQUANT-402](https://github.com/adityawirawan002/solquant-402) - Dual-chain Base & Solana USDC x402 quantitative intelligence MCP server (`org.dpdns.monis/solquant-402`, token safety, smart-money orderflow, wallet risk, PM-AMM quotes, perps hedge). Streamable HTTP at `https://x402.monis.dpdns.org/mcp`.
