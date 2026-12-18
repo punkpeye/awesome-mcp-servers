@@ -25,5 +25,26 @@
     "Gemini CLI",
     "Codex CLI"
   ],
-  "license": "MIT (docs and examples); data free to use with a link"
+  "license": "MIT (docs and examples); data free to use with a link",
+  "description": "Read crypto exchange listing, delisting and warning announcements from the exchanges themselves, with history since 2017. Eight read-only tools; no API key required.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10560. Source: README: https://github.com/cryptomarkets-cc/crypto-listings-api#readme. Server manifest (version 1.1.0): https://github.com/cryptomarkets-cc/crypto-listings-api/blob/main/server.json. Live tools/list at..."
+    ]
+  },
+  "tools": {
+    "count": 8,
+    "names": [
+      "crypto_listings",
+      "exchange_notices",
+      "exchange_announcements",
+      "asset_markets",
+      "perp_markets",
+      "exchange_stats",
+      "glossary_term",
+      "agent_directory"
+    ],
+    "source": "self_reported"
+  }
 }
