@@ -1288,6 +1288,8 @@ Tools for encrypting and decrypting data.
 - [Fulcrum-Enterprises/verify-proof](https://github.com/Fulcrum-Enterprises/verify-proof) [![Fulcrum-Enterprises/verify-proof MCP server](https://glama.ai/mcp/servers/Fulcrum-Enterprises/verify-proof/badges/score.svg)](https://glama.ai/mcp/servers/Fulcrum-Enterprises/verify-proof) 🐍 🏠 🍎 🪟 🐧 - Verify blockchain-anchored timestamp proofs locally: recompute a file's SHA-256, walk the Merkle path and check the anchor on Polygon or Bitcoin.
 - [cipherandrowhq/vernot-protocol](https://github.com/cipherandrowhq/vernot-protocol/tree/main/kit/vernot-mcp) [![cipherandrowhq/vernot-protocol MCP server](https://glama.ai/mcp/servers/cipherandrowhq/vernot-protocol/badges/score.svg)](https://glama.ai/mcp/servers/cipherandrowhq/vernot-protocol) 🎖️ 📇 🏠 🍎 🪟 🐧 - Post-quantum signing and encryption for agent messages: sign with ML-DSA-44 (FIPS 204), encrypt with X-Wing, and refuse tampered, stale or replayed messages. Keys stay local; no network calls.
 
+- [maceip/model-tools-mcp](https://github.com/maceip/model-tools-mcp) [![maceip/model-tools-mcp MCP server](https://glama.ai/mcp/servers/maceip/model-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/maceip/model-tools-mcp) 📇 ☁️ - Zero-auth email OTP extraction, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reading via stdio or remote Streamable HTTP (`https://mcp.model.tools/mcp`).
+
 ### 👤 <a name="customer-data-platforms"></a>Customer Data Platforms
 
 Provides access to customer profiles inside of customer data platforms
