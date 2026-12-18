@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wilddoo-us-platform-tahoe-ee17bb32",
+  "source": {
+    "issue": 10468,
+    "projectUrl": "https://wilddoo.us/platform/tahoe/?ref=tensorblock"
+  },
+  "links": {
+    "endpoint": "https://mcp.wilddoo.us/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service (no public source); docs and config repo: github.com/wilddoo/tahoe-mcp-connector"
+}
