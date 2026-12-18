@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-csababoss-ai-x402-agent-tools-49d0d4dd",
+  "source": {
+    "issue": 10617,
+    "projectUrl": "https://github.com/Csababoss-ai/x402-agent-tools"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "EVM_PRIVATE_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "other stdio MCP clients"
+  ],
+  "license": "MIT"
+}
