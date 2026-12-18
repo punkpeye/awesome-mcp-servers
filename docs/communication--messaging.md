@@ -300,6 +300,7 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [carterlasalle/mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp): Securely interfaces with iMessage databases to enable LLMs to query and analyze conversations, with features like contact management and message handling.
 - [Shawyeok/mcp-dingding-bot](https://github.com/Shawyeok/mcp-dingding-bot): Facilitates sending text and markdown messages to DingDing groups via a custom bot API.
 - [horizondatawave/hdw-mcp-server](https://github.com/horizondatawave/hdw-mcp-server): Facilitates comprehensive LinkedIn data access and user account management through the HorizonDataWave API.
+- [Telegram Notify MCP](https://github.com/ParthJadhav/telegram-notify-mcp): Sends progress messages, screenshots and documents to the user through a Telegram bot. Install: `npx -y @parthj/telegram-notify-mcp`. Transport: stdio. Env: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_USERNAME`. License: MIT.
 - [MobileVibe/telegram-mcp](https://github.com/MobileVibe/telegram-mcp): Facilitates LLMs in sending and receiving notifications through Telegram with customizable urgency levels.
 - [MobileVibe/notification-mcp](https://github.com/MobileVibe/notification-mcp): Facilitates real-time communication by sending and receiving notifications via Telegram, ensuring user interaction before proceeding with actions.
 - [mundume/gmail-mcp](https://github.com/mundume/gmail-mcp): A TypeScript-based server leveraging the Gmail API to manage and summarize text notes using MCP protocols.
