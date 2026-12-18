@@ -669,3 +669,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Tailwind Social](https://social.tailwind.reviews/docs/mcp): List accounts and prepare social posts for review with Tailwind Social.
 - [CleanWhale SMM+](https://smm.cleanwhale.pl/docs/mcp): Prepare local business posts and manage connected accounts with CleanWhale SMM+.
 - [Shuffle](https://www.textshuffle.com/mcp): Review scheduled posts, turn a video into captioned clips, and schedule approved social posts for automatic publishing across connected accounts.
+- [FoxAway (com.getfoxaway/foxaway)](https://getfoxaway.com/developers/): This MCP server lets agents find cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts. Read-only; it does not book or take payments.

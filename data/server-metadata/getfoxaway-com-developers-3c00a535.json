@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getfoxaway-com-developers-3c00a535",
+  "source": {
+    "issue": 10535,
+    "projectUrl": "https://getfoxaway.com/developers/"
+  },
+  "links": {
+    "endpoint": "https://getfoxaway.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
