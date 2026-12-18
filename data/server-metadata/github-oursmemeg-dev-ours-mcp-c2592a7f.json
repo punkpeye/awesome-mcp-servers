@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oursmemeg-dev-ours-mcp-c2592a7f",
+  "source": {
+    "projectUrl": "https://github.com/oursmemeg-dev/ours-mcp",
+    "previousProjectUrls": [
+      "https://github.com/muranwirebaugh-cmyk/ours-mcp"
+    ]
+  },
+  "links": {
+    "repo": "https://github.com/oursmemeg-dev/ours-mcp",
+    "endpoint": "https://devapi.ours.meme/api/mcp"
+  }
+}
