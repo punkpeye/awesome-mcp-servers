@@ -2,6 +2,7 @@
 
 Servers connecting to personal knowledge bases, flashcard apps, building/querying knowledge graphs, or providing persistent memory for LLMs.
 
+- [Feason Context](https://www.feason.com/mcp): Source-grounded Scripture (World English Bible), creeds, councils, patristic writing, and theological research with verifiable citations, tradition perspectives, and permissioned study memory. Remote endpoint `https://www.feason.com/api/mcp` (Streamable HTTP). Auth: OAuth 2.1 or scoped API key. Docs: https://www.feason.com/developers. SDKs: https://github.com/feason-com/feason-context. Official MCP Registry id: `io.github.Feason-com/context`.
 - [Etude](https://github.com/Zibhelina/etude): Built-in local stdio MCP server for Etude, a free, open-source, local-first flashcard and Markdown notes app. Exposes tools for decks, programmable cards, study sessions, notes, canvases, kanban boards, databases, and study calendars. Docs: https://etude.study/docs/mcp.
   
 - [Can MCP](https://can.zeeland.studio/mcp): Built-in local MCP server for Can, a local-first infinite canvas for notes, documents, images, flowcharts, and multi-level mind maps on macOS and Web. Lets Claude Desktop, Claude Code, Codex, and MCP clients inspect selected cards, create boards, organize notes, and build or expand flowcharts and mind maps over loopback (127.0.0.1) with read-only defaults and undo history. Free to use (proprietary desktop/web app). Docs: https://can.zeeland.studio/mcp.
