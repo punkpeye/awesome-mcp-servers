@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-letralayer-letra-mcp-2263220f",
+  "source": {
+    "issue": 10427,
+    "projectUrl": "https://github.com/letralayer/letra-mcp"
+  },
+  "links": {
+    "endpoint": "https://letra.link/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
