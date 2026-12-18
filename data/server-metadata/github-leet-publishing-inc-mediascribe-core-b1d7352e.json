@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-leet-publishing-inc-mediascribe-core-b1d7352e",
+  "source": {
+    "issue": 10601,
+    "projectUrl": "https://github.com/Leet-Publishing-Inc/mediascribe-core"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Ibanez1998 in #10601 under the community profile-claim process.",
+      "Requested profile metadata in #10601: Category: Multimedia Processing Transport: stdio Auth: no auth Install: `pip install .` (after cloning https://github.com/Leet-Publishing-Inc/mediascribe-core; command `mediascribe-mcp`) Docs URL:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Ibanez1998"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
