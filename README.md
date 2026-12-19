@@ -3667,6 +3667,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 - [ArtBreguez/greeks-mcp](https://github.com/ArtBreguez/greeks-mcp) [![ArtBreguez/greeks-mcp MCP server](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Live options analytics: Greeks, GEX/DEX and gamma flip, max pain, unusual flow, IV surface, expected move, term structure, a screener and GEX heatmap.
 
 ### 🎯 <a name="marketing"></a>Marketing
+- [qordjr2037-ctrl/automotive-adf-lead-mcp](https://github.com/qordjr2037-ctrl/automotive-adf-lead-mcp) [![qordjr2037-ctrl/automotive-adf-lead-mcp MCP server](https://glama.ai/mcp/servers/qordjr2037-ctrl/automotive-adf-lead-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qordjr2037-ctrl/automotive-adf-lead-mcp) 📇 🏠 - Offline automotive dealership ADF/XML 1.0 lead validator, ISO-3779 VIN checker, BDC speed-to-lead SLA auditor, and TCPA-compliant first-response generator.
 
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
