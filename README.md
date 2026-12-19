@@ -2177,7 +2177,8 @@ Tools and integrations that enhance the development workflow and environment man
 - [LS-SIEM-LLP/qa-probe](https://github.com/LS-SIEM-LLP/qa-probe) [![LS-SIEM-LLP/qa-probe MCP server](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe/badges/score.svg)](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe) 📇 🏠 🍎 🪟 🐧 - Probe live APIs and classify why each endpoint failed, with root cause, evidence and confidence. Supports FastAPI, Express, Next.js, tRPC and GraphQL.
 - [zyqzyq/Unfour](https://github.com/zyqzyq/Unfour) [![Unfour MCP server](https://glama.ai/mcp/servers/zyqzyq/Unfour/badges/score.svg)](https://glama.ai/mcp/servers/zyqzyq/Unfour) 🦀 🏠 🪟 🍎 - Local-first backend dev workspace: API debugging, SSH, database and diagnostics tools, with scoped safety policies and confirmation for risky actions.
 - [getproxykit/proxykit-mcp](https://github.com/getproxykit/proxykit-mcp) [![getproxykit/proxykit-mcp MCP server](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp) 🏎️ 🏠 🍎 🪟 🐧 - Drive the local ProxyKit MITM debugging proxy: inspect HTTP(S), gRPC and WebSocket traffic, create mocks and rewrites, replay requests and run chaos scenarios.
-  
+- [shamisen-dev/gemini-mcp-hub](https://github.com/shamisen-dev/gemini-mcp-hub) 🏎️ 🏠 ☁️ 🪟 - Ultra-lightweight (~8.7MB, <2MB idle RAM) zero-dependency Go single-binary MCP server for Windows with 29 native dev & Computer Use tools, 25s auto-backgrounding shell, 1-click Cloudflare Workers permanent tunnel, built-in Web setup wizard, and System Tray dashboard.  
+
 ### 🧮 <a name="data-science-tools"></a>Data Science Tools
 
 Integrations and tools designed to simplify data exploration, analysis and enhance data science workflows.
