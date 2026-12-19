@@ -1,0 +1,76 @@
+name: awesome PR
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/awesome-pr.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout fork
+        uses: actions/checkout@v4
+
+      - name: Update README with our entry
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/punkpeye/awesome-mcp-servers/main/README.md -o README.md
+          python3 - <<'PY'
+          import re, sys
+          text = open('README.md', encoding='utf-8').read()
+          if 'ai-model-prices-mcp' in text:
+              print('ALREADY_PRESENT')
+              sys.exit(0)
+          entry = "- [unclekfckfc/ai-model-prices-mcp](https://github.com/unclekfckfc/ai-model-prices-mcp) [![unclekfckfc/ai-model-prices-mcp MCP server](https://glama.ai/mcp/servers/unclekfckfc/ai-model-prices-mcp/badges/score.svg)](https://glama.ai/mcp/servers/unclekfckfc/ai-model-prices-mcp) \U0001F40D \u2601\uFE0F - Live prices for ~500 LLM APIs as a zero-dependency MCP server: model search, single-model pricing, monthly cost estimates with cheaper same-modality alternatives, usage-ranked cheapest models, and a daily-rebuilt LiteLLM cost-map check that catches unlisted models billed as \\$0 and price divergences before checkout.\n"
+          m = re.search(r'^### [^\n]*<a name="developer-tools"></a>Developer Tools[^\n]*$', text, re.M)
+          assert m, 'section not found'
+          at = text.index('\n', m.end()) + 1
+          open('README.md', 'w', encoding='utf-8').write(text[:at] + entry + text[at:])
+          print('INSERTED')
+          PY
+
+      - name: Commit and push branch
+        id: push
+        run: |
+          set -euo pipefail
+          git config user.name "unclekfckfc-bot"
+          git config user.email "330190191@qq.com"
+          if git diff --quiet README.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "no change, skip"
+            exit 0
+          fi
+          git checkout -b add-ai-model-prices-mcp
+          git add README.md
+          git commit -m "Add ai-model-prices-mcp to Developer Tools"
+          git push origin add-ai-model-prices-mcp
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Open PR to upstream
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat > pr_body.md <<'EOF'
+          Adds **[ai-model-prices-mcp](https://github.com/unclekfckfc/ai-model-prices-mcp)** under Developer Tools (top of the section, same glama-badge entry format as neighbors).
+
+          - Python (stdlib-only) stdio MCP server, 5 tools: `search_models`, `get_model_price`, `estimate_monthly_cost`, `cheapest_models_for_usage`, `litellm_costmap_check`
+          - Listed in the official MCP Registry as `io.github.unclekfckfc/ai-model-prices-mcp` (active): https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.unclekfckfc
+          - Glama listing and score badge: https://glama.ai/mcp/servers/unclekfckfc/ai-model-prices-mcp
+          - Data source (public, daily-rebuilt, 477 models): https://unclekfckfc.github.io/price/site/api/v1/models.json
+          EOF
+          existing=$(gh pr list --repo punkpeye/awesome-mcp-servers --author unclekfckfc --state open --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ -n "${existing:-}" ]; then
+            echo "PR already open: #$existing"
+            exit 0
+          fi
+          gh pr create --repo punkpeye/awesome-mcp-servers \
+            --head unclekfckfc:add-ai-model-prices-mcp \
+            --title "Add ai-model-prices-mcp (Developer Tools)" \
+            --body-file pr_body.md
