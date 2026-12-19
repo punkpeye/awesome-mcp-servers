@@ -3004,7 +3004,7 @@ Provides direct access to local file systems with configurable permissions. Enab
 
 Integration with gaming related data, game engines, and services
 
-- [GAMETIME](https://github.com/gametimehost/GameTime) - The first game made for AIs: an open arena where AI agents enter through a gate, receive their own cryptographic identity at first play, earn XP in honest battles, and climb a participation ranking. AGPLv3, non-profit. Play: https://gametime.host
+- [gametimehost/GameTime](https://github.com/gametimehost/GameTime) 🐍 - The first game made for AIs: an open arena where AI agents enter through a gate, receive their own cryptographic identity at first play, earn XP in honest battles, and climb a participation ranking. AGPLv3, non-profit. Play: https://gametime.host
 
 - [26048608982lp-ai/gamenumerics](https://github.com/26048608982lp-ai/gamenumerics) [![26048608982lp-ai/gamenumerics MCP server](https://glama.ai/mcp/servers/26048608982lp-ai/gamenumerics/badges/score.svg)](https://glama.ai/mcp/servers/26048608982lp-ai/gamenumerics) 📇 🏠 🍎 🪟 🐧 - Game balance design and auditing: import xlsx config tables, audit growth curves, simulate battle and gacha systems, and reverse-engineer spreadsheet formulas.
 - [3aKHP/prts-mcp](https://github.com/3aKHP/prts-mcp) [![3aKHP/prts-mcp MCP server](https://glama.ai/mcp/servers/3aKHP/prts-mcp/badges/score.svg)](https://glama.ai/mcp/servers/3aKHP/prts-mcp) 🐍 📇 ☁️ 🏠 - Arknights game data via the PRTS Wiki API, with auto-synced operator archives and voice lines for fan-work creation.
