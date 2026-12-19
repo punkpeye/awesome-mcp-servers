@@ -33,7 +33,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
 ## Clients
 
-Checkout [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/) and [glama.ai/mcp/clients](https://glama.ai/mcp/clients).
+- [stickno/mcp-web-auditor](https://github.com) 🐍 🏠 - Full-stack website auditor for SEO, HTTP security headers, parallel broken link scanning, `ClaudeBot` checks, and auto `/llms.txt` generation. 
 
 ## Remote Servers
 
