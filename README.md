@@ -129,6 +129,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🔮 - [Spirituality & Esoterica](#spirituality-and-esoterica)
 * 🏃 - [Sports](#sports)
 * 🎧 - [Support & Service Management](#support-and-service-management)
+* 🖥️ - [System Generationo](#system-generation)
 * 🌎 - [Translation Services](#translation-services)
 * 🎧 - [Text-to-Speech](#text-to-speech)
 * 🎙️ - [Speech-to-Text](#speech-to-text)
@@ -4987,6 +4988,9 @@ Tools for managing customer support, IT service management, and helpdesk operati
 - [selic/mcp-itglue](https://github.com/selic/mcp-itglue) [![selic/mcp-itglue MCP server](https://glama.ai/mcp/servers/selic/mcp-itglue/badges/score.svg)](https://glama.ai/mcp/servers/selic/mcp-itglue) 📇 ☁️ - IT Glue, the MSP documentation platform: semantic search over documentation, document and flexible-asset read/write, and role-based access control.
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🐍 ☁️ - Search, read, create and manage Confluence and Jira content, supporting Confluence Cloud, Jira Cloud and Jira Server/Data Center.
 - [tracegazer/invgate-service-desk-mcp](https://github.com/tracegazer/invgate-service-desk-mcp) [![tracegazer/invgate-service-desk-mcp MCP server](https://glama.ai/mcp/servers/tracegazer/invgate-service-desk-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tracegazer/invgate-service-desk-mcp) 🐍 ☁️ - InvGate Service Desk: incidents, users, knowledge base, assets, custom fields, workflows and time tracking, read-only by default with opt-in writes.
+
+### 🖥️ <a name="system-generation"></a>System Generation
+- [Harbormaster](https://github.com/Harbormaster-AI/harbormaster-mcp-server) - 🍎🪟🐧🐍📇#️⃣ ️☕🏠Engineer verified software systems using reusable domain models, executable engineering blueprints and declarative System-as-Code automation.
 
 ### 🌎 <a name="translation-services"></a>Translation Services
 
