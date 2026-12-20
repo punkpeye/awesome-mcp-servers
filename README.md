@@ -5549,3 +5549,4 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+- [ademolaaa/bethelmind-ai-b2b-esg-suite](https://github.com/ademolaaa/bethelmind-ai-b2b-esg-suite) 🐍 ☁️ - B2B lead & domain verification, LLM HTML-to-Markdown, SEO/SSL audits, and EU ESG compliance tools. [![ademolaaa/bethelmind-ai-b2b-esg-suite MCP server](https://glama.ai/mcp/servers/ademolaaa/bethelmind-ai-b2b-esg-suite/badges/score.svg)](https://glama.ai/mcp/servers/ademolaaa/bethelmind-ai-b2b-esg-suite)
