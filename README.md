@@ -4506,7 +4506,7 @@ MCP servers for job search and career platforms.
 - [MIt9/workatastartup-mcp](https://github.com/MIt9/workatastartup-mcp) [![MIt9/workatastartup-mcp MCP server](https://glama.ai/mcp/servers/MIt9/workatastartup-mcp/badges/score.svg)](https://glama.ai/mcp/servers/MIt9/workatastartup-mcp) 🐍 🏠 - MCP server for WorkAtAStartup — search startup job listings via Claude or Cursor.
 - [VerbatimCV/verbatimcv-mcp](https://github.com/VerbatimCV/verbatimcv-mcp) [![VerbatimCV/verbatimcv-mcp MCP server](https://glama.ai/mcp/servers/VerbatimCV/verbatimcv-mcp/badges/score.svg)](https://glama.ai/mcp/servers/VerbatimCV/verbatimcv-mcp) 🎖️ 🐍 ☁️ 🍎 🪟 🐧 - Official VerbatimCV server: parse CVs and resumes (PDF or DOCX, local file or URL) into versioned JSON where every candidate preference carries the verbatim quote it came from, nothing is invented, and hidden prompt injection is removed and reported. Free API key, no card.
 
-- [chetansaini53/fadujobs-mcp](https://github.com/chetansaini53/fadujobs-mcp) 🎖️ 📇 ☁️ - Official read-only remote MCP server for [FaduJobs](https://fadujobs.com) (`https://fadujobs.com/mcp`): search live direct-company jobs, companies, and disclosed salary benchmarks across tech and business roles. Free, no API key required.
+- [chetansaini53/fadujobs-mcp](https://github.com/chetansaini53/fadujobs-mcp) [![FaduJobs MCP connector](https://glama.ai/mcp/connectors/com.fadujobs/fadu-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.fadujobs/fadu-jobs) 🎖️ 📇 ☁️ - Official read-only remote MCP server for [FaduJobs](https://fadujobs.com) (`https://fadujobs.com/mcp`): search live direct-company jobs, companies, and disclosed salary benchmarks across tech and business roles. Free, no API key required.
 
 ### 🔒 <a name="security"></a>Security
 
