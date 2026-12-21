@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/carwashmath](https://github.com/mayleaf/carwashmath) [![mayleaf/carwashmath MCP server](https://glama.ai/mcp/servers/mayleaf/carwashmath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/carwashmath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency express tunnel car wash & mobile detailing unlimited-club frequency cannibalization, chemical cost, and weather-day EBITDA MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
