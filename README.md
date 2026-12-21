@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/laundrymath](https://github.com/mayleaf/laundrymath) [![mayleaf/laundrymath MCP server](https://glama.ai/mcp/servers/mayleaf/laundrymath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/laundrymath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency laundromat, wash-dry-fold & pickup/delivery turns-per-day, utility COGS, per-pound labor, and 5x NOI valuation MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
