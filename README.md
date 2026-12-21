@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/wellquote](https://github.com/mayleaf/wellquote) [![mayleaf/wellquote MCP server](https://glama.ai/mcp/servers/mayleaf/wellquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/wellquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency water-well drilling, submersible-pump & septic installer per-foot rock-drilling rig burden, casing BOM, and dry-hole margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
