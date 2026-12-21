@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/fencequote](https://github.com/mayleaf/fencequote) [![mayleaf/fencequote MCP server](https://glama.ai/mcp/servers/mayleaf/fencequote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/fencequote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency fence & deck contractor linear-foot post-spacing, concrete/gate BOM, rocky-soil auger labor, and crew margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
