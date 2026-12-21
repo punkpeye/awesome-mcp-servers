@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/pavequote](https://github.com/mayleaf/pavequote) [![mayleaf/pavequote MCP server](https://glama.ai/mcp/servers/mayleaf/pavequote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/pavequote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency concrete, asphalt paving & sealcoating cubic-yard/ton material yield, pump-truck burden, and crew day-rate margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
