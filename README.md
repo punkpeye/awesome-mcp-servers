@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/cranequote](https://github.com/mayleaf/cranequote) [![mayleaf/cranequote MCP server](https://glama.ai/mcp/servers/mayleaf/cranequote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/cranequote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency mobile crane rental, boom-truck rigging & heavy-lift portal-to-portal minimum, counterweight trucking, and wind-standby margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
