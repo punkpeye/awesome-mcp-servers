@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/towquote](https://github.com/mayleaf/towquote) [![mayleaf/towquote MCP server](https://glama.ai/mcp/servers/mayleaf/towquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/towquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency towing, roadside-assistance & impound-lot motor-club vs cash hook/mile, deadhead, and storage-lien margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
