@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/dumpquote](https://github.com/mayleaf/dumpquote) [![mayleaf/dumpquote MCP server](https://glama.ai/mcp/servers/mayleaf/dumpquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/dumpquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency roll-off dumpster rental & construction-debris hauling landfill tipping-fee overage, drop/swap yield, and extension margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
