@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/djquote](https://github.com/mayleaf/djquote) [![mayleaf/djquote MCP server](https://glama.ai/mcp/servers/mayleaf/djquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/djquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency wedding DJ, live band & event AV/lighting gear-amortization, door-to-door hourly yield, and peak-Saturday margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
