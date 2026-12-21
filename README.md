@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/lockquote](https://github.com/mayleaf/lockquote) [![mayleaf/lockquote MCP server](https://glama.ai/mcp/servers/mayleaf/lockquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/lockquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency mobile locksmith, commercial access-control & automotive key-fob call-out minimum, van-stock hardware, and LSA lead-bleed MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
