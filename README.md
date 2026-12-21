@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/washquote](https://github.com/mayleaf/washquote) [![mayleaf/washquote MCP server](https://glama.ai/mcp/servers/mayleaf/washquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/washquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency pressure-washing, soft-wash house/roof & commercial concrete GPM-flow production rate, SH bleach COGS, and bundle margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
