@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/gymmath](https://github.com/mayleaf/gymmath) [![mayleaf/gymmath MCP server](https://glama.ai/mcp/servers/mayleaf/gymmath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/gymmath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency CrossFit box, martial arts dojo & personal-training gym ARM, churn-ceiling, and 4:1 semi-private PT margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
