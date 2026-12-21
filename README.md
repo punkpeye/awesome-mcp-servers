@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/signquote](https://github.com/mayleaf/signquote) [![mayleaf/signquote MCP server](https://glama.ai/mcp/servers/mayleaf/signquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/signquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency commercial sign shop, channel-letter & fleet vehicle-wrap sq-ft material yield, bucket-truck install, and permit-margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
