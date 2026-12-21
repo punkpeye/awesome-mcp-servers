@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/vendingmath](https://github.com/mayleaf/vendingmath) [![mayleaf/vendingmath MCP server](https://glama.ai/mcp/servers/mayleaf/vendingmath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/vendingmath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency smart micro-market, vending route & claw/arcade operator commission split, spoilage, cashless fee, and payback MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
