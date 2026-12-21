@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/glassquote](https://github.com/mayleaf/glassquote) [![mayleaf/glassquote MCP server](https://glama.ai/mcp/servers/mayleaf/glassquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/glassquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency commercial glazing, frameless shower-door & auto-glass windshield breakage reserve, ADAS calibration, and crew margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
