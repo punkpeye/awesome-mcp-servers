@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/truckmath](https://github.com/mayleaf/truckmath) [![mayleaf/truckmath MCP server](https://glama.ai/mcp/servers/mayleaf/truckmath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/truckmath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency owner-operator & small trucking fleet rate-per-mile, deadhead bleed, factoring/dispatch, IFTA fuel tax, and detention-pay MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
