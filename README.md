@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/moldquote](https://github.com/mayleaf/moldquote) [![mayleaf/moldquote MCP server](https://glama.ai/mcp/servers/mayleaf/moldquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/moldquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency water-damage restoration, mold remediation & IICRC drying-equipment rental yield, TPA fee, and Xactimate margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
