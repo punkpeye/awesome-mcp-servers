@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/solarquote](https://github.com/mayleaf/solarquote) [![mayleaf/solarquote MCP server](https://glama.ai/mcp/servers/mayleaf/solarquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/solarquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency residential & commercial solar EPC $/watt redline, 30% loan dealer-fee, adder-sheet, and sales-rep commission margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
