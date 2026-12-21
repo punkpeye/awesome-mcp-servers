@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/embroidmath](https://github.com/mayleaf/embroidmath) [![mayleaf/embroidmath MCP server](https://glama.ai/mcp/servers/mayleaf/embroidmath/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/embroidmath) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency custom screen-printing, multi-head embroidery & DTF apparel stitch-count yield, setup amortization, and price-break MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
