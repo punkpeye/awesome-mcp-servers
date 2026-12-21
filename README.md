@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/labquote](https://github.com/mayleaf/labquote) [![mayleaf/labquote MCP server](https://glama.ai/mcp/servers/mayleaf/labquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/labquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency dental laboratory CAD/CAM zirconia crown, bridge & implant abutment disc-yield, remake-bleed, and courier margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
