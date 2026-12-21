@@ -2263,6 +2263,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [nteract/semiotic](https://github.com/nteract/semiotic) [![nteract/semiotic MCP server](https://glama.ai/mcp/servers/nteract/semiotic/badges/score.svg)](https://glama.ai/mcp/servers/nteract/semiotic) 📇 🏠 🍎 🪟 🐧 - Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas.
 
+- [tony-sha/pressplot](https://github.com/tony-sha/pressplot) [![tony-sha/pressplot MCP server](https://glama.ai/mcp/servers/tony-sha/pressplot/badges/score.svg)](https://glama.ai/mcp/servers/tony-sha/pressplot) 📇 🏠 🍎 🪟 🐧 - Zero-dependency deterministic SVG & interactive HTML chart and bespoke infographic engine (17 chart types, 9 art-directed themes, 15-rule anti-slop linter, fail-closed write sandbox).
+
 ### 📟 <a name="embedded-system"></a>Embedded System
 
 Provides access to documentation and shortcuts for working on embedded devices.
