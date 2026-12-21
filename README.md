@@ -2402,6 +2402,7 @@ Provides access to environmental data and nature-related tools, services and inf
 - [Zhonghao1995/agentic-swmm-workflow](https://github.com/Zhonghao1995/agentic-swmm-workflow) [![Zhonghao1995/agentic-swmm-workflow MCP server](https://glama.ai/mcp/servers/Zhonghao1995/agentic-swmm-workflow/badges/score.svg)](https://glama.ai/mcp/servers/Zhonghao1995/agentic-swmm-workflow) 📇 🐍 🏠 🍎 🪟 🐧 - EPA SWMM stormwater modelling workflow: model building, simulation runs, calibration, QGIS integration, climate scenarios and uncertainty analysis.
 
 ### 📂 <a name="file-systems"></a>File Systems
+- [wumuzi918-del/ocr-table-audit-mcp](https://github.com/wumuzi918-del/ocr-table-audit-mcp) 📇 🏠 - MCP server for auditing OCR-extracted spreadsheet tables (`.xlsx`/`.csv`) for column drift, merged headers, and numeric reconciliation alongside [Image to Excel](https://imagetoexcel.io/).
 
 Provides direct access to local file systems with configurable permissions. Enables AI models to read, write, and manage files within specified directories.
 
