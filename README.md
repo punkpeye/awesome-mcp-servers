@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/floralquote](https://github.com/mayleaf/floralquote) [![mayleaf/floralquote MCP server](https://glama.ai/mcp/servers/mayleaf/floralquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/floralquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency wedding & event florist wholesale stem-bunch waste, hardgoods amortization, 3.5x recipe markup, and strike-labor MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
