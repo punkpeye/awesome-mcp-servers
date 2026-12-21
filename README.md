@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/treequote](https://github.com/mayleaf/treequote) [![mayleaf/treequote MCP server](https://glama.ai/mcp/servers/mayleaf/treequote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/treequote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency tree removal, stump-grinding & arborist crew rigging/crane day-rate, 22% workers-comp, and storm-surge margin MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
