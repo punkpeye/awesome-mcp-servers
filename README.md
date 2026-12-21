@@ -108,6 +108,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
+- [mayleaf/boatquote](https://github.com/mayleaf/boatquote) [![mayleaf/boatquote MCP server](https://glama.ai/mcp/servers/mayleaf/boatquote/badges/score.svg)](https://glama.ai/mcp/servers/mayleaf/boatquote) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency marine repair, boatyard haul-out, bottom-paint & yacht-detailing per-foot labor, travel-lift burden, and winterization MCP server (stdio CLI + hosted Streamable HTTP).
 * 🎮 - [Gaming](#gaming)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
