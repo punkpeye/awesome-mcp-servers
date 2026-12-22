@@ -2263,6 +2263,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [nteract/semiotic](https://github.com/nteract/semiotic) [![nteract/semiotic MCP server](https://glama.ai/mcp/servers/nteract/semiotic/badges/score.svg)](https://glama.ai/mcp/servers/nteract/semiotic) 📇 🏠 🍎 🪟 🐧 - Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas.
 
+- [taibaosen/editorial-doc-mcp](https://github.com/taibaosen/editorial-doc-mcp) [![taibaosen/editorial-doc-mcp MCP server](https://glama.ai/mcp/servers/taibaosen/editorial-doc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/taibaosen/editorial-doc-mcp) 🐍 🏠 🍎 🪟 🐧 - Publication-grade Chinese/English 300 DPI editorial charts (including financial waterfall bridges), 16:9 widescreen PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks with automatic cross-platform CJK font discovery.
+
 ### 📟 <a name="embedded-system"></a>Embedded System
 
 Provides access to documentation and shortcuts for working on embedded devices.
