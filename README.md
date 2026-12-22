@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- [FateDial BaZi MCP](https://github.com/zsthimself/fatedial-bazi-mcp) - Deterministic Chinese calendar and cultural astrology MCP server powered by `tyme4ts` (Four Pillars BaZi with True Solar Time, Life K-Line, Ziwei Doushu, Chinese Almanac, compatibility, and 2027 Tai Sui). Local stdio, MIT licensed.
 
 <br />
 
