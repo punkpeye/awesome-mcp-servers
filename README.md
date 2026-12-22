@@ -3921,6 +3921,8 @@ Access and analyze application monitoring data. Enables AI models to review erro
 - [aayushmdesai/mcp-dotnet-diagnostics](https://github.com/aayushmdesai/mcp-dotnet-diagnostics) [![aayushmdesai/mcp-dotnet-diagnostics MCP server](https://glama.ai/mcp/servers/aayushmdesai/mcp-dotnet-diagnostics/badges/score.svg)](https://glama.ai/mcp/servers/aayushmdesai/mcp-dotnet-diagnostics) 🏠 🍎 🐧 - Live .NET runtime diagnostics: find memory leaks, GC pressure, LOH fragmentation and thread starvation in any running .NET process without code changes.
 - [LogneBudo/llmxray](https://github.com/LogneBudo/llmxray) [![LogneBudo/llmxray MCP server](https://glama.ai/mcp/servers/@LogneBudo/llmxray/badges/score.svg)](https://glama.ai/mcp/servers/@LogneBudo/llmxray) 📇 🏠 🍎 🪟 🐧 - Ask what went wrong with your own Ollama calls: lost prompt cache and the token where the prompt stopped matching, context overflow, a model running partly on CPU, tool schemas crowding the prompt. Last turn in numbers; which local models fit in video memory. Read-only.
 
+- [zyayoung/admuse-mcp](https://github.com/zyayoung/admuse-mcp) 🐍  - Plan and render video ads from one product photo using Tencent's open-source Admuse skill pack: `admuse_plan_ad` returns a matched recipe (sample/persona/effects) plus the exact prompt to run in Claude Code/Codex/WorkBuddy; catalog of 123 real outperforming ads, 119 personas and full skill workflow exposed as tools.
+
 ### 🎥 <a name="multimedia-process"></a>Multimedia Process
 
 Provides the ability to handle multimedia, such as audio and video editing, playback, format conversion, also includes video filters, enhancements, and so on
