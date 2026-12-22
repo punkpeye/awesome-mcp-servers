@@ -3147,6 +3147,7 @@ Connect AI agents to industrial equipment, machinery, and operational technology
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Allan-Ngugi-Nganga/sephira](https://github.com/Allan-Ngugi-Nganga/sephira) [![Allan-Ngugi-Nganga/sephira MCP server](https://glama.ai/mcp/servers/Allan-Ngugi-Nganga/sephira/badges/score.svg)](https://glama.ai/mcp/servers/Allan-Ngugi-Nganga/sephira) 🏎️ 🏠 🍎 🪟 🐧 - Local-first memory server for coding agents: captures transcripts Claude Code, Cursor, Codex, Gemini CLI, Antigravity and others already write to disk, and serves scoped MCP context with a hash-chained audit log, boundaries, OAuth 2.1/OIDC consent and deletion that propagates on sync. One Go binary; SQLite by default, opt-in Postgres + RLS.
 Persistent memory storage using knowledge graph structures. Enables AI models to maintain and query structured information across sessions.
 - [eddyflores100-lang/alethech](https://github.com/eddyflores100-lang/alethech) [![eddyflores100-lang/alethech MCP server](https://glama.ai/mcp/servers/eddyflores100-lang/alethech/badges/score.svg)](https://glama.ai/mcp/servers/eddyflores100-lang/alethech) 📇 🏠 🍎 🪟 🐧 - Verifiable Ed25519-signed agent memory chain with fail-closed verification; offline-first TF-IDF recall (zero LLM tokens at runtime), artifact audit, durable snapshots with zero secret leakage, and a measured 42-second disaster-recovery drill.
 
