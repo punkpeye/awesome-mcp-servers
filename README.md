@@ -5546,8 +5546,6 @@ Now Claude can answer questions about writing MCP servers and how they work
 <a href="https://star-history.com/#punkpeye/awesome-mcp-servers&Date">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
-- [JennieLi/saas-stack-audit](https://github.com/JennieLi/saas-stack-audit) [![JennieLi/saas-stack-audit MCP server](https://glama.ai/mcp/servers/JennieLi/saas-stack-audit/badges/score.svg)](https://glama.ai/mcp/servers/JennieLi/saas-stack-audit) 📇 🏠 - Statically scan Next.js + Supabase code for LLM cost, abuse, and scaling risks.
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />   
  </picture>
 </a>
