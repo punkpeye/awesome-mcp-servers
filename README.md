@@ -1345,6 +1345,7 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [bram2w/baserow](https://github.com/bram2w/baserow) - Baserow database integration: search and list tables, and create, read, update and delete rows.
 - [c4pt0r/mcp-server-tidb](https://github.com/c4pt0r/mcp-server-tidb) 🐍 ☁️ - TiDB database integration with schema inspection and query capabilities.
 - [centralmind/gateway](https://github.com/centralmind/gateway) 🏎️ 🏠 🍎 🪟 - Automatically generate APIs from database schema and data for PostgreSQL, ClickHouse, MySQL, Snowflake, BigQuery and Supabase.
+- [chopmark/chopmark](https://github.com/chopmark/chopmark) [![chopmark/chopmark MCP server](https://glama.ai/mcp/servers/chopmark/chopmark/badges/score.svg)](https://glama.ai/mcp/servers/chopmark/chopmark) 🎖️ 🦀 🏠 🍎 🐧 - Postgres and MySQL (preview) gate for agent writes: the agent proposes exact row changes, a person approves each on a local page, and each write gets a receipt.
 - [ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) 🐍 ☁️ 🏠 - DICOM integration to query, read and move medical images and reports from PACS and other DICOM-compliant systems.
 - [chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp) 🎖️ 🐍 ☁️ 🏠 - Access local and cloud Chroma instances for retrieval.
 - [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) 🐍 ☁️ - ClickHouse database integration with schema inspection and query capabilities.
