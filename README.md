@@ -1855,6 +1855,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [janreges/ai-distiller-mcp](https://github.com/janreges/ai-distiller) 🏎️ 🏠 - Extracts essential code structure from large codebases into an AI-digestible format so agents write code that correctly uses existing APIs.
 - [jasonjmcghee/claude-debugs-for-you](https://github.com/jasonjmcghee/claude-debugs-for-you) 📇 🏠 - VS Code extension and MCP server for language-agnostic automatic debugging via breakpoints and expression evaluation.
 - [jawdat6/fixgraph-mcp](https://github.com/jawdat6/fixgraph-mcp) [![jawdat6/fixgraph-mcp MCP server](https://glama.ai/mcp/servers/jawdat6/fixgraph-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jawdat6/fixgraph-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - Search and contribute to a community-verified knowledge base of engineering issues and fixes, with trust scores and fix verification.
+- [JennieLi/saas-stack-audit](https://github.com/JennieLi/saas-stack-audit) [![JennieLi/saas-stack-audit MCP server](https://glama.ai/mcp/servers/JennieLi/saas-stack-audit/badges/score.svg)](https://glama.ai/mcp/servers/JennieLi/saas-stack-audit) 📇 🏠 - Statically scan  Next.js + Supabase code for LLM cost, abuse, and scaling risks.
 - [jetbrains/mcpProxy](https://github.com/JetBrains/mcpProxy) 🎖️ 📇 🏠 - Work with JetBrains IDEs such as IntelliJ, PyCharm, WebStorm and Android Studio.
 - [jiezeng2004-design/PatchWarden](https://github.com/jiezeng2004-design/PatchWarden) [![jiezeng2004-design/safe-bifrost MCP server](https://glama.ai/mcp/servers/jiezeng2004-design/safe-bifrost/badges/score.svg)](https://glama.ai/mcp/servers/jiezeng2004-design/safe-bifrost) 📇 🏠 🪟 - Local-first safety and verification layer for coding agents: workspace confinement, command allowlists, scope-violation detection and auditable task evidence.
 - [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) 📇 🏠 🍎 - Securely store and access API keys across projects using the macOS Keychain.
@@ -5546,7 +5547,7 @@ Now Claude can answer questions about writing MCP servers and how they work
 <a href="https://star-history.com/#punkpeye/awesome-mcp-servers&Date">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" /> 
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
