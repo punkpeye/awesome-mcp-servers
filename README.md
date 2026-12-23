@@ -2160,6 +2160,10 @@ Tools and integrations that enhance the development workflow and environment man
 - [SimoesCTT/ferrilint-mcp](https://github.com/SimoesCTT/ferrilint-mcp) 🐍 🏠 - Audit RPM spec files and ELF hardening from AI agents.
 - [SimoesCTT/tesseract-mcp](https://github.com/SimoesCTT/tesseract-mcp) 🐍 🏠 - Authorized SQL injection candidate probing for AI agents.
 - [SimoesCTT/unic-mcp](https://github.com/SimoesCTT/unic-mcp) 🐍 🏠 - Compile and run UniC programs (7 back ends) from AI agents.
+- [SimoesCTT/riemann-mcp](https://github.com/SimoesCTT/riemann-mcp) 🐍 🏠 - Car/truck fleet health triage and time-series anomaly forecasting (Riemann-CTT Reservoir) for AI agents.
+- [SimoesCTT/aera-quantum-mcp](https://github.com/SimoesCTT/aera-quantum-mcp) 🐍 🏠 - Quantum circuit statevector simulation (CTT Quantum Engine) for AI agents.
+- [SimoesCTT/vega-calc-mcp](https://github.com/SimoesCTT/vega-calc-mcp) 🐍 🏠 - Vega keystroke scientific calculator, strict left-to-right evaluation, for AI agents.
+- [SimoesCTT/constantine-mcp](https://github.com/SimoesCTT/constantine-mcp) 🐍 🏠 - Read-only Constantine robotics fleet status and fault lookup for AI agents.
 
 ### 🔒 <a name="delivery"></a>Delivery
 
