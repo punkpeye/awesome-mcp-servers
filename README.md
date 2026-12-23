@@ -5140,6 +5140,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [zach-snell/bbkt](https://github.com/zach-snell/bbkt) [![bbkt MCP server](https://glama.ai/mcp/servers/zach-snell/bbkt/badges/score.svg)](https://glama.ai/mcp/servers/zach-snell/bbkt) 🏎️ ☁️ 🍎 🪟 🐧 - Bitbucket Cloud workspaces, repos, PRs, pipelines, issues and source code, hiding tools the API key cannot use.
 - [zarcherlot/code-relay](https://github.com/zarcherlot/code-relay) [![zarcherlot/code-relay MCP server](https://glama.ai/mcp/servers/zarcherlot/code-relay/badges/score.svg)](https://glama.ai/mcp/servers/zarcherlot/code-relay) 🏎️ 🏠 🍎 🪟 🐧 - Branch-scoped runbooks and cross-machine verification with auditable receipts for coding agents.
 - [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) [![zereight/gitlab-mcp MCP server](https://glama.ai/mcp/servers/zereight/gitlab-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zereight/gitlab-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - GitLab REST/GraphQL API: projects, merge requests, issues, pipelines, wikis, releases and more, for gitlab.com or self-hosted instances.
+- [zorzalabs/scarfile](https://github.com/zorzalabs/scarfile) [![zorzalabs/scarfile MCP server](https://glama.ai/mcp/servers/zorzalabs/scarfile/badges/score.svg)](https://glama.ai/mcp/servers/zorzalabs/scarfile) 🐍 🏠 🍎 🐧 - Mines reverts, bugfixes and workarounds from local git history, anchors them to code symbols, and warns before an agent edits something that broke before.
 
 ### 🏢 <a name="workplace-and-productivity"></a>Workplace & Productivity
 
