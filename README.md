@@ -4637,6 +4637,7 @@ MCP servers for job search and career platforms.
 - [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) 🐍 🏠 🍎 🪟 🐧 - Binary Ninja plugin and bridge for automating binary analysis and reverse engineering.
 - [fr0gger/MCP_Security](https://github.com/fr0gger/MCP_Security) 📇 ☁️ - Query the ORKL API to fetch threat reports, analyze threat actors and retrieve intelligence sources.
 - [Gaffx/volatility-mcp](https://github.com/Gaffx/volatility-mcp) - Memory forensics with Volatility 3, exposing plugins such as pslist and netscan through REST APIs.
+- [gauravch-code/dependency-track-mcp](https://github.com/gauravch-code/dependency-track-mcp) [![gauravch-code/dependency-track-mcp MCP server](https://glama.ai/mcp/servers/gauravch-code/dependency-track-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gauravch-code/dependency-track-mcp) 🐍 🏠 🍎 🪟 🐧 - Triage OWASP Dependency-Track vulnerabilities: ranks findings by CISA KEV and EPSS, finds affected projects, compares versions, and records VEX decisions after you approve them.
 - [gbrigandi/mcp-server-cortex](https://github.com/gbrigandi/mcp-server-cortex) 🦀 🏠 🍎 🪟 🐧 - Cortex integration for observable analysis and automated security responses.
 - [gbrigandi/mcp-server-thehive](https://github.com/gbrigandi/mcp-server-thehive) 🦀 🏠 🍎 🪟 🐧 - TheHive integration for collaborative security incident response and case management.
 - [gbrigandi/mcp-server-wazuh](https://github.com/gbrigandi/mcp-server-wazuh) 🦀 🏠 🍎 🪟 🐧 - Access real-time security alerts and event data from Wazuh SIEM.
