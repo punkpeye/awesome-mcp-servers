@@ -2295,7 +2295,6 @@ Provides access to documentation and shortcuts for working on embedded devices.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) [![emirmrkaljevic/usb-rea MCP server](https://glama.ai/mcp/servers/emirmrkaljevic/usb-rea/badges/score.svg)](https://glama.ai/mcp/servers/emirmrkaljevic/usb-rea) 🐍 🏠 🍎 🪟 🐧 📟 - Reverse engineer USB gadgets: capture vendor-app traffic (usbmon/USBPcap), infer the protocol with frame-level evidence and generate a pyusb driver. Replay requires human confirmation.
 - [Gearotons/servomotor-mcp](https://github.com/Gearotons/servomotor-mcp) [![Gearotons/servomotor-mcp MCP server](https://glama.ai/mcp/servers/Gearotons/servomotor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Gearotons/servomotor-mcp) 🎖️ 🐍 🏠 📟 🍎 🪟 🐧 - Control the Gearotons M17 open-source closed-loop NEMA-17 servomotor over RS-485: port discovery, motor auto-detection and the full firmware command set.
 - [aimdb-dev/aimdb](https://github.com/aimdb-dev/aimdb/tree/main/tools/aimdb-mcp) [![aimdb-dev/aimdb MCP server](https://glama.ai/mcp/servers/aimdb-dev/aimdb/badges/score.svg)](https://glama.ai/mcp/servers/aimdb-dev/aimdb) 🦀 📟 🏠 - Inspect and debug live AimDB nodes, from microcontrollers on a serial port to a cloud hub: records, schemas, dependency graph and metrics.
-- [zorzalabs/scarfile](https://github.com/zorzalabs/scarfile) 🐍 🏠 🍎 🐧 - Local-first git archaeology CLI and read-only MCP server that mines past bugfixes, reverts, and workarounds from git history and anchors them to Tree-sitter AST symbols.
 
 ### 🎓 <a name="education"></a>Education
 
@@ -5140,6 +5139,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [zach-snell/bbkt](https://github.com/zach-snell/bbkt) [![bbkt MCP server](https://glama.ai/mcp/servers/zach-snell/bbkt/badges/score.svg)](https://glama.ai/mcp/servers/zach-snell/bbkt) 🏎️ ☁️ 🍎 🪟 🐧 - Bitbucket Cloud workspaces, repos, PRs, pipelines, issues and source code, hiding tools the API key cannot use.
 - [zarcherlot/code-relay](https://github.com/zarcherlot/code-relay) [![zarcherlot/code-relay MCP server](https://glama.ai/mcp/servers/zarcherlot/code-relay/badges/score.svg)](https://glama.ai/mcp/servers/zarcherlot/code-relay) 🏎️ 🏠 🍎 🪟 🐧 - Branch-scoped runbooks and cross-machine verification with auditable receipts for coding agents.
 - [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) [![zereight/gitlab-mcp MCP server](https://glama.ai/mcp/servers/zereight/gitlab-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zereight/gitlab-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - GitLab REST/GraphQL API: projects, merge requests, issues, pipelines, wikis, releases and more, for gitlab.com or self-hosted instances.
+- [zorzalabs/scarfile](https://github.com/zorzalabs/scarfile) [![zorzalabs/scarfile MCP server](https://glama.ai/mcp/servers/zorzalabs/scarfile/badges/score.svg)](https://glama.ai/mcp/servers/zorzalabs/scarfile) 🐍 🏠 🍎 🐧 - Mines reverts, bugfixes and workarounds from local git history, anchors them to code symbols, and warns before an agent edits something that broke before.
 
 ### 🏢 <a name="workplace-and-productivity"></a>Workplace & Productivity
 
