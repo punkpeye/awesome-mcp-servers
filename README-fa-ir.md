@@ -648,6 +648,7 @@
 دسترسی مستقیم به سیستم‌های فایل محلی با مجوزهای قابل تنظیم را فراهم می‌کند. به مدل‌های هوش مصنوعی امکان خواندن، نوشتن و مدیریت فایل‌ها در دایرکتوری‌های مشخص شده را می‌دهد.
 
 - [8b-is/smart-tree](https://github.com/8b-is/smart-tree) 🦀 🏠 🍎 🪟 🐧 - تجسم دایرکتوری بومی هوش مصنوعی با تحلیل معنایی، فرمت‌های فوق فشرده برای مصرف هوش مصنوعی و کاهش ۱۰ برابری توکن. از حالت کوانتومی-معنایی با دسته‌بندی هوشمند فایل پشتیبانی می‌کند.
+- [Amirmahmoud-Rashidi/light-mft-indexer](https://github.com/Amirmahmoud-Rashidi/light-mft-indexer) [![Amirmahmoud-Rashidi/light-mft-indexer MCP server](https://glama.ai/mcp/servers/Amirmahmoud-Rashidi/light-mft-indexer/badges/score.svg)](https://glama.ai/mcp/servers/Amirmahmoud-Rashidi/light-mft-indexer) 📇 🏠 🪟 - فهرست‌سازی حجم‌های NTFS از MFT در SQLite؛ سپس جستجو و فیلتر فایل‌ها و بررسی میزان استفاده از دیسک و بزرگ‌ترین فایل‌ها و پوشه‌ها.
 - [box/mcp-server-box-remote](https://github.com/box/mcp-server-box-remote/) 🎖️ ☁️ - سرور Box MCP به عامل‌های هوش مصنوعی شخص ثالث اجازه می‌دهد به طور امن و یکپارچه به محتوای Box دسترسی داشته باشند و از ابزارهایی مانند جستجو، پرسیدن سؤال از فایل‌ها و پوشه‌ها و استخراج داده استفاده کنند.
 - [cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py) 🐍 🏠 - به اشتراک گذاشتن زمینه کد با LLMها از طریق MCP یا کلیپ‌بورد
 - [exoticknight/mcp-file-merger](https://github.com/exoticknight/mcp-file-merger) 🏎️ 🏠 - ابزار ادغام فایل، مناسب برای محدودیت‌های طول چت هوش مصنوعی.
