@@ -4025,7 +4025,7 @@ Provides the ability to handle multimedia, such as audio and video editing, play
 - [industriesfatty-spec/fattly-mcp](https://github.com/industriesfatty-spec/fattly-mcp) [![industriesfatty-spec/fattly-mcp MCP server](https://glama.ai/mcp/servers/industriesfatty-spec/fattly-mcp/badges/score.svg)](https://glama.ai/mcp/servers/industriesfatty-spec/fattly-mcp) 📇 ☁️ - Generate AI images, video, voiceovers, avatars and UGC ads with many models via Fattly.
 - [zhitongblog/unflick](https://github.com/zhitongblog/unflick) [![zhitongblog/unflick MCP server](https://glama.ai/mcp/servers/zhitongblog/unflick/badges/score.svg)](https://glama.ai/mcp/servers/zhitongblog/unflick) 🎖️ 🦀 🏠 🍎 🪟 🐧 - Drive the unflick desktop video player over stdio (`unflick --mcp`): play local files, discs and 30+ streaming-site URLs, search and summarize transcripts with speaker diarization, generate subtitles locally with whisper.cpp, capture contact sheets and detect scenes, cut clips or GIFs, equalize audio, cast via DLNA, and search a media library.
 ### 🖥️ <a name="os-automation"></a>OS Automation
-- [jiuyuechuwuhao/omnibridge](https://github.com/jiuyuechuwuhao/omnibridge) 📇 🏠 🍎 - Zero-dependency MCP server giving cloud AI agents (Muse, AWS Quick, ChatGPT Web) local Mac hands: 76 tools for files, shell, Obsidian, Feishu, fframes & macOS AX.
+- [jiuyuechuwuhao/omnibridge-mcp](https://github.com/jiuyuechuwuhao/omnibridge-mcp) 📇 🏠 🍎 - Zero-dependency MCP server giving cloud AI agents (Muse, AWS Quick, ChatGPT Web) local Mac hands: 76 tools for files, shell, Obsidian, Feishu, fframes & macOS AX.
 
 Servers for controlling the desktop operating system: screenshots, window management, mouse/keyboard input injection, and system-level automation.
 
