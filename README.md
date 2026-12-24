@@ -3145,6 +3145,7 @@ Connect AI agents to industrial equipment, machinery, and operational technology
 - [FoundryNet/forge-mcp](https://github.com/FoundryNet/forge-mcp) 🐍 ☁️ - Connect AI agents to industrial equipment across protocols and manufacturers: cross-OEM telemetry normalization, health index and failure prediction.
 - [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) [![LGDiMaggio/predictive-maintenance-mcp MCP server](https://glama.ai/mcp/servers/LGDiMaggio/predictive-maintenance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/LGDiMaggio/predictive-maintenance-mcp) 🐍 🏠 - Industrial predictive maintenance: vibration analysis, bearing fault diagnosis (ISO 20816-3) and diagnostic reports.
 - [purinzan/gx3-cli-mcp](https://github.com/purinzan/gx3-cli-mcp) [![purinzan/gx3-cli-mcp MCP server](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp/badges/score.svg)](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp) 🐍 🏠 🪟 - Unofficial, read-only analysis of Mitsubishi MELSEC GX Works3 PLC projects: trace ladder logic, find device reads and writes and search device comments.
+- [xxx0438/jev-decision](https://github.com/xxx0438/jev-decision) 🐍 🏠 - Local stdio MCP server for Jev structured decisions and InquiryOS industrial inquiry classification, browsing, and local import. Personal noncommercial use.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
