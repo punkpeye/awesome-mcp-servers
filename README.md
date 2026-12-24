@@ -5143,6 +5143,7 @@ Interact with Git repositories and version control platforms. Enables repository
 
 ### 🏢 <a name="workplace-and-productivity"></a>Workplace & Productivity
 
+- [1576025821/mcp-feishu-notion-sync](https://github.com/1576025821/mcp-feishu-notion-sync) 📇 🏠 🪟 🍎 🐧 - Two-way sync between Feishu (Lark) Bitable and Notion databases: 11 tools for Claude/Codex to read/write Feishu docs, Bitable records and Notion pages, with configurable conflict strategies; zero-dependency, plug-and-play.
 - [A1-x-Tech/mcp-google-contacts](https://github.com/A1-x-Tech/mcp-google-contacts) [![A1-x-Tech/mcp-google-contacts MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-contacts/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-contacts) 📇 ☁️ - Google Contacts (People API): search, create, update and delete contacts, and manage contact groups.
 - [A1-x-Tech/mcp-google-docs](https://github.com/A1-x-Tech/mcp-google-docs) [![A1-x-Tech/mcp-google-docs MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-docs/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-docs) 📇 ☁️ - Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments.
 - [A1-x-Tech/mcp-google-forms](https://github.com/A1-x-Tech/mcp-google-forms) [![A1-x-Tech/mcp-google-forms MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-forms/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-forms) 📇 ☁️ - Google Forms: create and publish forms, manage questions and read responses.
