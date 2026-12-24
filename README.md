@@ -338,6 +338,7 @@ MCP servers for creating, coordinating, and executing agreements: commitments, e
 ### 🎨 <a name="art-and-culture"></a>Art & Culture
 
 Access and explore art collections, cultural heritage, and museum databases. Enables AI models to search and analyze artistic and cultural content.
+- [wallsideapp/wallside-mcp](https://github.com/wallsideapp/wallside-mcp) [![wallsideapp/wallside-mcp MCP server](https://glama.ai/mcp/connectors/com.thewallside/wallside/badges/score.svg)](https://glama.ai/mcp/connectors/com.thewallside/wallside) 📇 ☁️ - Free, read-only Remote MCP server (zero API key) for 14,800+ open-access museum artworks from 459 institutions, OKLab wall-colour frame matching, gallery wall layout planning, and 300 DPI print/framing calculators (`https://thewallside.com/mcp`).
 - [AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP) [![AceDataCloud/MCPFlux MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux/badges/score.svg)](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux) 🐍 ☁️ - Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API.
 - [musajala/musajala-mcp](https://github.com/musajala/musajala-mcp) [![musajala/musajala-mcp MCP server](https://glama.ai/mcp/servers/musajala/musajala-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musajala/musajala-mcp) 📇 ☁️ - Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets.
 
