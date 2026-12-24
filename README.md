@@ -2250,6 +2250,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [marzukia/charted](https://github.com/marzukia/charted) [![marzukia/charted MCP server](https://glama.ai/mcp/servers/marzukia/charted/badges/score.svg)](https://glama.ai/mcp/servers/marzukia/charted) 🐍 🏠 🍎 🪟 🐧 - Render bar, line, pie, scatter and other charts from JSON or CSV to SVG, HTML, PNG or data URL, with built-in themes.
 
+- [morliont/causal-loop-diagram-generator](https://github.com/morliont/causal-loop-diagram-generator) [![morliont/causal-loop-diagram-generator MCP server](https://glama.ai/mcp/servers/morliont/causal-loop-diagram-generator/badges/score.svg)](https://glama.ai/mcp/servers/morliont/causal-loop-diagram-generator) 📛 ☁️ - Draw causal loop diagrams in AI conversations: the agent drafts the diagram from a problem description, edits it on request and every diagram gets a shareable public link; hosted MCP endpoint at loops.thijsmorlion.com/mcp (Streamable HTTP, no authentication).
+
 - [MS-Teja/Glyphic](https://github.com/MS-Teja/Glyphic) [![MS-Teja/Glyphic MCP server](https://glama.ai/mcp/servers/MS-Teja/Glyphic/badges/score.svg)](https://glama.ai/mcp/servers/MS-Teja/Glyphic) 📇 🏠 - Generate architecture, ERD, sequence, flowchart, Gantt and other diagrams from structured JSON as SVG or PNG, without a headless browser.
 
 - [nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec) [![nuncaeslupus/drawspec MCP server](https://glama.ai/mcp/servers/nuncaeslupus/drawspec/badges/score.svg)](https://glama.ai/mcp/servers/nuncaeslupus/drawspec) 🐍 🏠 🍎 🪟 🐧 - Declarative JSON diagram spec rendered to themeable SVG. The format has no coordinates, so an LLM can write a correct diagram; `validate`, `render` and `kinds` tools.
