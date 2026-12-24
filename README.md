@@ -4499,6 +4499,8 @@ Tools for conducting research, surveys, interviews, and data collection.
 - [ak10082247-max/stealthguard-402](https://github.com/ak10082247-max/stealthguard-402) [![ak10082247-max/stealthguard-402 MCP server](https://glama.ai/mcp/servers/ak10082247-max/stealthguard-402/badges/score.svg)](https://glama.ai/mcp/servers/ak10082247-max/stealthguard-402) 🐍 ☁️ 🏠 - Stealth web scraper bypassing Cloudflare anti-bot via Scrapling, extracts clean DOM to Markdown, and sanitizes prompt injections with x402 micropayments on Base.
 - [smeet666/mcp-tvsubtitles](https://github.com/smeet666/mcp-tvsubtitles) [![smeet666/mcp-tvsubtitles MCP server](https://glama.ai/mcp/servers/smeet666/mcp-tvsubtitles/badges/score.svg)](https://glama.ai/mcp/servers/smeet666/mcp-tvsubtitles) 📇 ☁️ 🍎 🪟 🐧 - Search television series on tvsubtitles.net, read which languages cover each episode of a season, and read one subtitle's record with the release it was cut for. Reads the catalogue and links to the page a reader downloads from. No API key. `npx -y mcp-tvsubtitles`
 
+- [zzhjjd100-dot/signal-brief-lite](https://github.com/zzhjjd100-dot/signal-brief-lite) [![zzhjjd100-dot/signal-brief-lite MCP server](https://glama.ai/mcp/servers/zzhjjd100-dot/signal-brief-lite/badges/score.svg)](https://glama.ai/mcp/servers/zzhjjd100-dot/signal-brief-lite) 🐍 🏠 - News-brief MCP server: fetch RSS/Atom feeds into local SQLite, deduplicate items across sources, build Markdown briefs, and add daily hot-topic rankings and watched-topic tracking. Python stdlib only, no LLM or API keys.
+
 ### 💼 <a name="jobs"></a>Jobs
 
 MCP servers for job search and career platforms.
