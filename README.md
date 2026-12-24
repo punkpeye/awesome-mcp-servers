@@ -902,6 +902,8 @@ Code execution servers. Allow LLMs to execute code in a secure environment, e.g.
 
 ### 🤖 <a name="coding-agents"></a>Coding Agents
 
+- [vesofts/dwb](https://github.com/vesofts/dwb) 🏎️ ☁️ 🏠 🍎 🪟 🐧 - Remote Streamable HTTP MCP server (`https://getdwb.com/mcp`) and 10 MB auditable Go local host that lets US VPS or cloud coding agents (Claude Code, Codex CLI, Cursor) edit files and run commands on your Mac, Linux servers, Raspberry Pi, and NAS without SSH, port forwarding, or file sync, with Web Console approvals and red-green diffs.
+
 - [calligraphysystems/vibe-hardware-mcp](https://github.com/calligraphysystems/vibe-hardware-mcp) [![calligraphysystems/vibe-hardware-mcp MCP server](https://glama.ai/mcp/servers/calligraphysystems/vibe-hardware-mcp/badges/score.svg)](https://glama.ai/mcp/servers/calligraphysystems/vibe-hardware-mcp) 🐍 ☁️ - Autonomous PCB routing and native KiCad DRC verification MCP server for hardware engineers and vibe-coding agents (KiCad, Altium, Eagle, Specctra DSN).
 - [ly8427/mcp-review-board](https://github.com/ly8427/mcp-review-board) [![ly8427/mcp-review-board MCP server](https://glama.ai/mcp/servers/ly8427/mcp-review-board/badges/score.svg)](https://glama.ai/mcp/servers/ly8427/mcp-review-board) 🐍 🏠 🍎 🪟 🐧 - Localhost review board where different coding agents (Claude Code, Codex, OpenCode, Trae, ZCode) review each other's work: objections must state flip conditions, revisions clear all verdicts, resolution requires the whole active quorum, and every vote is append-only audited. Ships its own audited self-review history as evidence. Install: `pipx install mcp-review-board`.
 Full coding agents that enable LLMs to read, edit, and execute code and solve general programming tasks completely autonomously.
