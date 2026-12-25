@@ -3813,7 +3813,7 @@ Tools for creating and editing marketing content, working with web meta data, pr
 - [prepublish/prepublish-mcp](https://github.com/prepublish/prepublish-mcp) [![prepublish/prepublish-mcp MCP server](https://glama.ai/mcp/servers/prepublish/prepublish-mcp/badges/score.svg)](https://glama.ai/mcp/servers/prepublish/prepublish-mcp) 🎖️ 📇 ☁️ - Audit YouTube scripts before recording: hook, structure and pacing scores, drop-off passages, policy and inauthentic-content checks, and runtime estimates.
 - [verma6uc/mach-gtm-mcp](https://github.com/verma6uc/mach-gtm-mcp) [![verma6uc/mach-gtm-mcp MCP server](https://glama.ai/mcp/servers/verma6uc/mach-gtm-mcp/badges/score.svg)](https://glama.ai/mcp/servers/verma6uc/mach-gtm-mcp) 📇 🏠 🍎 🪟 🐧 - Five outbound sales helpers for B2B teams: build an ICP, draft a cold email or LinkedIn message from a buying signal you provide, get a prospect research checklist, score a lead 0-100 against your ICP, and lay out a multi-touch sequence. Works only from what you give it; it does not look anything up or send anything.
 
-- [xxrenzhe/ppcdraft-mcp](https://github.com/xxrenzhe/ppcdraft-mcp) 📇 ☁️ - Draft-first Google Search Ads MCP server: unlimited read-only wasted-spend audits, URL-to-RSA campaign drafting (created PAUSED), universal S2S revenue postbacks, and human approval before spending.
+- [xxrenzhe/ppcdraft-mcp](https://github.com/xxrenzhe/ppcdraft-mcp) 📇 ☁️ - Checks Google Search ads in all your accounts every night, and drafts changes that go live only when you press Apply.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
