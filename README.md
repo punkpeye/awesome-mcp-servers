@@ -4913,6 +4913,8 @@ Astrology, tarot, numerology, Vedic systems, Human Design and other divinatory o
 - [personalxz000001-debug/white-whale-bazi](https://github.com/personalxz000001-debug/white-whale-bazi) [![personalxz000001-debug/white-whale-bazi MCP server](https://glama.ai/mcp/servers/personalxz000001-debug/white-whale-bazi/badges/score.svg)](https://glama.ai/mcp/servers/personalxz000001-debug/white-whale-bazi) 🐍 🏠 🍎 🪟 🐧 - Deterministic True Solar Time (VSOP87D, historical DST), Four Pillars Bazi, classical texts lookup, and Jingfang Liuyao hexagram engine built with pure Python stdlib.
 - [socraticsurge/telugu-calendar-utilities](https://github.com/socraticsurge/telugu-calendar-utilities) [![socraticsurge/telugu-calendar-utilities MCP server](https://glama.ai/mcp/servers/socraticsurge/telugu-calendar-utilities/badges/score.svg)](https://glama.ai/mcp/servers/socraticsurge/telugu-calendar-utilities) 🐍 🏠 - Telugu Panchangam (Hindu almanac): tithi, nakshatra, muhurta windows, festivals, good-day finder, gochara transits and daily rasi phalalu.
 
+- [vicmini/find-my-arcana-mcp](https://github.com/vicmini/find-my-arcana-mcp) [![vicmini/find-my-arcana-mcp MCP server](https://glama.ai/mcp/servers/vicmini/find-my-arcana-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vicmini/find-my-arcana-mcp) 📇 🏠 🍎 🪟 🐧 - Deterministic Major Arcana tarot birth card, 2027 yearly arcana, arcana compatibility, 3-card karmic tail, and 32-number arcana chart (destiny matrix) calculator. Zero external dependencies, fully local stdio. Official MCP for findmyarcana.com. Install: `npx -y find-my-arcana-mcp`.
+
 ### 🏃 <a name="sports"></a>Sports
 
 Tools for accessing sports-related data, results, and statistics.
