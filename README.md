@@ -339,6 +339,7 @@ MCP servers for creating, coordinating, and executing agreements: commitments, e
 
 Access and explore art collections, cultural heritage, and museum databases. Enables AI models to search and analyze artistic and cultural content.
 - [AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP) [![AceDataCloud/MCPFlux MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux/badges/score.svg)](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux) 🐍 ☁️ - Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API.
+- [icaromol/mcpic](https://github.com/icaromol/mcpic) [![icaromol/mcpic MCP server](https://glama.ai/mcp/servers/icaromol/mcpic/badges/score.svg)](https://glama.ai/mcp/servers/icaromol/mcpic) 📇 🏠 🪟 🐧 - Trace images to SVG, blur or pixelate them, and redact secrets in screenshots. Runs locally.
 - [musajala/musajala-mcp](https://github.com/musajala/musajala-mcp) [![musajala/musajala-mcp MCP server](https://glama.ai/mcp/servers/musajala/musajala-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musajala/musajala-mcp) 📇 ☁️ - Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets.
 
 - [AceDataCloud/MCPNanoBanana](https://github.com/AceDataCloud/MCPNanoBanana) [![AceDataCloud/MCPNanoBanana MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPNanoBanana/badges/score.svg)](https://glama.ai/mcp/servers/AceDataCloud/MCPNanoBanana) 🐍 ☁️ - Nano Banana image generation and editing, including virtual try-on and product placement in realistic scenes.
