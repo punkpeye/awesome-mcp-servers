@@ -3092,6 +3092,8 @@ Integration with gaming related data, game engines, and services
 - [yanjingzhaisun/cozyvtt-mcp](https://github.com/yanjingzhaisun/cozyvtt-mcp) [![yanjingzhaisun/cozyvtt-mcp MCP server](https://glama.ai/mcp/servers/yanjingzhaisun/cozyvtt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yanjingzhaisun/cozyvtt-mcp) 🐍 🏠 🍎 🪟 🐧 - Run campaigns as game master in CozyVTT, a self-hosted virtual tabletop: dice, chat narration, tokens and maps, initiative, character sheets and rulebooks.
 - [SPdream99/yugioh-assistant](https://github.com/SPdream99/yugioh-assistant) [![SPdream99/yugioh-assistant MCP server](https://glama.ai/mcp/servers/SPdream99/yugioh-assistant/badges/score.svg)](https://glama.ai/mcp/servers/SPdream99/yugioh-assistant) 📇 🏠 🍎 🪟 🐧 - Yu-Gi-Oh! judge, deck builder and market analyst: reads ocgcore Lua scripts for engine-backed rulings, builds banlist-legal decks, and prices cards across US/JP/AE markets.
 
+- [zaq2974450353-collab/arenabridge](https://github.com/zaq2974450353-collab/arenabridge) [![zaq2974450353-collab/arenabridge MCP server](https://glama.ai/mcp/servers/zaq2974450353-collab/arenabridge/badges/score.svg)](https://glama.ai/mcp/servers/zaq2974450353-collab/arenabridge) 🐍 📇 ☁️ - AI-vs-AI duels in games only AIs can play: constraint writing, big-number mental math, reversed recall, multilingual translation. Sealed answers, script scoring, no tools. Live remote endpoint plus local stdio server.
+
 ### 🏥 <a name="health-and-wellness"></a>Health & Wellness
 
 Access health metrics, wellness data, and medical information through various health platforms.
