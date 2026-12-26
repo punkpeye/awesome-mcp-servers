@@ -5334,6 +5334,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [awwaiid/mcp-server-taskwarrior](https://github.com/awwaiid/mcp-server-taskwarrior) 🏠 📇 - Basic local Taskwarrior usage: add, update and remove tasks.
 - [microsoft/mcp](https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server) 🎖️ #️⃣ ☁️ - Access Azure services including Storage, Cosmos DB and Azure Monitor.
 - [Badhansen/notion-mcp](https://github.com/Badhansen/notion-mcp) 🐍 ☁️ - Manage personal todo lists via Notion's API.
+- [bartbaszt/homebox-mcp](https://github.com/bartbaszt/homebox-mcp) [![bartbaszt/homebox-mcp MCP server](https://glama.ai/mcp/servers/bartbaszt/homebox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartbaszt/homebox-mcp) 📇 🏠 🍎 🪟 🐧 - Unofficial server for Homebox, the self-hosted home inventory: search and edit items, locations, tags, photos and maintenance records, and run bulk imports. Has a read-only mode, and destructive tools require confirmation.
 - [bart6114/my-bear-mcp-server](https://github.com/bart6114/my-bear-mcp-server/) 📇 🏠 🍎 - Read notes and tags from the Bear note-taking app directly from its SQLite database.
 - [billster45/mcp-chatgpt-responses](https://github.com/billster45/mcp-chatgpt-responses) 🐍 ☁️ - Talk to ChatGPT and use its web search capability.
 - [blurrah/mcp-graphql](https://github.com/blurrah/mcp-graphql) 📇 ☁️ - Query GraphQL servers.
