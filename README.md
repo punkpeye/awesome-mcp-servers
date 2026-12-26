@@ -3668,6 +3668,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 - [ArtBreguez/greeks-mcp](https://github.com/ArtBreguez/greeks-mcp) [![ArtBreguez/greeks-mcp MCP server](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ArtBreguez/greeks-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Live options analytics: Greeks, GEX/DEX and gamma flip, max pain, unusual flow, IV surface, expected move, term structure, a screener and GEX heatmap.
 
 ### 🎯 <a name="marketing"></a>Marketing
+- [alice-f55/signalstack-mcp-examples](https://github.com/alice-f55/signalstack-mcp-examples) 📇 ☁️ - Streamable HTTP MCP servers hosted on Apify for B2B domain intelligence (`llms.txt` / GEO audit, 172 tech-stack fingerprints, contacts) and multi-ATS startup hiring signals across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, and Recruitee.
 
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
