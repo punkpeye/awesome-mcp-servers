@@ -3145,6 +3145,7 @@ Connect AI agents to industrial equipment, machinery, and operational technology
 - [FoundryNet/forge-mcp](https://github.com/FoundryNet/forge-mcp) 🐍 ☁️ - Connect AI agents to industrial equipment across protocols and manufacturers: cross-OEM telemetry normalization, health index and failure prediction.
 - [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) [![LGDiMaggio/predictive-maintenance-mcp MCP server](https://glama.ai/mcp/servers/LGDiMaggio/predictive-maintenance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/LGDiMaggio/predictive-maintenance-mcp) 🐍 🏠 - Industrial predictive maintenance: vibration analysis, bearing fault diagnosis (ISO 20816-3) and diagnostic reports.
 - [purinzan/gx3-cli-mcp](https://github.com/purinzan/gx3-cli-mcp) [![purinzan/gx3-cli-mcp MCP server](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp/badges/score.svg)](https://glama.ai/mcp/servers/purinzan/gx3-cli-mcp) 🐍 🏠 🪟 - Unofficial, read-only analysis of Mitsubishi MELSEC GX Works3 PLC projects: trace ladder logic, find device reads and writes and search device comments.
+- [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check) [![tunassahin/dxf-check MCP server](https://glama.ai/mcp/servers/tunassahin/dxf-check/badges/score.svg)](https://glama.ai/mcp/servers/tunassahin/dxf-check) 🐍 🏠 - Checks a DXF before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet and narrow webs, plus cut length and estimated time.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
