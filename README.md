@@ -3003,7 +3003,7 @@ Provides direct access to local file systems with configurable permissions. Enab
 - [craigmbrown/blindoracle-mcp](https://github.com/craigmbrown/blindoracle-mcp) [![craigmbrown/blindoracle-mcp MCP server](https://glama.ai/mcp/servers/craigmbrown/blindoracle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/craigmbrown/blindoracle-mcp) ☁️ - Pay-per-call agent services (trust badges, security audits, cited research, dispute adjudication) settled in USDC over x402 on Base, each with a publicly verifiable settlement proof.
 
 - [houjin-fact-mcp](https://github.com/yukishibue-bot/houjin-fact-mcp) - 日本の法人番号・適格請求書登録番号・公的実績（gBizINFO）を照合するMCPサーバー（リモート）
-- - [payroll-mcp](https://github.com/yukishibue-bot/payroll-mcp) - 日本の給与の源泉所得税と社会保険料を、国税庁の例題と検算済みの方式で計算するMCPサーバー（リモート・登録不要で試用可）
+- [payroll-mcp](https://github.com/yukishibue-bot/payroll-mcp) - 日本の給与の源泉所得税と社会保険料を、国税庁の例題と検算済みの方式で計算するMCPサーバー（リモート・登録不要で試用可）
   - [subsidy-mcp](https://github.com/yukishibue-bot/subsidy-mcp) - 日本の中小企業向け補助金・助成金の公募締切を監視するMCPサーバー（リモート）
   ### 🎮 <a name="gaming"></a>Gaming
 
