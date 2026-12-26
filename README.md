@@ -3001,7 +3001,11 @@ Provides direct access to local file systems with configurable permissions. Enab
 - [cstamigo-droid/market-data-mcp](https://github.com/cstamigo-droid/market-data-mcp) [![cstamigo-droid/market-data-mcp MCP server](https://glama.ai/mcp/servers/cstamigo-droid/market-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/cstamigo-droid/market-data-mcp) 🐍 ☁️ - Live market data over Finnhub's free tier (free API key required): quotes, company and market news, earnings calendar, a watchlist scanner and a composite verdict, plus optional read-only Alpaca paper-trading positions.
 - [BerkantACUN/mcp-turkiye](https://github.com/BerkantACUN/mcp-turkiye) [![BerkantACUN/mcp-turkiye MCP server](https://glama.ai/mcp/servers/BerkantACUN/mcp-turkiye/badges/score.svg)](https://glama.ai/mcp/servers/BerkantACUN/mcp-turkiye) 📇 ☁️ 🍎 🪟 🐧 - Türkiye's public data in one server, 15 institutions / 30 tools: central-bank FX bulletins and EVDS statistics (inflation, policy rate, house-price index by name), Borsa İstanbul prices, AFAD and Kandilli earthquakes, MGM weather and severe-weather warnings, fuel prices, Official Gazette index and article text, consolidated legislation with single-article lookup, public holidays, ÖSYM exam calendar, official minimum-wage/social-security figures with their statute, and offline TCKN/VKN/IBAN checksums. Every answer carries the source institution, exact URL and fetch time; a source that fails is an error, never a guessed value. No keys except optional EVDS. `npx -y mcp-turkiye`; on the official registry as `io.github.BerkantACUN/mcp-turkiye`.
 - [craigmbrown/blindoracle-mcp](https://github.com/craigmbrown/blindoracle-mcp) [![craigmbrown/blindoracle-mcp MCP server](https://glama.ai/mcp/servers/craigmbrown/blindoracle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/craigmbrown/blindoracle-mcp) ☁️ - Pay-per-call agent services (trust badges, security audits, cited research, dispute adjudication) settled in USDC over x402 on Base, each with a publicly verifiable settlement proof.
-### 🎮 <a name="gaming"></a>Gaming
+
+- [houjin-fact-mcp](https://github.com/yukishibue-bot/houjin-fact-mcp) - 日本の法人番号・適格請求書登録番号・公的実績（gBizINFO）を照合するMCPサーバー（リモート）
+- - [payroll-mcp](https://github.com/yukishibue-bot/payroll-mcp) - 日本の給与の源泉所得税と社会保険料を、国税庁の例題と検算済みの方式で計算するMCPサーバー（リモート・登録不要で試用可）
+  - [subsidy-mcp](https://github.com/yukishibue-bot/subsidy-mcp) - 日本の中小企業向け補助金・助成金の公募締切を監視するMCPサーバー（リモート）
+  ### 🎮 <a name="gaming"></a>Gaming
 
 Integration with gaming related data, game engines, and services
 
