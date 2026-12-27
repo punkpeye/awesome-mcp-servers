@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -162,6 +162,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `social-media` `youtube` `tiktok` `ad-library` `transcripts`
 - **<a href="https://docs.fictura.co/connections/outgoing/mcp-server" target="_blank" rel="noopener noreferrer">Fictura</a>** `Vendor` `TypeScript` — Hosted MCP server for Fictura: paywalls, onboarding, subscription analytics, A/B experiments, attribution and errors for Expo and React Native apps, with draft-only editing.  
   `mobile-apps` `subscriptions` `paywalls` `analytics` `attribution`
+- **<a href="https://fieldgrid-mcp.pages.dev" target="_blank" rel="noopener noreferrer">FieldGrid</a>** `Vendor` `JavaScript` — Key-free remote Streamable HTTP MCP server with 18 read-only live data tools for Apple App Store reviews, Google Play, Shopify stores and App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. (<a href="https://github.com/fieldgridapi/fieldgrid-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-store` `shopify` `jobs` `scraping` `remote`
 - **<a href="https://fighterapi.com" target="_blank" rel="noopener noreferrer">FighterAPI</a>** `Vendor` `JavaScript` — UFC fights since 2000: results, round-by-round stat sheets, fighter records, Elo ratings and moneyline history. (<a href="https://github.com/noahowsh/fighterapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ufc` `mma` `sports` `fight-data` `remote`
 - **<a href="https://flightqueue.com/mcp" target="_blank" rel="noopener noreferrer">FlightQueue</a>** `Vendor` `Other` — Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats for 8,000+ airports over a hosted MCP server.  

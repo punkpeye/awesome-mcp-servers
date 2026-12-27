@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15764,6 +15764,23 @@ Hosted MCP server for Fictura: paywalls, onboarding, subscription analytics, A/B
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.fictura.co/mcp
+
+### FieldGrid
+
+Key-free remote Streamable HTTP MCP server with 18 read-only live data tools for Apple App Store reviews, Google Play, Shopify stores and App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y Combinator, Hacker News, and Bluesky.
+
+- URL: https://fieldgrid-mcp.pages.dev
+- Language: JavaScript
+- Provider: FieldGrid
+- Backing: vendor
+- Tags: app-store, shopify, jobs, scraping, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/fieldgridapi/fieldgrid-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://fg-api.viewcourier.com/mcp
 
 ### FighterAPI
 

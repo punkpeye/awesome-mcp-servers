@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1125,6 +1125,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [FastballAPI](https://fastballapi.com): MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, box scores, ratings and sportsbook odds history. (JavaScript, vendor)
 - [Fetchproof](https://docs.fetchproof.com/mcp): Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation. (JavaScript)
 - [Fictura](https://docs.fictura.co/connections/outgoing/mcp-server): Hosted MCP server for Fictura: paywalls, onboarding, subscription analytics, A/B experiments, attribution and errors for Expo and React Native apps, with draft-only editing. (TypeScript, vendor)
+- [FieldGrid](https://fieldgrid-mcp.pages.dev): Key-free remote Streamable HTTP MCP server with 18 read-only live data tools for Apple App Store reviews, Google Play, Shopify stores and App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. (JavaScript, vendor)
 - [FighterAPI](https://fighterapi.com): UFC fights since 2000: results, round-by-round stat sheets, fighter records, Elo ratings and moneyline history. (JavaScript, vendor)
 - [FlightQueue](https://flightqueue.com/mcp): Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats for 8,000+ airports over a hosted MCP server. (Other, vendor)
 - [Folklore Clinical Variant Interpretation MCP](https://folklore.helena.bio/integrations/mcp): ACMG/AMP germline variant classification, gene profiles, disease associations and literature. (Python, vendor)
