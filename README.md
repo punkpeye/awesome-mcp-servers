@@ -5021,6 +5021,7 @@ Tools for converting text-to-speech and vice-versa
 - [mbailey/voice-mcp](https://github.com/mbailey/voice-mcp) 🐍 🏠 - Voice interaction: speech-to-text, text-to-speech and real-time voice conversations via local microphone, OpenAI-compatible APIs and LiveKit.
 - [mberg/kokoro-tts-mcp](https://github.com/mberg/kokoro-tts-mcp) 🐍 🏠 - Text-to-speech with the open-weight Kokoro TTS models, saving MP3s locally or uploading them to an S3 bucket.
 - [transcribe-app/mcp-transcribe](https://github.com/transcribe-app/mcp-transcribe) 📇 🏠 - Transcribe audio and video files and voice memos and work with their text content.
+- [tsushanth/realtime-tts-mcp](https://github.com/tsushanth/realtime-tts-mcp) [![tsushanth/realtime-tts-mcp MCP server](https://glama.ai/mcp/servers/tsushanth/realtime-tts-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tsushanth/realtime-tts-mcp) 📇 ☁️ - Streaming text-to-speech through the ReadAloud API: synthesize speech in multiple voices and manage streaming cloned voices, returning playable WAV audio.
 - [ybouhjira/claude-code-tts](https://github.com/ybouhjira/claude-code-tts) 🏎️ ☁️ 🍎 🪟 🐧 - Text-to-speech for Claude Code using OpenAI's TTS API, with multiple voices and cross-platform playback.
 
 ### 🚆 <a name="travel-and-transportation"></a>Travel & Transportation
