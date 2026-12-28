@@ -5027,6 +5027,7 @@ Tools for converting text-to-speech and vice-versa
 
 Access to travel and transportation information. Enables querying schedules, routes, and real-time travel data.
 
+- [bugzly2-lang/mapahoteli-mcp](https://github.com/bugzly2-lang/mapahoteli-mcp) [![bugzly2-lang/mapahoteli-mcp MCP server](https://glama.ai/mcp/servers/bugzly2-lang/mapahoteli-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bugzly2-lang/mapahoteli-mcp) 🎖️ 📇 ☁️ - Official read-only MCP server for [MapaHoteli.pl](https://mapahoteli.pl): live Polish hotel prices, 14-day calendars, and 30-day medians across 1,650+ hotels in 45 Polish cities & resorts (free remote Streamable HTTP MCP + stdio, no API key required).
 - [cuqu-net/cuqu-skill](https://github.com/cuqu-net/cuqu-skill) [![cuqu-net/cuqu-skill MCP server](https://glama.ai/mcp/servers/cuqu-net/cuqu-skill/badges/score.svg)](https://glama.ai/mcp/servers/cuqu-net/cuqu-skill) ☁️ 🏠 - Find, book, and pay for local offline social activities (board games, badminton, hiking, frisbee and 100+ hobby categories) across cities in China via natural language. Hosted MCP gateway (agent.cuqu.net) with per-user API keys; also supports organizer-side event creation and venue search.
 
 - [HasData/airbnb-mcp](https://github.com/HasData/airbnb-mcp) [![HasData/airbnb-mcp MCP server](https://glama.ai/mcp/servers/HasData/airbnb-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/airbnb-mcp) 📇 ☁️ - Search Airbnb stays by location, dates and guests, and read full listing details (price, amenities, host, reviews) as JSON.
@@ -5097,7 +5098,6 @@ Access to travel and transportation information. Enables querying schedules, rou
 - [victorlane/Flyan](https://github.com/victorlane/Flyan) [![victorlane/Flyan MCP server](https://glama.ai/mcp/servers/victorlane/Flyan/badges/score.svg)](https://glama.ai/mcp/servers/victorlane/Flyan) 🐍 ☁️ - Unofficial Ryanair flight search: find one-way fares, explore destinations by country or region and find the cheapest day to fly between two airports.
 - [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) [![VirajMishra1/wander-agent MCP server](https://glama.ai/mcp/servers/VirajMishra1/wander-agent/badges/score.svg)](https://glama.ai/mcp/servers/VirajMishra1/wander-agent) 🐍 🏠 🍎 🪟 🐧 - Personal travel agent: flights, hotels, visa checks, itineraries, travel advisories, currency conversion and card points/miles optimization.
 - [Emanuele94/SimBrief-MCPServer](https://github.com/Emanuele94/SimBrief-MCPServer) [![Emanuele94/SimBrief-MCPServer MCP server](https://glama.ai/mcp/servers/Emanuele94/SimBrief-MCPServer/badges/score.svg)](https://glama.ai/mcp/servers/Emanuele94/SimBrief-MCPServer) 🐍 🏠 🍎 🪟 🐧 - Access your SimBrief flight plans: weather (METAR/TAF/ATIS), fuel plan, weights, ATC flight plan, navlog, NOTAMs, alternates and performance analysis.
-
 ### 🔄 <a name="version-control"></a>Version Control
 
 Interact with Git repositories and version control platforms. Enables repository management, code analysis, pull request handling, issue tracking, and other version control operations through standardized APIs.
