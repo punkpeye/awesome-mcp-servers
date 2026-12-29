@@ -1,5 +1,3 @@
---- شروع فایل README.md ---
-
 # سرورهای MCP عالی [![عالی](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
@@ -23,28 +21,28 @@
 * [چارچوب‌ها](#frameworks)
 * [نکات و ترفندها](#tips-and-tricks)
 
-## MCP چیست؟
+## <a name="what-is-mcp"></a>MCP چیست؟
 
 [MCP](https://modelcontextprotocol.io/) یک پروتکل باز است که به مدل‌های هوش مصنوعی امکان تعامل امن با منابع محلی و راه دور را از طریق پیاده‌سازی‌های سرور استاندارد شده می‌دهد. این لیست بر روی سرورهای MCP آماده برای تولید و آزمایشی تمرکز دارد که قابلیت‌های هوش مصنوعی را از طریق دسترسی به فایل، اتصالات پایگاه داده، یکپارچه‌سازی API و سایر خدمات متنی گسترش می‌دهند.
 
-## کلاینت‌ها
+## <a name="clients"></a>کلاینت‌ها
 
 [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/) و [glama.ai/mcp/clients](https://glama.ai/mcp/clients) را بررسی کنید.
 
 > [!TIP]
 > [Glama Chat](https://glama.ai/chat) یک کلاینت هوش مصنوعی چندوجهی با پشتیبانی از MCP و [دروازه هوش مصنوعی](https://glama.ai/gateway) است.
 
-## آموزش‌ها
+## <a name="tutorials"></a>آموزش‌ها
 
 * [شروع سریع پروتکل زمینه مدل (MCP)](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 * [تنظیم برنامه دسکتاپ Claude برای استفاده از پایگاه داده SQLite](https://youtu.be/wxCCzo9dGj0)
 
-## جامعه
+## <a name="community"></a>جامعه
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [سرور دیسکورد](https://glama.ai/mcp/discord)
 
-## راهنما
+## <a name="legend"></a>راهنما
 
 * 🎖️ – پیاده‌سازی رسمی
 * زبان برنامه‌نویسی
@@ -71,7 +69,7 @@
 > * از محلی استفاده کنید زمانی که سرور MCP با یک نرم‌افزار نصب شده محلی صحبت می‌کند، به عنوان مثال کنترل مرورگر Chrome را به دست می‌گیرد.
 > * از ابری استفاده کنید زمانی که سرور MCP با APIهای راه دور صحبت می‌کند، به عنوان مثال API هواشناسی.
 
-## پیاده‌سازی‌های سرور
+## <a name="server-implementations"></a>پیاده‌سازی‌های سرور
 
 > [!NOTE]
 > ما اکنون یک [دایرکتوری مبتنی بر وب](https://glama.ai/mcp/servers) داریم که با مخزن همگام‌سازی شده است.
@@ -835,7 +833,7 @@
 - [SecretiveShell/MCP-timeserver](https://github.com/SecretiveShell/MCP-timeserver) 🐍 🏠 - دسترسی به زمان در هر منطقه زمانی و دریافت زمان محلی فعلی
 - [stadiamaps/stadiamaps-mcp-server-ts](https://github.com/stadiamaps/stadiamaps-mcp-server-ts) 📇 ☁️ - یک سرور MCP برای APIهای مکان Stadia Maps - جستجوی آدرس‌ها، مکان‌ها با geocoding، یافتن مناطق زمانی، ایجاد مسیرها و نقشه‌های استاتیک
 - [TimLukaHorstmann/mcp-weather](https://github.com/TimLukaHorstmann/mcp-weather) 📇 ☁️  - پیش‌بینی‌های دقیق هواشناسی از طریق AccuWeather API (سطح رایگان در دسترس است).
-- [trackmage/trackmage-mcp-server](https://github.com/trackmage/trackmage-mcp-server) 📇 - API ردیابی محموله و قابلیت‌های مدیریت لجستیک از طریق [TrackMage API] (https://trackmage.com/)
+- [trackmage/trackmage-mcp-server](https://github.com/trackmage/trackmage-mcp-server) 📇 - API ردیابی محموله و قابلیت‌های مدیریت لجستیک از طریق [TrackMage API](https://trackmage.com/)
 - [webcoderz/MCP-Geo](https://github.com/webcoderz/MCP-Geo) 🐍 🏠 - سرور MCP Geocoding برای nominatim، ArcGIS، Bing
 
 ### 🎯 <a name="marketing"></a>بازاریابی
@@ -915,9 +913,8 @@
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🎖️ 📇 ☁️ – یک سرور Model Context Protocol (MCP) که به دستیاران هوش مصنوعی مانند Claude اجازه می‌دهد از Exa AI Search API برای جستجوهای وب استفاده کنند. این راه‌اندازی به مدل‌های هوش مصنوعی امکان می‌دهد اطلاعات وب بی‌درنگ را به روشی امن و کنترل شده دریافت کنند.
 - [fatwang2/search1api-mcp](https://github.com/fatwang2/search1api-mcp) 📇 ☁️ - جستجو از طریق search1api (نیاز به کلید API پولی دارد)
 - [format37/youtube_mcp](https://github.com/format37/youtube_mcp) 🐍 ☁️ – سرور MCP که ویدیوهای YouTube را به متن رونویسی می‌کند. از yt-dlp برای دانلود صدا و Whisper-1 OpenAI برای رونویسی دقیق‌تر از زیرنویس‌های youtube استفاده می‌کند. یک URL YouTube ارائه دهید و رونوشت کامل را که برای ویدیوهای طولانی به تکه‌ها تقسیم شده است، دریافت کنید.
-- [genomoncology/biomcp](https://github.com/genomoncology/biomcp) 🐍 ☁️ - سرور تحقیقات زیست‌پزشکی که دسترسی به PubMed، ClinicalTrials.gov و MyVariant.info را فراهم می‌کند.
 - [hbg/mcp-paperswithcode](https://github.com/hbg/mcp-paperswithcode) - 🐍 ☁️ MCP برای جستجو از طریق PapersWithCode API
-- [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server)) 🐍 ☁️ - یک سرور MCP برای جستجوی تصویر Unsplash.
+- [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server) 🐍 ☁️ - یک سرور MCP برای جستجوی تصویر Unsplash.
 - [Himalayas-App/himalayas-mcp](https://github.com/Himalayas-App/himalayas-mcp) 📇 ☁️ - به ده‌ها هزار آگهی شغلی از راه دور و اطلاعات شرکت دسترسی پیدا کنید. این سرور MCP عمومی دسترسی بی‌درنگ به پایگاه داده مشاغل از راه دور Himalayas را فراهم می‌کند.
 - [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) 📇 🏠/☁️ - یک سرور Model Context Protocol برای [SearXNG](https://docs.searxng.org)
 - [isnow890/naver-search-mcp](https://github.com/isnow890/naver-search-mcp) 📇 ☁️ - سرور MCP برای یکپارچه‌سازی با Naver Search API، که از جستجوی وبلاگ، اخبار، خرید و ویژگی‌های تحلیلی DataLab پشتیبانی می‌کند.
@@ -1207,7 +1204,6 @@
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - اجرای shell خودکار، کنترل کامپیوتر و عامل کدنویسی. (Mac)
 - [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha) 🐍 ☁️ - یک سرور MCP برای کوئری wolfram alpha API.
 - [Seym0n/tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) 📇 ☁️ - تعامل با ویدیوهای TikTok
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🐍 ☁️ - سرور MCP برای محصولات Atlassian (Confluence و Jira). از Confluence Cloud، Jira Cloud و Jira Server/Data Center پشتیبانی می‌کند. ابزارهای جامعی برای جستجو، خواندن، ایجاد و مدیریت محتوا در فضاهای کاری Atlassian فراهم می‌کند.
 - [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) 📇 🏠 - تعامل با Notion API
 - [tacticlaunch/mcp-linear](https://github.com/tacticlaunch/mcp-linear) 📇 ☁️ 🍎 🪟 🐧 - با سیستم مدیریت پروژه Linear یکپارچه می‌شود
 - [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) 🐍 ☁️ - تعامل با Perplexity API.
@@ -1229,7 +1225,7 @@
 - [imprvhub/mcp-claude-spotify](https://github.com/imprvhub/mcp-claude-spotify) 📇 ☁️ 🏠 - یکپارچه‌سازی که به Claude Desktop امکان تعامل با Spotify را با استفاده از Model Context Protocol (MCP) می‌دهد.
 - [nanana-app/mcp-server-nano-banana](https://github.com/nanana-app/mcp-server-nano-banana) 🐍 🏠 🍎 🪟 🐧 - تولید تصویر هوش مصنوعی با استفاده از مدل nano banana گوگل Gemini.
 
-## چارچوب‌ها
+## <a name="frameworks"></a>چارچوب‌ها
 
 > [!NOTE]
 > چارچوب‌ها، ابزارها و سایر ابزارهای توسعه‌دهنده بیشتر در https://github.com/punkpeye/awesome-mcp-devtools در دسترس هستند
@@ -1237,7 +1233,7 @@
 - [FastMCP](https://github.com/jlowin/fastmcp) 🐍 - یک چارچوب سطح بالا برای ساخت سرورهای MCP در Python
 - [FastMCP](https://github.com/punkpeye/fastmcp) 📇 - یک چارچوب سطح بالا برای ساخت سرورهای MCP در TypeScript
 
-## نکات و ترفندها
+## <a name="tips-and-tricks"></a>نکات و ترفندها
 
 ### پرامپت رسمی برای اطلاع‌رسانی به LLMها در مورد نحوه استفاده از MCP
 
