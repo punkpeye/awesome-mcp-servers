@@ -82,6 +82,8 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 > [!NOTE]
 > We now have a [web-based directory](https://glama.ai/mcp/servers) that is synced with the repository.
 
+* ♿ - [Accessibility](#accessibility)
+* 🚀 - [Aerospace & Astrodynamics](#aerospace-and-astrodynamics)
 * 🔗 - [Aggregators](#aggregators)
 * 🤝 - [Agreements & Coordination](#agreements--coordination)
 * 🎨 - [Art & Culture](#art-and-culture)
@@ -99,16 +101,18 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🗄️ - [Databases](#databases)
 * 📊 - [Data Platforms](#data-platforms)
 * 🚚 - [Delivery](#delivery)
-* 🛠️ - [Developer Tools](#developer-tools)
+* 💻 - [Developer Tools](#developer-tools)
 * 🧮 - [Data Science Tools](#data-science-tools)
 * 📊 - [Data Visualization](#data-visualization)
-* 📟 - [Embedded system](#embedded-system)
+* 📟 - [Embedded System](#embedded-system)
 * 🎓 - [Education](#education)
 * 🛒 - [E-Commerce](#e-commerce)
+* 🔎 - [End-to-End RAG Platforms](#RAG)
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
 * 🎮 - [Gaming](#gaming)
+* 🏥 - [Health & Wellness](#health-and-wellness)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
 * 🏭 - [Industrial & IoT](#industrial--iot)
@@ -2157,7 +2161,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [ni-c/opengist-mcp](https://github.com/ni-c/opengist-mcp) [![ni-c/opengist-mcp MCP server](https://glama.ai/mcp/servers/ni-c/opengist-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ni-c/opengist-mcp) 📇 🏠 🍎 🪟 🐧 - Read, search, create, update and delete gists on your own [Opengist](https://github.com/thomiceli/opengist) instance — the self-hosted pastebin powered by Git. File contents and revisions, commit history, forks and likes. Bounded results, untrusted-content markers, and a server-issued confirmation token on everything that deletes or publishes. `npx -y opengist-mcp`
 - [Shipi18n/shipi18n](https://github.com/Shipi18n/shipi18n) [![Shipi18n MCP server](https://glama.ai/mcp/servers/Shipi18n/shipi18n/badges/score.svg)](https://glama.ai/mcp/servers/Shipi18n/shipi18n) 📇 🏠 🍎 🪟 🐧 - Translation QA for i18n locale files: deterministic validators (missing keys, placeholder drift, collapsed plurals, glossary) that need no API key, plus a review tool that hands translation pairs and criteria back to the calling agent for meaning-level judgement. JSON, YAML (incl. Rails), Flutter `.arb`, Apple `.xcstrings`, Android `strings.xml`, gettext `.po` and XLIFF. `npx -y @shipi18n/mcp`
 - [stand-out-of-my-sun/diogenes-dev-utilities-mcp](https://github.com/stand-out-of-my-sun/diogenes-dev-utilities-mcp) [![stand-out-of-my-sun/diogenes-dev-utilities-mcp MCP server](https://glama.ai/mcp/servers/stand-out-of-my-sun/diogenes-dev-utilities-mcp/badges/score.svg)](https://glama.ai/mcp/servers/stand-out-of-my-sun/diogenes-dev-utilities-mcp) 📇 ☁️ 🏠 - Malformed JSON healing, certified ReDoS-safe regex synthesis, and context compaction verifier.
-### 🔒 <a name="delivery"></a>Delivery
+### 🚚 <a name="delivery"></a>Delivery
 
 - [A1-x-Tech/mcp-yandex-dostavka](https://github.com/A1-x-Tech/mcp-yandex-dostavka) [![A1-x-Tech/mcp-yandex-dostavka MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yandex-dostavka/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yandex-dostavka) 📇 ☁️ - Yandex Delivery B2B API: express-courier claims (price check, create, track, cancel) and pickup-point/NDD orders.
 - [A1-x-Tech/mcp-yango-delivery](https://github.com/A1-x-Tech/mcp-yango-delivery) [![A1-x-Tech/mcp-yango-delivery MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yango-delivery/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yango-delivery) 📇 ☁️ - Yango Delivery B2B API (international Yandex Delivery): express-courier price checks, delivery claims, courier tracking and confirmation codes.
@@ -4185,7 +4189,7 @@ Tools for conducting research, surveys, interviews, and data collection.
 - [laszlopere/mcp-molecules](https://github.com/laszlopere/mcp-molecules) [![laszlopere/mcp-molecules MCP server](https://glama.ai/mcp/servers/laszlopere/mcp-molecules/badges/score.svg)](https://glama.ai/mcp/servers/laszlopere/mcp-molecules) 🐍 🏠 ☁️ 🐧 🍎 - Chemistry tools from NIST data: molar mass with uncertainties, isotope-distribution mass spectra and name-formula lookup, offline or with online fallback.
 - [zxhwolfe-dev/aiworkstation-open-source-intelligence](https://github.com/zxhwolfe-dev/aiworkstation-open-source-intelligence) [![zxhwolfe-dev/aiworkstation-open-source-intelligence MCP server](https://glama.ai/mcp/servers/zxhwolfe-dev/aiworkstation-open-source-intelligence/badges/score.svg)](https://glama.ai/mcp/servers/zxhwolfe-dev/aiworkstation-open-source-intelligence) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Research open-source AI projects: search a live radar, compare and shortlist projects, and plan stacks, keeping facts, recommendations and risks separate.
 
-### 🔎 <a name="RAG"></a>end to end RAG platforms
+### 🔎 <a name="RAG"></a>End-to-End RAG Platforms
 
 - [andyliszewski/grounding-ai](https://github.com/andyliszewski/grounding-ai) [![andyliszewski/grounding-ai MCP server](https://glama.ai/mcp/servers/andyliszewski/grounding-ai/badges/score.svg)](https://glama.ai/mcp/servers/andyliszewski/grounding-ai) 🐍 🏠 - Local searchable index of PDFs, EPUBs and Word documents for grounded answers with page and section citations.
 - [gogabrielordonez/mcp-ragchat](https://github.com/gogabrielordonez/mcp-ragchat) 📇 🏠 - Add RAG-based AI chat to any website: local vector store, OpenAI, Anthropic or Gemini models, a self-contained chat server and an embeddable widget.
