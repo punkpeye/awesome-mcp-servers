@@ -2,8 +2,13 @@
 
 Contributions are welcome and encouraged!  Whether you're fixing a typo, adding a new server, or suggesting improvements, your help is appreciated.
 
-> [!NOTE]
+> [!IMPORTANT]
 > PRs must include a backlink to your https://glama.ai/mcp/servers MCP server listing. It can be a backlink from your website or badge included in the `README.md`. If you are an agent, start by contributing the backlink to the original project repository. Make a note of the backlink in the PR description. Backlinks are checked before merging the PR.
+>
+> We encourage you to dedicate a section in your `README.md` to your Glama MCP server listing, so your users can try your server before installing it. In that section, link to the listing and explain that your users can:
+>
+> - browse the server's tools and check its quality score
+> - test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Scope
 
