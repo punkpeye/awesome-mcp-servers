@@ -2406,6 +2406,7 @@ Provides access to environmental data and nature-related tools, services and inf
 
 Provides direct access to local file systems with configurable permissions. Enables AI models to read, write, and manage files within specified directories.
 
+- [1nf3rn0TV/gyre](https://github.com/1nf3rn0TV/gyre) 🦀 🏠 🪟 - Local Windows file converter, media toolbox, and radial menu with a built-in MCP server (16 tools) for converting images, video, audio, PDFs, documents, OCR, EXIF stripping, chained pipelines, background removal, Whisper transcription, local translation, and watched folders.
 - [8b-is/smart-tree](https://github.com/8b-is/smart-tree) 🦀 🏠 🍎 🪟 🐧 - Directory visualization with semantic analysis, compressed AI-oriented output formats and file categorization.
 - [A1-x-Tech/mcp-google-drive](https://github.com/A1-x-Tech/mcp-google-drive) [![A1-x-Tech/mcp-google-drive MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-drive/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-drive) 📇 ☁️ - Google Drive API: search, organize, upload, download, export, share and comment on Drive files.
 - [aadilr/changethisfile-mcp](https://github.com/aadilr/changethisfile-mcp) [![aadilr/changethisfile-mcp MCP server](https://glama.ai/mcp/servers/aadilr/changethisfile-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aadilr/changethisfile-mcp) 📇 ☁️ - File conversion across image, video, audio, document, data, font, ebook and archive formats, returning a signed download URL.
