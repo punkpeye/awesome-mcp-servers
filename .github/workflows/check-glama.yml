@@ -35,11 +35,14 @@ jobs:
                 owner,
                 repo,
                 issue_number: pr_number,
-                body: `${marker}\nThank you for your contribution! Your server has been merged.
-
-            Are you in the MCP [Discord](https://glama.ai/mcp/discord)? Let me know your Discord username and I will give you a **server-author** flair.
-
-            If you also have a remote server, you can list it under https://glama.ai/mcp/connectors`
+                body: [
+                  marker,
+                  'Thank you for your contribution! Your server has been merged.',
+                  '',
+                  'Are you in the MCP [Discord](https://glama.ai/mcp/discord)? Let me know your Discord username and I will give you a **server-author** flair.',
+                  '',
+                  'If you also have a remote server, you can list it under https://glama.ai/mcp/connectors',
+                ].join('\n')
               });
             }
 
@@ -238,23 +241,26 @@ jobs:
                   owner,
                   repo,
                   issue_number: pr_number,
-                  body: `${marker}\nHey,
-
-            To ensure that only working servers are listed, we're updating our listing requirements.
-
-            Please complete the following steps:
-
-            1. **Ensure your server is listed on Glama.** If it isn't already, submit it at https://glama.ai/mcp/servers and verify that it passes all checks (note: you must add Dockerfile directly to Glama. For checks to pass, we only need the server to start and respond to introspection requests).
-
-            2. **Update your PR** by adding a Glama score badge after the server description, using this format:
-
-            \`[![OWNER/REPO MCP server](https://glama.ai/mcp/servers/OWNER/REPO/badges/score.svg)](https://glama.ai/mcp/servers/OWNER/REPO)\`
-
-            Replace \`OWNER/REPO\` with your server's Glama path.
-
-            If you need any assistance, feel free to ask questions here or on [Discord](https://glama.ai/discord).
-
-            P.S. If your server already has a hosted endpoint, you can also list it under https://glama.ai/mcp/connectors.`
+                  body: [
+                    marker,
+                    'Hey,',
+                    '',
+                    "To ensure that only working servers are listed, we're updating our listing requirements.",
+                    '',
+                    'Please complete the following steps:',
+                    '',
+                    "1. **Ensure your server is listed on Glama.** If it isn't already, submit it at https://glama.ai/mcp/servers and verify that it passes all checks (note: you must add Dockerfile directly to Glama. For checks to pass, we only need the server to start and respond to introspection requests).",
+                    '',
+                    '2. **Update your PR** by adding a Glama score badge after the server description, using this format:',
+                    '',
+                    '`[![OWNER/REPO MCP server](https://glama.ai/mcp/servers/OWNER/REPO/badges/score.svg)](https://glama.ai/mcp/servers/OWNER/REPO)`',
+                    '',
+                    "Replace `OWNER/REPO` with your server's Glama path.",
+                    '',
+                    'If you need any assistance, feel free to ask questions here or on [Discord](https://glama.ai/discord).',
+                    '',
+                    'P.S. If your server already has a hosted endpoint, you can also list it under https://glama.ai/mcp/connectors.',
+                  ].join('\n')
                 });
               }
             }
@@ -286,13 +292,16 @@ jobs:
                     owner,
                     repo,
                     issue_number: pr_number,
-                    body: `${marker}\nThank you for adding the Glama badge!
-
-            Please make sure the server has been evaluated by Glama and has a [quality score](https://glama.ai/mcp/servers/${glamaServerPath}/score):
-
-            [![${glamaServerPath} MCP server](https://glama.ai/mcp/servers/${glamaServerPath}/badges/score.svg)](https://glama.ai/mcp/servers/${glamaServerPath})
-
-            If you need any assistance, feel free to ask questions here or on [Discord](https://glama.ai/discord).`
+                    body: [
+                      marker,
+                      'Thank you for adding the Glama badge!',
+                      '',
+                      `Please make sure the server has been evaluated by Glama and has a [quality score](https://glama.ai/mcp/servers/${glamaServerPath}/score):`,
+                      '',
+                      `[![${glamaServerPath} MCP server](https://glama.ai/mcp/servers/${glamaServerPath}/badges/score.svg)](https://glama.ai/mcp/servers/${glamaServerPath})`,
+                      '',
+                      'If you need any assistance, feel free to ask questions here or on [Discord](https://glama.ai/discord).',
+                    ].join('\n')
                   });
                 }
               }
@@ -324,12 +333,15 @@ jobs:
                   owner,
                   repo,
                   issue_number: pr_number,
-                  body: `${marker}\nYour submission is missing a required emoji tag or uses an unrecognized one. Each entry must include at least one of the permitted emojis after the repository link.
-
-            **Permitted emojis:**
-            ${emojiList}
-
-            Please update your PR to include the appropriate emoji(s). See existing entries for examples.`
+                  body: [
+                    marker,
+                    'Your submission is missing a required emoji tag or uses an unrecognized one. Each entry must include at least one of the permitted emojis after the repository link.',
+                    '',
+                    '**Permitted emojis:**',
+                    emojiList,
+                    '',
+                    'Please update your PR to include the appropriate emoji(s). See existing entries for examples.',
+                  ].join('\n')
                 });
               }
             }
@@ -343,11 +355,14 @@ jobs:
                   owner,
                   repo,
                   issue_number: pr_number,
-                  body: `${marker}\nThe following server(s) are already listed in the repository:
-
-            ${dupes}
-
-            Please remove the duplicate entries from your PR.`
+                  body: [
+                    marker,
+                    'The following server(s) are already listed in the repository:',
+                    '',
+                    dupes,
+                    '',
+                    'Please remove the duplicate entries from your PR.',
+                  ].join('\n')
                 });
               }
             }
@@ -361,11 +376,14 @@ jobs:
                   owner,
                   repo,
                   issue_number: pr_number,
-                  body: `${marker}\nWe only accept servers hosted on GitHub. The following URLs are not GitHub links:
-
-            ${urls}
-
-            Remote-only server (no installable package)? It belongs in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) instead. Otherwise, update your PR to use a \`https://github.com/...\` repository link.`
+                  body: [
+                    marker,
+                    'We only accept servers hosted on GitHub. The following URLs are not GitHub links:',
+                    '',
+                    urls,
+                    '',
+                    'Remote-only server (no installable package)? It belongs in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) instead. Otherwise, update your PR to use a `https://github.com/...` repository link.',
+                  ].join('\n')
                 });
               }
             }
@@ -382,13 +400,16 @@ jobs:
                   owner,
                   repo,
                   issue_number: pr_number,
-                  body: `${marker}\nThe entry name must use the full \`owner/repo\` format (not just the repo name).
-
-            ${examples}
-
-            For example: \`[user/mcp-server-example](https://github.com/user/mcp-server-example)\`
-
-            Please update your PR to use the full repository name.`
+                  body: [
+                    marker,
+                    'The entry name must use the full `owner/repo` format (not just the repo name).',
+                    '',
+                    examples,
+                    '',
+                    'For example: `[user/mcp-server-example](https://github.com/user/mcp-server-example)`',
+                    '',
+                    'Please update your PR to use the full repository name.',
+                  ].join('\n')
                 });
               }
             }
