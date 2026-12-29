@@ -2252,6 +2252,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [MS-Teja/Glyphic](https://github.com/MS-Teja/Glyphic) [![MS-Teja/Glyphic MCP server](https://glama.ai/mcp/servers/MS-Teja/Glyphic/badges/score.svg)](https://glama.ai/mcp/servers/MS-Teja/Glyphic) 📇 🏠 - Generate architecture, ERD, sequence, flowchart, Gantt and other diagrams from structured JSON as SVG or PNG, without a headless browser.
 
+- [n3n-labs/chartreuse](https://github.com/n3n-labs/chartreuse) [![n3n-labs/chartreuse MCP server](https://glama.ai/mcp/servers/n3n-labs/chartreuse/badges/score.svg)](https://glama.ai/mcp/servers/n3n-labs/chartreuse) 📇 🏠 ☁️ 🍎 🪟 🐧 - Pick a chart for your data from 218 animated chart types: profile the rows, get charts suggested by data type, and fetch each chart's MIT source to install. Runs locally (`npx -y chartreuse mcp`) or remotely at `https://chartreuse.dev/mcp`. The CLI renders charts to MP4, GIF or PNG.
+
 - [nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec) [![nuncaeslupus/drawspec MCP server](https://glama.ai/mcp/servers/nuncaeslupus/drawspec/badges/score.svg)](https://glama.ai/mcp/servers/nuncaeslupus/drawspec) 🐍 🏠 🍎 🪟 🐧 - Declarative JSON diagram spec rendered to themeable SVG. The format has no coordinates, so an LLM can write a correct diagram; `validate`, `render` and `kinds` tools.
 
 - [oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents) [![oscarleoo/chartlink-agents MCP server](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents/badges/score.svg)](https://glama.ai/mcp/servers/oscarleoo/chartlink-agents) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows.
