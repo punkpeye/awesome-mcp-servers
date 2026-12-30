@@ -5552,3 +5552,5 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+- [kumarsumit68439-code/nexusbrowser](https://github.com/kumarsumit68439-code/nexusbrowser) - Autonomous 9-engine headless browser, native Rust engine & AI device OS with MCP server.
