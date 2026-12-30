@@ -136,6 +136,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🔄 - [Version Control](#version-control)
 * 🏢 - [Workplace & Productivity](#workplace-and-productivity)
 * 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
+- [lida408/muse-family](https://github.com/lida408/muse-family) [![lida408/muse-family MCP server](https://glama.ai/mcp/servers/lida408/muse-family/badges/score.svg)](https://glama.ai/mcp/servers/lida408/muse-family) 📇 🐍 🏠 🍎 🪟 🐧 - Local-first multi-agent studio and zero-dependency 10-tool stdio MCP server for Meta Muse (muse.ai) with Captain Mode scoring and 0-account live sandbox.
 
 ### 🔗 <a name="aggregators"></a>Aggregators
 
