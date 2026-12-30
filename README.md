@@ -2327,6 +2327,10 @@ MCP servers for learning management systems (LMS) and educational tools.
 
 MCP servers for e-commerce platforms and online store management.
 
+- [ww1049282751/eu-epr-packaging-mcp](https://github.com/ww1049282751/eu-epr-packaging-mcp) 📇 🏠 - Local zero-dependency EU PPWR & EPR packaging weight calculator MCP server (Germany LUCID, France CITEO, EU-27 97/129/EC).
+- [ww1049282751/us-tariff-audit-mcp](https://github.com/ww1049282751/us-tariff-audit-mcp) 📇 🏠 - Local zero-dependency US carrier duty/tax invoice reconciliation MCP server (DHL, FedEx, UPS, Shopify CSV).
+- [ww1049282751/shopify-csv-preflight-mcp](https://github.com/ww1049282751/shopify-csv-preflight-mcp) 📇 🏠 - Local zero-dependency Shopify & WooCommerce supplier CSV preflight validator MCP server (catches scientific barcodes, comma decimals, 2D size matrices).
+
 - [HasData/walmart-mcp](https://github.com/HasData/walmart-mcp) [![HasData/walmart-mcp MCP server](https://glama.ai/mcp/servers/HasData/walmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/walmart-mcp) 📇 ☁️ - Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada.
 - [forgemeshlabs/shopscout-mcp](https://github.com/forgemeshlabs/shopscout-mcp) [![forgemeshlabs/shopscout-mcp MCP server](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/forgemeshlabs/shopscout-mcp) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Let your agent shop and compare: Shopify catalog search, offer ranking and shipping-plan comparison, $0.01 USDC per call via x402 on Base.
 - [HasData/amazon-mcp](https://github.com/HasData/amazon-mcp) [![HasData/amazon-mcp MCP server](https://glama.ai/mcp/servers/HasData/amazon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/amazon-mcp) 📇 ☁️ - Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces.
