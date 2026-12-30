@@ -338,6 +338,7 @@ MCP servers for creating, coordinating, and executing agreements: commitments, e
 ### 🎨 <a name="art-and-culture"></a>Art & Culture
 
 Access and explore art collections, cultural heritage, and museum databases. Enables AI models to search and analyze artistic and cultural content.
+- [Kazama-Inc/kusart-mcp](https://github.com/Kazama-Inc/kusart-mcp) [![Kazama-Inc/kusart-mcp MCP server](https://glama.ai/mcp/servers/Kazama-Inc/kusart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Kazama-Inc/kusart-mcp) ☁️ - Official remote MCP server for anime illustrations, consistent original characters (OCs), chibi stickers, inpainting, 4× upscaling & AI anime video (23 tools, 5 built-in prompts, OAuth 2.1, free daily credits).
 - [AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP) [![AceDataCloud/MCPFlux MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux/badges/score.svg)](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux) 🐍 ☁️ - Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API.
 - [musajala/musajala-mcp](https://github.com/musajala/musajala-mcp) [![musajala/musajala-mcp MCP server](https://glama.ai/mcp/servers/musajala/musajala-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musajala/musajala-mcp) 📇 ☁️ - Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets.
 
