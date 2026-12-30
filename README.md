@@ -3670,6 +3670,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [kfazon/webstarthub-audit-cli](https://github.com/kfazon/webstarthub-audit-cli) [![kfazon/webstarthub-audit-cli MCP server](https://glama.ai/mcp/servers/kfazon/webstarthub-audit-cli/badges/score.svg)](https://glama.ai/mcp/servers/kfazon/webstarthub-audit-cli) 📇 ☁️ 🏠 - Zero-dependency 24-point website audit MCP server (remote Streamable HTTP + local stdio) checking Speed/TTFB, Google SEO, Security/SSL, SPF/DMARC, AI/GEO (`/llms.txt`), 1-on-1 competitor benchmarks, and 2026 UK/DE/AT/CH/HR compliance with copy-paste fixes.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
