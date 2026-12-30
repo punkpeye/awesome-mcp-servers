@@ -5552,3 +5552,4 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+- [ValoremFoundation/advalorem-starknet-civic](https://github.com/ValoremFoundation/advalorem-starknet-civic/tree/main/mcp) 🐍 🏠 - Zero-dependency Starknet Mainnet MCP server (13 tools) for 2.00% STRK & BTC staking pools, live validator/delegator leaderboard, Hyperliquid perps funding scanner, AVNU Paymaster quotes, AgentNet, and Civic RWA/UBI vaults.
