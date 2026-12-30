@@ -376,6 +376,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.creatify.ai/favicon.ico" height="14"/> [Creatify](https://github.com/TSavo/creatify-mcp) - MCP Server that exposes Creatify AI API capabilities for AI video generation, including avatar videos, URL-to-video conversion, text-to-speech, and AI-powered editing tools.
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
 
+- <img src="https://studio.imzyw.com/favicon.svg" height="14"/> [YWave AI Video MCP](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp) - Zero-dependency MCP server and hosted Streamable HTTP endpoint (`https://studio.imzyw.com/api/mcp`) for 40+ AI video/image/audio models, Infinite Canvas workflows, and CapCut/FCPXML timeline export.
 <br />
 
 ## 💻 <a name="development-tools"></a>Development Tools
