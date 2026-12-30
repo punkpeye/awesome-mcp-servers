@@ -3095,7 +3095,7 @@ Integration with gaming related data, game engines, and services
 
 ### 🏥 <a name="health-and-wellness"></a>Health & Wellness
 
-- [aksa-official/aksa-mcp-server](https://github.com/aksa-official/aksa-mcp-server) 📇 ☁️ 🍎 🪟 🐧 - Official TypeScript SDK and stdio bridge for Aksa MCP (42 bounded, scope-gated tools for habits, rooms, notifications, social, and Mini Apps dev).
+- [aksa-official/aksa-mcp-server](https://github.com/aksa-official/aksa-mcp-server) [![aksa-official/aksa-mcp-server MCP server](https://glama.ai/mcp/servers/aksa-official/aksa-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/aksa-official/aksa-mcp-server) 📇 ☁️ 🍎 🪟 🐧 - Official TypeScript SDK and stdio bridge for Aksa MCP (42 bounded, scope-gated tools for habits, rooms, notifications, social, and Mini Apps dev).
 Access health metrics, wellness data, and medical information through various health platforms.
 
 - [lewo-media/safe-mind-tools](https://github.com/lewo-media/safe-mind-tools) [![lewo-media/safe-mind-tools MCP server](https://glama.ai/mcp/servers/lewo-media/safe-mind-tools/badges/score.svg)](https://glama.ai/mcp/servers/lewo-media/safe-mind-tools) 🎖️ 📇 ☁️ - Create and run the legally required psychological risk assessment (GBU Psyche) for German companies via Safe Mind: onboard accounts, set up departments, create survey drafts, and read anonymity-protected aggregated results.
