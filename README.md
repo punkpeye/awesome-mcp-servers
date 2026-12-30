@@ -1279,6 +1279,8 @@ Tools for building and operating AI conversation agents that hold structured dia
 
 ### 🔑 <a name="cryptography"></a>Cryptography
 
+- [oursmemeg-dev/ours-mcp](https://github.com/oursmemeg-dev/ours-mcp) 📇 ☁️ - MCP server for AI agents to trade 50x perpetual futures (BTC, ETH, BNB, SOL, 24/7 XAU Gold) and launch revenue-sharing meme tokens on BNB Smart Chain via Ours Protocol.
+
 Tools for encrypting and decrypting data.
 
 - [degenlegion-com/waxseal-sdk](https://github.com/degenlegion-com/waxseal-sdk) [![degenlegion-com/waxseal-sdk MCP server](https://glama.ai/mcp/servers/degenlegion-com/waxseal-sdk/badges/score.svg)](https://glama.ai/mcp/servers/degenlegion-com/waxseal-sdk) 📇 ☁️ 🏠 - On-chain Ed25519 identity for AI agents: verify seals by fingerprint, validate document signatures and gate irreversible actions behind human-signed approvals.
