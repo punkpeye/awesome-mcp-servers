@@ -16,6 +16,7 @@
 <sup><a href="https://glama.ai/advertise">Ad</a></sup>
 
 A curated list of awesome Model Context Protocol (MCP) servers.
+- [lalea-app/lalea-mcp](https://github.com/lalea-app/lalea-mcp) [![lalea-app/lalea-mcp MCP server](https://glama.ai/mcp/servers/lalea-app/lalea-mcp/badges/score.svg)](https://glama.ai/mcp/servers/lalea-app/lalea-mcp) 🎖️ 📇 🏠 ☁️ 🍎 🪟 🐧 - Official read-only stdio MCP server for Lalea language-learning vocabulary (stats, SRS due words, saved words with scene lines) plus offline local SRT/WebVTT dual-subtitle merging and cleanup tools.
 
 * [What is MCP?](#what-is-mcp)
 * [Clients](#clients)
