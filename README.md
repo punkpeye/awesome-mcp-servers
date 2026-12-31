@@ -2325,6 +2325,8 @@ MCP servers for learning management systems (LMS) and educational tools.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
+- [gastom1987-prog/WareRushAI-Public](https://github.com/gastom1987-prog/WareRushAI-Public) [![WareRushAI MCP server on Glama](https://glama.ai/mcp/connectors/com.warerushai/warerushai/badges/score.svg)](https://glama.ai/mcp/connectors/com.warerushai/warerushai) 🎖️ ☁️ - Official remote MCP server (`com.warerushai/warerushai`) with OAuth 2.1/PKCE connecting AI assistants to European multichannel inventory, orders, courier dispatch, and real-time net profit analytics.
+
 MCP servers for e-commerce platforms and online store management.
 
 - [HasData/walmart-mcp](https://github.com/HasData/walmart-mcp) [![HasData/walmart-mcp MCP server](https://glama.ai/mcp/servers/HasData/walmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/walmart-mcp) 📇 ☁️ - Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada.
