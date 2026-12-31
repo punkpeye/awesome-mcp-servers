@@ -1060,6 +1060,7 @@ Run commands, capture output and otherwise interact with shells and command line
 
 Integration with communication platforms for message management and channel operations. Enables AI models to interact with team communication tools.
 
+- [0xtolgadegen/smsbulk-mcp](https://github.com/0xtolgadegen/smsbulk-mcp) [![0xtolgadegen/smsbulk-mcp MCP server](https://glama.ai/mcp/servers/0xtolgadegen/smsbulk-mcp/badges/score.svg)](https://glama.ai/mcp/servers/0xtolgadegen/smsbulk-mcp) 🎖️ 📇 ☁️ - SMS verification for AI agents: check prices and stock, order virtual phone numbers in 190+ countries, and read OTP codes through the SMSBulk API.
 - [A1-x-Tech/mcp-google-chat](https://github.com/A1-x-Tech/mcp-google-chat) [![A1-x-Tech/mcp-google-chat MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-chat/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-chat) 📇 ☁️ - Google Chat API: list and search spaces, read and send messages, and work with threads and reactions.
 - [A1-x-Tech/mcp-google-gmail](https://github.com/A1-x-Tech/mcp-google-gmail) [![A1-x-Tech/mcp-google-gmail MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-gmail/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-gmail) 📇 ☁️ - Gmail API: search, read and send email, and manage drafts, labels and the trash.
 - [AbdelStark/nostr-mcp](https://github.com/AbdelStark/nostr-mcp) ☁️ - Interact with Nostr: post notes and more.
