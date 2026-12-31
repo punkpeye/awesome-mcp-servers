@@ -2322,6 +2322,7 @@ MCP servers for learning management systems (LMS) and educational tools.
 - [yatuk/itu-mcp](https://github.com/yatuk/itu-mcp) [![yatuk/itu-mcp MCP server](https://glama.ai/mcp/servers/yatuk/itu-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yatuk/itu-mcp) 🐍 🏠 🍎 🪟 🐧 - Read your own Istanbul Technical University (İTÜ) Ninova LMS, OBS and Portal data: assignments and deadlines, grades and GPA what-ifs, schedule, registration, course archive and library.
 
 - [peopleworks/SignsofAI](https://github.com/peopleworks/SignsofAI/tree/main/src/SignsOfAI.Mcp) [![peopleworks/SignsofAI MCP server](https://glama.ai/mcp/servers/peopleworks/SignsofAI/badges/score.svg)](https://glama.ai/mcp/servers/peopleworks/SignsofAI) #️⃣ 🏠 🍎 🪟 🐧 - Explainable AI-writing detection and originality checking in English and Spanish, plus citation checks and hidden-character detection.
+- [coreysargent/behaviorceleration-mcp](https://github.com/coreysargent/behaviorceleration-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - Turn a topic or whole subject into a programmed-instruction study app: read the agent-spec, place an order, check the quote, pay the deposit, then fetch or download the delivered app. For agents ordering custom study apps.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
