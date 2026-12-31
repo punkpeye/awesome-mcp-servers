@@ -3670,6 +3670,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [dll-create/posttodata-agent-skills](https://github.com/dll-create/posttodata-agent-skills) ☁️ - Read-only social media data API & Streamable HTTP MCP server (`https://posttodata.com/mcp`) across 20 live platforms (Reddit, X, Hacker News, YouTube/TikTok transcripts, Xiaohongshu, Meta/Google Ad Libraries) with OAuth/Bearer auth, zero cookies, and per-call `max_price_usd` spending caps.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
