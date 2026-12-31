@@ -461,6 +461,8 @@ Access and explore art collections, cultural heritage, and museum databases. Ena
 - [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp) 📇 ☁️ - Anime and manga information from the AniList API.
 - [smeet666/mcp-bideetmusique](https://github.com/smeet666/mcp-bideetmusique) [![smeet666/mcp-bideetmusique MCP server](https://glama.ai/mcp/servers/smeet666/mcp-bideetmusique/badges/score.svg)](https://glama.ai/mcp/servers/smeet666/mcp-bideetmusique) 📇 ☁️ 🍎 🪟 🐧 - Search Bide & Musique's hand-catalogued collection of forgotten French songs by performer, title, writer, lyrics, label or year, and read full records.
 
+- [wild-x-builder/putmein-mcp](https://github.com/wild-x-builder/putmein-mcp) [![wild-x-builder/putmein-mcp MCP server](https://glama.ai/mcp/servers/wild-x-builder/putmein-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wild-x-builder/putmein-mcp) 📇 ☁️ - Read-only remote MCP server for [Put Me In](https://putmein.app/mcp) to browse viral TikTok AI dance & meme video templates, check photo requirements, recommend quality settings, and generate scene prompts.
+
 ### 📐 <a name="architecture-and-design"></a>Architecture & Design
 - [AETumiApp/aetumi-mcp](https://github.com/AETumiApp/aetumi-mcp) [![AETumiApp/aetumi-mcp MCP server](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp) 📇 ☁️ - AETumi MCP — gateway for AI coding assistants (Claude Code, Cursor, Codex) to production-ready Three.js/WebGL 3D web components, templates and interactive scenes.
 
