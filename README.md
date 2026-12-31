@@ -463,6 +463,7 @@ Access and explore art collections, cultural heritage, and museum databases. Ena
 
 ### 📐 <a name="architecture-and-design"></a>Architecture & Design
 - [AETumiApp/aetumi-mcp](https://github.com/AETumiApp/aetumi-mcp) [![AETumiApp/aetumi-mcp MCP server](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp) 📇 ☁️ - AETumi MCP — gateway for AI coding assistants (Claude Code, Cursor, Codex) to production-ready Three.js/WebGL 3D web components, templates and interactive scenes.
+- [PhiTrinh/mektools-mcp-solidworks](https://github.com/PhiTrinh/mektools-mcp-solidworks) - Connect Claude Desktop, Cursor, VS Code & Antigravity directly to SolidWorks on Windows for 2D DWG/PDF inspection and native parametric 3D rebuild with 100% local CAD privacy.
 
 Design and visualize software architecture, system diagrams, and technical documentation. Enables AI models to generate professional diagrams and architectural documentation.
 
