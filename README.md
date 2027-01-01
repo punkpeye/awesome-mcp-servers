@@ -460,6 +460,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- <img src="https://thetokenroast.com/favicon.png" height="14"/> [The Token Roast (RoastLock)](https://github.com/shaunnyk/token-roast) - Open-source stateless Streamable HTTP MCP server (`https://api.thetokenroast.com/mcp`) and 6-stage inline AI agent firewall blocking leaked API keys, BIP39 seeds, and multi-turn prompt injections with 128-bit per-response nonce fencing, plus a drop-in stdio MCP security proxy.
 
 <br />
 
