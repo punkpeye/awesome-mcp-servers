@@ -3670,7 +3670,7 @@ Location-based services and mapping tools. Enables AI models to work with geogra
 
 ### 🎯 <a name="marketing"></a>Marketing
 
-- [suzanacmo/cmo-decision-mcp](https://github.com/suzanacmo/cmo-decision-mcp) 🐍 ☁️ 🏠 - Human Fractional CMO judgment layer for AI agents and marketing teams: submit a problem-first brief with a 90-day report, pay via Stripe MPP (HTTP 402) or Checkout, and get an approve/revise/stop verdict with included follow-up Q&A.
+- [suzanacmo/cmo-decision-mcp](https://github.com/suzanacmo/cmo-decision-mcp) [![suzanacmo/cmo-decision-mcp MCP server](https://glama.ai/mcp/servers/suzanacmo/cmo-decision-mcp/badges/score.svg)](https://glama.ai/mcp/servers/suzanacmo/cmo-decision-mcp) 🐍 ☁️ 🏠 - Human Fractional CMO judgment layer for AI agents and marketing teams: submit a problem-first brief with a 90-day report, pay via Stripe MPP (HTTP 402) or Checkout, and get an approve/revise/stop verdict with included follow-up Q&A.
 - [rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp) [![rmb/omniforce-mcp MCP server](https://glama.ai/mcp/servers/rmb/omniforce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rmb/omniforce-mcp) 📇 🏠 🍎 🪟 🐧 - Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 Tools for creating and editing marketing content, working with web meta data, product positioning, and editing guides.
 
