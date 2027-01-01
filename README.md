@@ -2183,6 +2183,8 @@ Tools and integrations that enhance the development workflow and environment man
 
 Integrations and tools designed to simplify data exploration, analysis and enhance data science workflows.
 
+- [AM-mirzanejad/FutureCut](https://github.com/AM-mirzanejad/FutureCut) 🐍 🏠 🍎 🪟 🐧 - Causality-first data-leakage audit for signal and ML code: scan_code, scan_path and explain_rule tools over 33 static leakage rules. `pip install futurecut && futurecut mcp`
+
 - [dockndevai/mcp-laya](https://github.com/dockndevai/mcp-laya) [![dockndevai/mcp-laya MCP server](https://glama.ai/mcp/servers/dockndevai/mcp-laya/badges/score.svg)](https://glama.ai/mcp/servers/dockndevai/mcp-laya) 🐍 🏠 🍎 🪟 🐧 - Fast, local, non-autoregressive System-1 decision engine as MCP tools — typed decisions (classify / score / yes-no) over text, email, tickets or JSON in 100+ languages, with calibrated confidence and no text generation, so nothing to hallucinate. Offloads routing/triage/gating judgment calls from the main model; runs on-device, offline by default. `pipx install mcp-laya`
 
 - [inity13/decisionmatrix-mcp](https://github.com/inity13/decisionmatrix-mcp) [![inity13/decisionmatrix-mcp MCP server](https://glama.ai/mcp/servers/inity13/decisionmatrix-mcp/badges/score.svg)](https://glama.ai/mcp/servers/inity13/decisionmatrix-mcp) 📇 ☁️ - Deterministic multi-criteria decision analysis: rank options on weighted criteria via weighted-sum, weighted-product or TOPSIS, with sensitivity analysis.
