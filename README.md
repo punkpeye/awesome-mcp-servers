@@ -100,6 +100,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 📊 - [Data Platforms](#data-platforms)
 * 🚚 - [Delivery](#delivery)
 * 🛠️ - [Developer Tools](#developer-tools)
+- [raghurammrsd/grepless](https://github.com/raghurammrsd/grepless) [![raghurammrsd/grepless MCP server](https://glama.ai/mcp/servers/raghurammrsd/grepless/badges/score.svg)](https://glama.ai/mcp/servers/raghurammrsd/grepless) 🐍 🏠 🍎 🪟 🐧 - Local-first AST, route, and database lineage MCP server for AI coding agents featuring a 5-tool progressive router (~600 tokens upfront), sub-15ms SQLite WAL + CSR graph queries, TypeScript ESM resolution, API contract drift detection, and explicit epistemic confidence labels.
 * 🧮 - [Data Science Tools](#data-science-tools)
 * 📊 - [Data Visualization](#data-visualization)
 * 📟 - [Embedded system](#embedded-system)
