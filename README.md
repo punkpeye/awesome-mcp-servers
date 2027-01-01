@@ -1924,6 +1924,7 @@ Tools for product planning, customer feedback analysis, and prioritization.
 MCP servers for real estate CRM, property management, and agent workflows.
 
 - [ashev87/propstack-mcp](https://github.com/ashev87/propstack-mcp) [![propstack-mcp MCP server](https://glama.ai/mcp/servers/@ashev87/propstack-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@ashev87/propstack-mcp) 📇 ☁️ 🍎 🪟 🐧 - Propstack CRM MCP: search contacts, manage properties, track deals, schedule viewings for real estate agents (Makler).
+- [r35inc/landrays-plugin](https://github.com/r35inc/landrays-plugin) 🎖️ ☁️ - Look up any US lot by address, owner or parcel number: lot lines, size, owner, deeds, buildable acres, flood zone, septic, sewer, water, zoning and nearby sales. Hosted at `https://landrays.com/mcp` with OAuth sign-in.
 
 ### 🔬 <a name="research"></a>Research
 
