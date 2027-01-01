@@ -1,0 +1,11 @@
+name = "OpuAs Football Data"
+repo = "https://github.com/KEithwy1030/opuas-mcp"
+registry_type = "pypi"
+package = "opuas-mcp"
+transport = "stdio"
+registry_name = "io.github.KEithwy1030/opuas-mcp"
+language = "python"
+category = "other"
+official = true
+blurb = "Football live win probability, shot xG and pass networks. Free 1,000/day, no card; paid from $29/mo, no odds data."
+maintainer = false
