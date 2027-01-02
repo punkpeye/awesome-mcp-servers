@@ -2264,6 +2264,8 @@ Interactive charts, dashboards, and visual data tools rendered inside AI convers
 
 - [nteract/semiotic](https://github.com/nteract/semiotic) [![nteract/semiotic MCP server](https://glama.ai/mcp/servers/nteract/semiotic/badges/score.svg)](https://glama.ai/mcp/servers/nteract/semiotic) 📇 🏠 🍎 🪟 🐧 - Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas.
 
+- [wangjiawen2013/charton](https://github.com/wangjiawen2013/charton) [![wangjiawen2013/charton MCP server](https://glama.ai/mcp/servers/wangjiawen2013/charton/badges/score.svg)](https://glama.ai/mcp/servers/wangjiawen2013/charton) 🦀 🏠 🍎 🪟 🐧 - Declarative plotting engine for Polars DataFrames and CSV/Parquet files: agents describe the data, validate chart specs and render SVG, PNG or PDF charts.
+
 ### 📟 <a name="embedded-system"></a>Embedded System
 
 Provides access to documentation and shortcuts for working on embedded devices.
