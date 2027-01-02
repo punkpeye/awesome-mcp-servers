@@ -17,6 +17,7 @@
 
 A curated list of awesome Model Context Protocol (MCP) servers.
 
+- [gojoshua8282/apify-public-data-mcp-and-n8n](https://github.com/gojoshua8282/apify-public-data-mcp-and-n8n) 📇 ☁️ 🍎 🪟 🐧 - Zero-dependency stdio MCP server connecting Claude Desktop, Cursor, and Windsurf to 5 live public-data Apify Actors: keyless XML Sitemap SEO auditor, EU TED v3 & US SAM.gov government tender radar, Korea G2B bids, FSS OpenDART insider disclosures, and KIPRIS IP watch.
 * [What is MCP?](#what-is-mcp)
 * [Clients](#clients)
 * [Remote Servers](#remote-servers)
